@@ -1,0 +1,15 @@
+2025-07-03 14:31:19.371 [info] 
+
+
+
+
+2025-07-03 14:31:19.377 [info] Extension host agent started.
+2025-07-03 14:31:19.615 [info] [127.0.0.1][a4627794][ManagementConnection] New connection established.
+2025-07-03 14:31:19.625 [info] ComputeTargetPlatform: linux-x64
+2025-07-03 14:31:19.769 [info] [127.0.0.1][f5ed8a15][ExtensionHostConnection] New connection established.
+2025-07-03 14:31:19.847 [info] [127.0.0.1][f5ed8a15][ExtensionHostConnection] <2678> Launched Extension Host Process.
+2025-07-03 14:31:19.867 [info] [127.0.0.1][f5ed8a15][ExtensionHostConnection] <2678><stderr> Error reading NLS messages file /home/tom-darklay/.vscode-server/data/clp/86319b5a5e463d86a4c1db4167dcd953.ja/2901c5ac6db8a986a5666c3af51ff804d05af0d4/nls.messages.json: Error: ENOENT: no such file or directory, open '/home/tom-darklay/.vscode-server/data/clp/86319b5a5e463d86a4c1db4167dcd953.ja/2901c5ac6db8a986a5666c3af51ff804d05af0d4/nls.messages.json'
+
+2025-07-03 14:31:23.267 [info] ComputeTargetPlatform: linux-x64
+2025-07-03 16:41:40.688 [info] [127.0.0.1][a4627794][ManagementConnection] The client has reconnected.
+2025-07-03 16:41:40.755 [info] [127.0.0.1][f5ed8a15][ExtensionHostConnection] The client has reconnected.

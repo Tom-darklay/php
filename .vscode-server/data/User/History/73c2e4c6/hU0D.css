@@ -1,0 +1,16 @@
+*{
+    line-height: 1;
+}
+
+.number__child:{
+    padding-left: 40px;
+    
+}
+
+.number__parent:nth-last-of-type(3n){
+    color: red;
+}
+
+.number__child:nth-last-of-type(n+2){
+    color: blue;
+}

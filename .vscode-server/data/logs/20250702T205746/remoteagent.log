@@ -1,0 +1,16 @@
+2025-07-02 20:57:46.211 [info] 
+
+
+
+
+2025-07-02 20:57:46.217 [info] Extension host agent started.
+2025-07-02 20:57:46.472 [info] [127.0.0.1][cb5bc045][ManagementConnection] New connection established.
+2025-07-02 20:57:46.488 [info] ComputeTargetPlatform: linux-x64
+2025-07-02 20:57:46.616 [info] [127.0.0.1][7d2dfb49][ExtensionHostConnection] New connection established.
+2025-07-02 20:57:46.675 [info] [127.0.0.1][7d2dfb49][ExtensionHostConnection] <1159> Launched Extension Host Process.
+2025-07-02 20:57:50.227 [info] ComputeTargetPlatform: linux-x64
+2025-07-02 23:42:35.527 [info] [127.0.0.1][a9e57868][ManagementConnection] New connection established.
+2025-07-02 23:47:28.554 [info] [127.0.0.1][04a80838][ExtensionHostConnection] New connection established.
+2025-07-02 23:47:28.560 [info] [127.0.0.1][04a80838][ExtensionHostConnection] <32113> Launched Extension Host Process.
+2025-07-02 23:42:44.971 [info] [127.0.0.1][a9e57868][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-07-02 23:42:44.982 [info] [127.0.0.1][04a80838][ExtensionHostConnection] <32113> Extension Host Process exited with code: 0, signal: null.

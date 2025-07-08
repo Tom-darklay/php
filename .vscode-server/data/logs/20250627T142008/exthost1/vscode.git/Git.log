@@ -1,0 +1,33 @@
+2025-06-27 14:20:10.488 [info] [main] ログ レベル: Info
+2025-06-27 14:20:10.488 [info] [main] Git の検証が検出されました: "git"
+2025-06-27 14:20:10.488 [info] [main] "git" から Git "2.43.0" を使用しています
+2025-06-27 14:20:10.488 [info] [Model][doInitialScan] Initial repository scan started
+2025-06-27 14:20:10.488 [info] > git rev-parse --show-toplevel [2ms]
+2025-06-27 14:20:10.488 [info] > git rev-parse --git-dir --git-common-dir [1ms]
+2025-06-27 14:20:10.488 [info] [Model][openRepository] Opened repository (path): /home/tom-darklay/coachtech/php
+2025-06-27 14:20:10.488 [info] [Model][openRepository] Opened repository (real path): /home/tom-darklay/coachtech/php
+2025-06-27 14:20:10.489 [info] > git rev-parse --show-toplevel [4ms]
+2025-06-27 14:20:10.489 [info] > git config --get commit.template [7ms]
+2025-06-27 14:20:10.499 [info] > git rev-parse --show-toplevel [7ms]
+2025-06-27 14:20:10.531 [info] > git rev-parse --show-toplevel [30ms]
+2025-06-27 14:20:10.531 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [37ms]
+2025-06-27 14:20:10.535 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/tom-darklay/coachtech/php/.git/refs/remotes/origin/main'
+2025-06-27 14:20:10.539 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-06-27 14:20:10.544 [info] > git rev-parse --show-toplevel [11ms]
+2025-06-27 14:20:10.546 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-06-27 14:20:10.547 [info] > git status -z -uall [6ms]
+2025-06-27 14:20:10.547 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-06-27 14:20:10.560 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-06-27 14:20:10.563 [info] > git config --get commit.template [2ms]
+2025-06-27 14:20:10.563 [info] > git config --get --local branch.main.vscode-merge-base [1ms]
+2025-06-27 14:20:10.568 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-06-27 14:20:10.569 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [4ms]
+2025-06-27 14:20:10.573 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/tom-darklay/coachtech/php/.git/refs/remotes/origin/main'
+2025-06-27 14:20:10.573 [info] > git merge-base refs/heads/main refs/remotes/origin/main [2ms]
+2025-06-27 14:20:10.575 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-06-27 14:20:10.584 [info] > git status -z -uall [8ms]
+2025-06-27 14:20:10.584 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-06-27 14:20:10.588 [info] > git diff --name-status -z --diff-filter=ADMR ee3b49f4ec12be7eb80adc5b690a37287271a67c...refs/remotes/origin/main [14ms]
+2025-06-27 14:20:10.588 [info] > git merge-base refs/heads/main refs/remotes/origin/main [1ms]
+2025-06-27 14:20:10.591 [info] > git diff --name-status -z --diff-filter=ADMR ee3b49f4ec12be7eb80adc5b690a37287271a67c...refs/remotes/origin/main [1ms]
+2025-06-27 14:20:10.988 [info] > git check-ignore -v -z --stdin [1ms]

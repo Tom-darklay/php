@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:cb881c7459393aff70dd37b0349c288c0bb7cd8a2fa7d9b09d3937e2e4b57fc8",
+      "size": 2243,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.2.2.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "fc5527d722406e18631498339752226ebebecc915bf5da08bfa48cffebeb1ba1",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "1171510",
+        "sh.brew.bottle.installed_size": "3936067",
+        "sh.brew.license": "LGPL-3.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.25-31-g7ddc4b0\",\"changed_files\":[\"lib/pkgconfig/mpfr.pc\"],\"source_modified_time\":1742462481,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:0ccd526b3b90d5f8fb0564951f50268d14479c572f5ab44c4a09205cf2738f17",
+      "size": 2183,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.2.2.arm64_sequoia",
+        "sh.brew.bottle.digest": "ed822b7e77645d7c17abb3ee9cc2b2a82a4d0f003acc7615b5df6226031479b2",
+        "sh.brew.bottle.size": "1053128",
+        "sh.brew.bottle.installed_size": "3262949",
+        "sh.brew.license": "LGPL-3.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.25-31-g7ddc4b0\",\"changed_files\":[\"lib/pkgconfig/mpfr.pc\"],\"source_modified_time\":1742462481,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:cb5f83cc38bd963858e3fd567e99da259351df713523559118efad8e37bd7e8e",
+      "size": 2182,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.2.2.arm64_sonoma",
+        "sh.brew.bottle.digest": "15168719e4dbbc4f497e6f7ec91dfec55659113020e2af705a704af566dbe888",
+        "sh.brew.bottle.size": "1053124",
+        "sh.brew.bottle.installed_size": "3262951",
+        "sh.brew.license": "LGPL-3.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.25-31-g7ddc4b0\",\"changed_files\":[\"lib/pkgconfig/mpfr.pc\"],\"source_modified_time\":1742462481,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:8f6968298a4272c26b087c3478efefd65066ff0b64e0cd169b74b2c80026420d",
+      "size": 2185,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.2.2.arm64_ventura",
+        "sh.brew.bottle.digest": "12528a52c96fb1318bf07778ee236d69f4f1c67e616f0c97375431056c27e34e",
+        "sh.brew.bottle.size": "1053092",
+        "sh.brew.bottle.installed_size": "3264751",
+        "sh.brew.license": "LGPL-3.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.25-31-g7ddc4b0\",\"changed_files\":[\"lib/pkgconfig/mpfr.pc\"],\"source_modified_time\":1742462481,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:8c33bf7fe162dd3a54e16bd98aa2bfa2a9d92b08c535a0d49c16e1dba7d8a538",
+      "size": 2180,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.2.2.sonoma",
+        "sh.brew.bottle.digest": "d0d63cabde366839e9140f92451c7e53f7a89d1986d1903bc9851f6122916213",
+        "sh.brew.bottle.size": "1075314",
+        "sh.brew.bottle.installed_size": "3271241",
+        "sh.brew.license": "LGPL-3.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.25-31-g7ddc4b0\",\"changed_files\":[\"ChangeLog\",\"lib/pkgconfig/mpfr.pc\"],\"source_modified_time\":1742462481,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:fb346a554ee10fb259f266b8839053bcfcbf92d87cab9b41662e59822ca75a50",
+      "size": 2183,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.2.2.ventura",
+        "sh.brew.bottle.digest": "69c8ea465b74361779391dd02f3fcb474f72d4f76d43dc0c2597fd4c1358936e",
+        "sh.brew.bottle.size": "1074670",
+        "sh.brew.bottle.installed_size": "3292249",
+        "sh.brew.license": "LGPL-3.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.25-31-g7ddc4b0\",\"changed_files\":[\"ChangeLog\",\"lib/pkgconfig/mpfr.pc\"],\"source_modified_time\":1742462481,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c902ffe8c261eae6e9c715e4d3c64ed6fb85f3560a305fe14b199b7a91d6b0cd",
+      "size": 2248,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.2.2.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "91dfeb407daeeabb3c3caceb89af41dc02b1aa473b88e76c7533efbc2ad6066d",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "1269468",
+        "sh.brew.bottle.installed_size": "4157491",
+        "sh.brew.license": "LGPL-3.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.25-31-g7ddc4b0\",\"changed_files\":[\"lib/pkgconfig/mpfr.pc\"],\"source_modified_time\":1742462481,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:92b84d230c854e7ba7f96889c699c7e88cdaa3d034a3183df92adad9bce1a534",
+      "size": 2203,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 15"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.2.2.sequoia",
+        "sh.brew.bottle.digest": "ba4a1b8388386e6618de7c7e27199ae8de473373330f5773e2095567a71d76fd",
+        "sh.brew.bottle.size": "1075309",
+        "sh.brew.bottle.installed_size": "3271267",
+        "sh.brew.license": "LGPL-3.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.26-117-gad75e9b\",\"changed_files\":[\"ChangeLog\",\"lib/pkgconfig/mpfr.pc\"],\"source_modified_time\":1742462481,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-03-21T15:13:15Z",
+    "org.opencontainers.image.description": "C library for multiple-precision floating-point computations",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/mpfr",
+    "org.opencontainers.image.licenses": "LGPL-3.0-or-later",
+    "org.opencontainers.image.ref.name": "4.2.2",
+    "org.opencontainers.image.revision": "6be92aad301993ec14cc2d07e4e9247c5aeebdd9",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/6be92aad301993ec14cc2d07e4e9247c5aeebdd9/Formula/m/mpfr.rb",
+    "org.opencontainers.image.title": "mpfr",
+    "org.opencontainers.image.url": "https://www.mpfr.org/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "4.2.2"
+  }
+}

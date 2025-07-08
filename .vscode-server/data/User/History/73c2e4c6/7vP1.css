@@ -1,0 +1,9 @@
+*{
+    line-height: 1;
+}
+
+.number__child:nth-child(n+2){
+    padding-left: 40px;
+    
+}
+

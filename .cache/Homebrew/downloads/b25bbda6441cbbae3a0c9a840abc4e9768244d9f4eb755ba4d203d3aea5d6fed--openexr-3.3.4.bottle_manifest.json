@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:1b5429ce84fac999e9c4a252162aad76c95caf1dedafcab64bfb68725b2bc6c3",
+      "size": 2755,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.4.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "bc5050dd3533df0a28a6cb5351bd46efe8d0347b2522aa65139b25e4be018479",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "1475675",
+        "sh.brew.bottle.installed_size": "7377480",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.4-39-g1f37a11\",\"changed_files\":[\"lib/pkgconfig/OpenEXR.pc\"],\"source_modified_time\":1748487905,\"stdlib\":\"libstdcxx\",\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.24\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.24\",\"declared_directly\":true},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/exrmultipart,bin/exrenvmap,bin/exrheader,bin/exrmetrics,bin/exrinfo,bin/exrmakepreview,bin/exr2aces,bin/exrmaketiled,bin/exrmultiview,bin/exrmanifest,bin/exrstdattr"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6145495a83ee762370fc31d8e27ed9046e9e503396dc721df90ca17f225aa247",
+      "size": 2536,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.4.arm64_sequoia",
+        "sh.brew.bottle.digest": "35e994d7b07e1f974f262692dd2e9c17c081d6bc3beb9dc62391ec6ed726c08e",
+        "sh.brew.bottle.size": "1156971",
+        "sh.brew.bottle.installed_size": "5043294",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.4-39-g1f37a11\",\"changed_files\":[\"lib/pkgconfig/OpenEXR.pc\"],\"source_modified_time\":1748487905,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.24\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.24\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/exrmultipart,bin/exrmultiview,bin/exrmaketiled,bin/exr2aces,bin/exrinfo,bin/exrmetrics,bin/exrmanifest,bin/exrmakepreview,bin/exrstdattr,bin/exrenvmap,bin/exrheader"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7c331bf658b1b2b15b4974c5e95e8ee7a419ea5e7a99a880a92a0150c2469359",
+      "size": 2533,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.4.arm64_sonoma",
+        "sh.brew.bottle.digest": "6a4745c14f5b3fa0b950427c974c535c6c101ebfe4b78a3b259031b714d5f4ab",
+        "sh.brew.bottle.size": "1165964",
+        "sh.brew.bottle.installed_size": "5070398",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.4-39-g1f37a11\",\"changed_files\":[\"lib/pkgconfig/OpenEXR.pc\"],\"source_modified_time\":1748487905,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.24\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.24\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/exrmultipart,bin/exrmultiview,bin/exrmaketiled,bin/exr2aces,bin/exrinfo,bin/exrmetrics,bin/exrmanifest,bin/exrmakepreview,bin/exrstdattr,bin/exrenvmap,bin/exrheader"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:62fa0ee905fa835534a4618ca059c881102acebeab658576820939c485c2cc26",
+      "size": 2536,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.4.arm64_ventura",
+        "sh.brew.bottle.digest": "d5e969d9d4e1cbfb293d3ef06dac589ffa1c3bc5a4dc4039d94fb3dee16a340a",
+        "sh.brew.bottle.size": "1164809",
+        "sh.brew.bottle.installed_size": "5052238",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.4-39-g1f37a11\",\"changed_files\":[\"lib/pkgconfig/OpenEXR.pc\"],\"source_modified_time\":1748487905,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.24\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.24\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/exrmultipart,bin/exrmultiview,bin/exrmaketiled,bin/exr2aces,bin/exrinfo,bin/exrmetrics,bin/exrmanifest,bin/exrmakepreview,bin/exrstdattr,bin/exrenvmap,bin/exrheader"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:215ba0b9e384aae69dfc952d7198331577d60149fcfc101514f771b7b3dc6019",
+      "size": 2517,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.4.sonoma",
+        "sh.brew.bottle.digest": "981b5bd76b31301fed78add438c4987ae6c56f119608d213125b16d7788f9f9e",
+        "sh.brew.bottle.size": "1181965",
+        "sh.brew.bottle.installed_size": "4443347",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.4-39-g1f37a11\",\"changed_files\":[\"lib/pkgconfig/OpenEXR.pc\"],\"source_modified_time\":1748487905,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.24\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.24\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/exrmultipart,bin/exrmultiview,bin/exrmaketiled,bin/exr2aces,bin/exrinfo,bin/exrmetrics,bin/exrmanifest,bin/exrmakepreview,bin/exrstdattr,bin/exrenvmap,bin/exrheader"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:8bd6f4f8e7a39de96d4e8c603358bf3eb5f5308348350fff1a677d07b53fc713",
+      "size": 2520,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.4.ventura",
+        "sh.brew.bottle.digest": "a14f6e9a69ac9a9a184bc2262d36c6307e1a8fd31aa1e1f177fb8cb5bbd8741a",
+        "sh.brew.bottle.size": "1186440",
+        "sh.brew.bottle.installed_size": "4739739",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.4-39-g1f37a11\",\"changed_files\":[\"lib/pkgconfig/OpenEXR.pc\"],\"source_modified_time\":1748487905,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.24\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.24\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/exrmultipart,bin/exrmultiview,bin/exrmaketiled,bin/exr2aces,bin/exrinfo,bin/exrmetrics,bin/exrmanifest,bin/exrmakepreview,bin/exrstdattr,bin/exrenvmap,bin/exrheader"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:a482c904a2c7aa6652d6f8d254906bec26880a9e627ff8ad1ad6284fbc547ca7",
+      "size": 2760,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.4.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "3e34797a30de05b55b2b2fff6dc0bf1b12b1248e4fe6f251d5da63e8f63f89c6",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "1533807",
+        "sh.brew.bottle.installed_size": "6196610",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.4-39-g1f37a11\",\"changed_files\":[\"lib/pkgconfig/OpenEXR.pc\"],\"source_modified_time\":1748487905,\"stdlib\":\"libstdcxx\",\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.24\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.24\",\"declared_directly\":true},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/exrmaketiled,bin/exrmanifest,bin/exrmakepreview,bin/exr2aces,bin/exrstdattr,bin/exrheader,bin/exrenvmap,bin/exrmultiview,bin/exrmultipart,bin/exrmetrics,bin/exrinfo"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-06-09T02:52:21Z",
+    "org.opencontainers.image.description": "High dynamic-range image file format",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/openexr",
+    "org.opencontainers.image.licenses": "BSD-3-Clause",
+    "org.opencontainers.image.ref.name": "3.3.4",
+    "org.opencontainers.image.revision": "ac517d7e539298df812ca35b85fa8591123cf8f9",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/ac517d7e539298df812ca35b85fa8591123cf8f9/Formula/o/openexr.rb",
+    "org.opencontainers.image.title": "openexr",
+    "org.opencontainers.image.url": "https://www.openexr.com/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "3.3.4"
+  }
+}

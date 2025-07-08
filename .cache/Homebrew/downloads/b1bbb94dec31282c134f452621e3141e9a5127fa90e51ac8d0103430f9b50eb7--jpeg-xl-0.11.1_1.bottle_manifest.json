@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:5a3bea476792409b1ded95c765e6189f8bed2c750f9909c204f47320ccdba85a",
+      "size": 6553,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.11.1_1.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "dfc962a42c39eb4f6bac85124841d838fc97bd70710b3801fd9cae9d84422f09",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "19431676",
+        "sh.brew.bottle.installed_size": "47196969",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.27-122-gd6da002\",\"changed_files\":[\"lib/pkgconfig/libjxl.pc\",\"lib/pkgconfig/libjxl_cms.pc\",\"lib/pkgconfig/libjxl_threads.pc\"],\"source_modified_time\":1732626155,\"stdlib\":\"libstdcxx\",\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"brotli\",\"version\":\"1.1.0\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.1.0\",\"declared_directly\":true},{\"full_name\":\"giflib\",\"version\":\"5.2.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.2.2\",\"declared_directly\":true},{\"full_name\":\"highway\",\"version\":\"1.2.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.2.0\",\"declared_directly\":true},{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"jpeg-turbo\",\"version\":\"3.1.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.0\",\"declared_directly\":true},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":false},{\"full_name\":\"libpng\",\"version\":\"1.6.47\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.6.47\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":false},{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"1.10.0\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.7\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.7\",\"declared_directly\":false},{\"full_name\":\"libtiff\",\"version\":\"4.7.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"4.7.0\",\"declared_directly\":false},{\"full_name\":\"little-cms2\",\"version\":\"2.17\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.17\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.23\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.23\",\"declared_directly\":false},{\"full_name\":\"openexr\",\"version\":\"3.3.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.3.3\",\"declared_directly\":true},{\"full_name\":\"webp\",\"version\":\"1.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.0\",\"declared_directly\":true},{\"full_name\":\"mpdecimal\",\"version\":\"4.0.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"4.0.0\",\"declared_directly\":false},{\"full_name\":\"ca-certificates\",\"version\":\"2025-02-25\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-02-25\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.4.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.4.1\",\"declared_directly\":false},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"readline\",\"version\":\"8.2.13\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.2.13\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.49.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.49.1\",\"declared_directly\":false},{\"full_name\":\"bzip2\",\"version\":\"1.0.8\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.0.8\",\"declared_directly\":false},{\"full_name\":\"expat\",\"version\":\"2.7.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.7.1\",\"declared_directly\":false},{\"full_name\":\"libedit\",\"version\":\"20250104-3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"20250104-3.1\",\"declared_directly\":false},{\"full_name\":\"libffi\",\"version\":\"3.4.7\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.4.7\",\"declared_directly\":false},{\"full_name\":\"unzip\",\"version\":\"6.0\",\"revision\":8,\"bottle_rebuild\":0,\"pkg_version\":\"6.0_8\",\"declared_directly\":false},{\"full_name\":\"berkeley-db@5\",\"version\":\"5.3.28\",\"revision\":1,\"bottle_rebuild\":0,\"pkg_version\":\"5.3.28_1\",\"declared_directly\":false},{\"full_name\":\"python@3.13\",\"version\":\"3.13.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.13.2\",\"declared_directly\":false}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/texture_to_cube,bin/decode_and_encode,bin/xyb_range,bin/ssimulacra_main,bin/djxl,bin/djxl_fuzzer_corpus,bin/ssimulacra2,bin/generate_lut_template,bin/jxlinfo,bin/exr_to_pq,bin/pq_to_hlg,bin/cjxl,bin/tone_map,bin/display_to_hlg,bin/butteraugli_main,bin/jxl_from_tree,bin/local_tone_map,bin/render_hlg,bin/icc_simplify,bin/benchmark_xl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:8b9fbc79ce0a40472e1af023f32aaa918efd814908158a6745cc4f6e0567d916",
+      "size": 4468,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.11.1_1.arm64_sequoia",
+        "sh.brew.bottle.digest": "c3aceba825400a7d64dbd95d622ce59f0414e54cdedb792afc51d9278dae65b6",
+        "sh.brew.bottle.size": "14153574",
+        "sh.brew.bottle.installed_size": "36749358",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.27-122-gd6da002\",\"changed_files\":[\"lib/pkgconfig/libjxl.pc\",\"lib/pkgconfig/libjxl_cms.pc\",\"lib/pkgconfig/libjxl_threads.pc\"],\"source_modified_time\":1732626155,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"brotli\",\"version\":\"1.1.0\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.1.0\",\"declared_directly\":true},{\"full_name\":\"giflib\",\"version\":\"5.2.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.2.2\",\"declared_directly\":true},{\"full_name\":\"highway\",\"version\":\"1.2.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.2.0\",\"declared_directly\":true},{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"jpeg-turbo\",\"version\":\"3.1.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.0\",\"declared_directly\":true},{\"full_name\":\"libpng\",\"version\":\"1.6.47\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.6.47\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":false},{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"1.10.0\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.7\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.7\",\"declared_directly\":false},{\"full_name\":\"libtiff\",\"version\":\"4.7.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"4.7.0\",\"declared_directly\":false},{\"full_name\":\"little-cms2\",\"version\":\"2.17\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.17\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.23\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.23\",\"declared_directly\":false},{\"full_name\":\"openexr\",\"version\":\"3.3.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.3.3\",\"declared_directly\":true},{\"full_name\":\"webp\",\"version\":\"1.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/djxl,bin/ssimulacra2,bin/jxlinfo,bin/exr_to_pq,bin/jxl_from_tree,bin/butteraugli_main,bin/texture_to_cube,bin/benchmark_xl,bin/generate_lut_template,bin/local_tone_map,bin/xyb_range,bin/display_to_hlg,bin/icc_simplify,bin/pq_to_hlg,bin/djxl_fuzzer_corpus,bin/render_hlg,bin/tone_map,bin/decode_and_encode,bin/cjxl,bin/ssimulacra_main"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:804a69d93ca49d5fe84a6a84b5e74f4e4bb8fb00767762d723eba84e30c1a2ae",
+      "size": 4467,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.11.1_1.arm64_sonoma",
+        "sh.brew.bottle.digest": "d512c7b32e5c14337646f39e27187d4a241b8d7efaad2003b5cca543012c43fd",
+        "sh.brew.bottle.size": "14159950",
+        "sh.brew.bottle.installed_size": "36829216",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.27-122-gd6da002\",\"changed_files\":[\"lib/pkgconfig/libjxl.pc\",\"lib/pkgconfig/libjxl_cms.pc\",\"lib/pkgconfig/libjxl_threads.pc\"],\"source_modified_time\":1732626155,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"brotli\",\"version\":\"1.1.0\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.1.0\",\"declared_directly\":true},{\"full_name\":\"giflib\",\"version\":\"5.2.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.2.2\",\"declared_directly\":true},{\"full_name\":\"highway\",\"version\":\"1.2.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.2.0\",\"declared_directly\":true},{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"jpeg-turbo\",\"version\":\"3.1.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.0\",\"declared_directly\":true},{\"full_name\":\"libpng\",\"version\":\"1.6.47\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.6.47\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":false},{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"1.10.0\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.7\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.7\",\"declared_directly\":false},{\"full_name\":\"libtiff\",\"version\":\"4.7.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"4.7.0\",\"declared_directly\":false},{\"full_name\":\"little-cms2\",\"version\":\"2.17\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.17\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.23\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.23\",\"declared_directly\":false},{\"full_name\":\"openexr\",\"version\":\"3.3.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.3.3\",\"declared_directly\":true},{\"full_name\":\"webp\",\"version\":\"1.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/djxl,bin/ssimulacra2,bin/jxlinfo,bin/exr_to_pq,bin/jxl_from_tree,bin/butteraugli_main,bin/texture_to_cube,bin/benchmark_xl,bin/generate_lut_template,bin/local_tone_map,bin/xyb_range,bin/display_to_hlg,bin/icc_simplify,bin/pq_to_hlg,bin/djxl_fuzzer_corpus,bin/render_hlg,bin/tone_map,bin/decode_and_encode,bin/cjxl,bin/ssimulacra_main"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e3329afcade792bb48094ae1623b362e9a07776352f95b4aefebbbb51b61ceac",
+      "size": 4470,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.11.1_1.arm64_ventura",
+        "sh.brew.bottle.digest": "d4fc2bbf1f0568e60fb5c05b49dbbd9d989ede967b33d5d120894530f9861af3",
+        "sh.brew.bottle.size": "13918086",
+        "sh.brew.bottle.installed_size": "33453808",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.27-122-gd6da002\",\"changed_files\":[\"lib/pkgconfig/libjxl.pc\",\"lib/pkgconfig/libjxl_cms.pc\",\"lib/pkgconfig/libjxl_threads.pc\"],\"source_modified_time\":1732626155,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"brotli\",\"version\":\"1.1.0\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.1.0\",\"declared_directly\":true},{\"full_name\":\"giflib\",\"version\":\"5.2.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.2.2\",\"declared_directly\":true},{\"full_name\":\"highway\",\"version\":\"1.2.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.2.0\",\"declared_directly\":true},{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"jpeg-turbo\",\"version\":\"3.1.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.0\",\"declared_directly\":true},{\"full_name\":\"libpng\",\"version\":\"1.6.47\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.6.47\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":false},{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"1.10.0\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.7\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.7\",\"declared_directly\":false},{\"full_name\":\"libtiff\",\"version\":\"4.7.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"4.7.0\",\"declared_directly\":false},{\"full_name\":\"little-cms2\",\"version\":\"2.17\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.17\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.23\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.23\",\"declared_directly\":false},{\"full_name\":\"openexr\",\"version\":\"3.3.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.3.3\",\"declared_directly\":true},{\"full_name\":\"webp\",\"version\":\"1.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/djxl,bin/ssimulacra2,bin/jxlinfo,bin/exr_to_pq,bin/jxl_from_tree,bin/butteraugli_main,bin/texture_to_cube,bin/benchmark_xl,bin/generate_lut_template,bin/local_tone_map,bin/xyb_range,bin/display_to_hlg,bin/icc_simplify,bin/pq_to_hlg,bin/djxl_fuzzer_corpus,bin/render_hlg,bin/tone_map,bin/decode_and_encode,bin/cjxl,bin/ssimulacra_main"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:8a0884bafe1b73fd4370a6675151b80bb212f4ff66c9e150b896658f5f2da9e4",
+      "size": 4451,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.11.1_1.sonoma",
+        "sh.brew.bottle.digest": "5f403648ee1450951c0b2eaba9ea50be2599b35bdaf86f3fb7bf5b46d007e229",
+        "sh.brew.bottle.size": "17408363",
+        "sh.brew.bottle.installed_size": "46421343",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.27-122-gd6da002\",\"changed_files\":[\"lib/pkgconfig/libjxl.pc\",\"lib/pkgconfig/libjxl_cms.pc\",\"lib/pkgconfig/libjxl_threads.pc\"],\"source_modified_time\":1732626155,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"brotli\",\"version\":\"1.1.0\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.1.0\",\"declared_directly\":true},{\"full_name\":\"giflib\",\"version\":\"5.2.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.2.2\",\"declared_directly\":true},{\"full_name\":\"highway\",\"version\":\"1.2.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.2.0\",\"declared_directly\":true},{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"jpeg-turbo\",\"version\":\"3.1.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.0\",\"declared_directly\":true},{\"full_name\":\"libpng\",\"version\":\"1.6.47\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.6.47\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":false},{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"1.10.0\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.7\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.7\",\"declared_directly\":false},{\"full_name\":\"libtiff\",\"version\":\"4.7.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"4.7.0\",\"declared_directly\":false},{\"full_name\":\"little-cms2\",\"version\":\"2.17\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.17\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.23\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.23\",\"declared_directly\":false},{\"full_name\":\"openexr\",\"version\":\"3.3.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.3.3\",\"declared_directly\":true},{\"full_name\":\"webp\",\"version\":\"1.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/djxl,bin/ssimulacra2,bin/jxlinfo,bin/exr_to_pq,bin/jxl_from_tree,bin/butteraugli_main,bin/texture_to_cube,bin/benchmark_xl,bin/generate_lut_template,bin/local_tone_map,bin/xyb_range,bin/display_to_hlg,bin/icc_simplify,bin/pq_to_hlg,bin/djxl_fuzzer_corpus,bin/render_hlg,bin/tone_map,bin/decode_and_encode,bin/cjxl,bin/ssimulacra_main"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f6079cd6a18c49181a765687df5d58821a2d5d3dec0ec18d39a2a943d246fbbd",
+      "size": 4454,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.11.1_1.ventura",
+        "sh.brew.bottle.digest": "d2e83758ff6899cc13588431ccfc1d00c63d317b6aad75316d76930ae139dd71",
+        "sh.brew.bottle.size": "17659935",
+        "sh.brew.bottle.installed_size": "47905655",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.27-122-gd6da002\",\"changed_files\":[\"lib/pkgconfig/libjxl.pc\",\"lib/pkgconfig/libjxl_cms.pc\",\"lib/pkgconfig/libjxl_threads.pc\"],\"source_modified_time\":1732626155,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"brotli\",\"version\":\"1.1.0\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.1.0\",\"declared_directly\":true},{\"full_name\":\"giflib\",\"version\":\"5.2.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.2.2\",\"declared_directly\":true},{\"full_name\":\"highway\",\"version\":\"1.2.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.2.0\",\"declared_directly\":true},{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"jpeg-turbo\",\"version\":\"3.1.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.0\",\"declared_directly\":true},{\"full_name\":\"libpng\",\"version\":\"1.6.47\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.6.47\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":false},{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"1.10.0\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.7\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.7\",\"declared_directly\":false},{\"full_name\":\"libtiff\",\"version\":\"4.7.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"4.7.0\",\"declared_directly\":false},{\"full_name\":\"little-cms2\",\"version\":\"2.17\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.17\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.23\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.23\",\"declared_directly\":false},{\"full_name\":\"openexr\",\"version\":\"3.3.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.3.3\",\"declared_directly\":true},{\"full_name\":\"webp\",\"version\":\"1.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/djxl,bin/ssimulacra2,bin/jxlinfo,bin/exr_to_pq,bin/jxl_from_tree,bin/butteraugli_main,bin/texture_to_cube,bin/benchmark_xl,bin/generate_lut_template,bin/local_tone_map,bin/xyb_range,bin/display_to_hlg,bin/icc_simplify,bin/pq_to_hlg,bin/djxl_fuzzer_corpus,bin/render_hlg,bin/tone_map,bin/decode_and_encode,bin/cjxl,bin/ssimulacra_main"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:8302c8dd544518853b5f74348f2ed78a899d1d72857222c6cc080f3eed3c615d",
+      "size": 6558,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.11.1_1.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "e68aaa4bcb4ebad81d8ff0e3ef8556852e2a5434069ebcfb1887f34babc9075a",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "21969632",
+        "sh.brew.bottle.installed_size": "57144135",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.27-122-gd6da002\",\"changed_files\":[\"lib/pkgconfig/libjxl.pc\",\"lib/pkgconfig/libjxl_cms.pc\",\"lib/pkgconfig/libjxl_threads.pc\"],\"source_modified_time\":1732626155,\"stdlib\":\"libstdcxx\",\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"brotli\",\"version\":\"1.1.0\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.1.0\",\"declared_directly\":true},{\"full_name\":\"giflib\",\"version\":\"5.2.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.2.2\",\"declared_directly\":true},{\"full_name\":\"highway\",\"version\":\"1.2.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.2.0\",\"declared_directly\":true},{\"full_name\":\"imath\",\"version\":\"3.1.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.12\",\"declared_directly\":true},{\"full_name\":\"jpeg-turbo\",\"version\":\"3.1.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.1.0\",\"declared_directly\":true},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":false},{\"full_name\":\"libpng\",\"version\":\"1.6.47\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.6.47\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":false},{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"1.10.0\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.7\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.7\",\"declared_directly\":false},{\"full_name\":\"libtiff\",\"version\":\"4.7.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"4.7.0\",\"declared_directly\":false},{\"full_name\":\"little-cms2\",\"version\":\"2.17\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.17\",\"declared_directly\":true},{\"full_name\":\"libdeflate\",\"version\":\"1.23\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.23\",\"declared_directly\":false},{\"full_name\":\"openexr\",\"version\":\"3.3.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.3.3\",\"declared_directly\":true},{\"full_name\":\"webp\",\"version\":\"1.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.5.0\",\"declared_directly\":true},{\"full_name\":\"mpdecimal\",\"version\":\"4.0.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"4.0.0\",\"declared_directly\":false},{\"full_name\":\"ca-certificates\",\"version\":\"2025-02-25\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-02-25\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.4.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.4.1\",\"declared_directly\":false},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"readline\",\"version\":\"8.2.13\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.2.13\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.49.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.49.1\",\"declared_directly\":false},{\"full_name\":\"bzip2\",\"version\":\"1.0.8\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.0.8\",\"declared_directly\":false},{\"full_name\":\"expat\",\"version\":\"2.7.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.7.1\",\"declared_directly\":false},{\"full_name\":\"libedit\",\"version\":\"20250104-3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"20250104-3.1\",\"declared_directly\":false},{\"full_name\":\"libffi\",\"version\":\"3.4.7\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.4.7\",\"declared_directly\":false},{\"full_name\":\"unzip\",\"version\":\"6.0\",\"revision\":8,\"bottle_rebuild\":0,\"pkg_version\":\"6.0_8\",\"declared_directly\":false},{\"full_name\":\"berkeley-db@5\",\"version\":\"5.3.28\",\"revision\":1,\"bottle_rebuild\":0,\"pkg_version\":\"5.3.28_1\",\"declared_directly\":false},{\"full_name\":\"python@3.13\",\"version\":\"3.13.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.13.2\",\"declared_directly\":false}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/icc_simplify,bin/ssimulacra2,bin/jxl_from_tree,bin/pq_to_hlg,bin/tone_map,bin/texture_to_cube,bin/djxl_fuzzer_corpus,bin/xyb_range,bin/ssimulacra_main,bin/local_tone_map,bin/jxlinfo,bin/decode_and_encode,bin/cjxl,bin/display_to_hlg,bin/benchmark_xl,bin/generate_lut_template,bin/render_hlg,bin/butteraugli_main,bin/djxl,bin/exr_to_pq"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-04-06T16:48:51Z",
+    "org.opencontainers.image.description": "New file format for still image compression",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/jpeg-xl",
+    "org.opencontainers.image.licenses": "BSD-3-Clause",
+    "org.opencontainers.image.ref.name": "0.11.1_1",
+    "org.opencontainers.image.revision": "2d9ca17cba06005c684d237de9cc71e220f1eeac",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/2d9ca17cba06005c684d237de9cc71e220f1eeac/Formula/j/jpeg-xl.rb",
+    "org.opencontainers.image.title": "jpeg-xl",
+    "org.opencontainers.image.url": "https://jpeg.org/jpegxl/index.html",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "0.11.1_1"
+  }
+}

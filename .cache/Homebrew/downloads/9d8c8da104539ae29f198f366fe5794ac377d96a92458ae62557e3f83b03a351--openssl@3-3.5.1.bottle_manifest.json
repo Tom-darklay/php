@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:db6d797483a4e35ee3dff12f4fbb0f4813db82a8feed8e0cd6fb205956f3cd36",
+      "size": 2411,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "cfa202682d2480db4549e0b1ac4c3a54b910996441eda29da5e035cc1a98c5d4",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "11965741",
+        "sh.brew.bottle.installed_size": "45020049",
+        "sh.brew.license": "Apache-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.8-119-g8520539\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\"],\"source_modified_time\":1751370728,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/c_rehash,bin/openssl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:143f5440834511dce37b03cde58d5a50b3820524735654af8e8a543a9fc67a5d",
+      "size": 2353,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.arm64_sequoia",
+        "sh.brew.bottle.digest": "e14a37b55eb218aff8024cd9dedb2c2884f0405e2803ce5b0f9995bbbce972d3",
+        "sh.brew.bottle.size": "10731504",
+        "sh.brew.bottle.installed_size": "37135246",
+        "sh.brew.license": "Apache-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.8-119-g8520539\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\"],\"source_modified_time\":1751370728,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/c_rehash,bin/openssl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:aaa4fb25d06c1c940bb21ba79ae1bdb6db4f5ec966457efa768290b60d899365",
+      "size": 2350,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.arm64_sonoma",
+        "sh.brew.bottle.digest": "0e718dcb35235253edc6d88115f7c0039d738c7c38771659fec44bd466d23393",
+        "sh.brew.bottle.size": "10719369",
+        "sh.brew.bottle.installed_size": "37109574",
+        "sh.brew.license": "Apache-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.8-119-g8520539\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\"],\"source_modified_time\":1751370728,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/c_rehash,bin/openssl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:75cbc1be0f4f3c32f2adb0654a3a8322311c0d520af6e9922b8fb6651d8a553d",
+      "size": 2353,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.arm64_ventura",
+        "sh.brew.bottle.digest": "fadc8218dd25ea6f2aaa2677be200368ece98bc603191232309f0467175bb1cc",
+        "sh.brew.bottle.size": "10728447",
+        "sh.brew.bottle.installed_size": "37143136",
+        "sh.brew.license": "Apache-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.8-119-g8520539\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\"],\"source_modified_time\":1751370728,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/c_rehash,bin/openssl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:004015cd5fece4d52ac8ce74c496f9e04aa4847a3bbd5b6825ff2f9454d01acf",
+      "size": 2458,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.sequoia",
+        "sh.brew.bottle.digest": "752c0242eaad67ab63c47448f113c0953c3aae9084d6e7e1cc0faf14f1601924",
+        "sh.brew.bottle.size": "9946699",
+        "sh.brew.bottle.installed_size": "37651655",
+        "sh.brew.license": "Apache-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.8-119-g8520539\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\",\"share/man/man1/openssl-ca.1ssl\",\"share/man/man7/fips_module.7ssl\",\"share/man/man7/ossl-guide-tls-introduction.7ssl\"],\"source_modified_time\":1751370728,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"penryn\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/c_rehash,bin/openssl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:2c687385f5702817fa4ec0b0b0c53fcca17a1fe0ae9e283b99c2fce03ee4b1cb",
+      "size": 2455,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.sonoma",
+        "sh.brew.bottle.digest": "d24d7d9fb7da4fd40a184cb9e3fe74e4d9b4fd1b1f4e4a0f972124e8bce8fcd3",
+        "sh.brew.bottle.size": "9922308",
+        "sh.brew.bottle.installed_size": "37591327",
+        "sh.brew.license": "Apache-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.8-119-g8520539\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\",\"share/man/man1/openssl-ca.1ssl\",\"share/man/man7/fips_module.7ssl\",\"share/man/man7/ossl-guide-tls-introduction.7ssl\"],\"source_modified_time\":1751370728,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/c_rehash,bin/openssl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f346df7cdb4e953b13a07dad11ff9986c4e9b89e060e2d628892181c0f29e87d",
+      "size": 2458,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.ventura",
+        "sh.brew.bottle.digest": "f3946faa1c7324a8b9862f006593a1d584ae75fed125458ad143d6b8bcc8ff28",
+        "sh.brew.bottle.size": "9918611",
+        "sh.brew.bottle.installed_size": "37684721",
+        "sh.brew.license": "Apache-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.8-119-g8520539\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\",\"share/man/man1/openssl-ca.1ssl\",\"share/man/man7/fips_module.7ssl\",\"share/man/man7/ossl-guide-tls-introduction.7ssl\"],\"source_modified_time\":1751370728,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/c_rehash,bin/openssl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:3816743e823dd2975710254842366eb63c7dc97ed4a800020cda7149d07d1028",
+      "size": 2416,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "5736259135f916214319c80cbbd5c0da0d36aade805bbd804c86aff6c0b4ecb8",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "11056524",
+        "sh.brew.bottle.installed_size": "44628542",
+        "sh.brew.license": "Apache-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.8-119-g8520539\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\"],\"source_modified_time\":1751370728,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/c_rehash,bin/openssl"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-07-01T21:14:03Z",
+    "org.opencontainers.image.description": "Cryptography and SSL/TLS Toolkit",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/openssl@3",
+    "org.opencontainers.image.licenses": "Apache-2.0",
+    "org.opencontainers.image.ref.name": "3.5.1",
+    "org.opencontainers.image.revision": "821da5a9e46f9283673416e56d57d88e07b9f5ad",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/821da5a9e46f9283673416e56d57d88e07b9f5ad/Formula/o/openssl@3.rb",
+    "org.opencontainers.image.title": "openssl@3",
+    "org.opencontainers.image.url": "https://openssl-library.org",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "3.5.1"
+  }
+}

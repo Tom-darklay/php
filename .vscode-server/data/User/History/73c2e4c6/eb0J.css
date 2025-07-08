@@ -1,0 +1,4 @@
+p:nth-of-type(n+3){
+    color: red;
+}
+

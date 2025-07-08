@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b33c64e6ef82342c90ece1e83f13f2d5a283481d754e85bf46cc9f3e9366b416",
+      "size": 5816,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.6.10.arm64_linux.1",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "dd8990617d2d310cf965ff185b405d0b903860b2b535d45d3ddfc6409dd5fa97",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "3604142",
+        "sh.brew.bottle.installed_size": "11264886",
+        "sh.brew.license": "OLDAP-2.8",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.3-39-g54c8b12\",\"changed_files\":[\".bottle/etc/openldap/slapd.conf\",\".bottle/etc/openldap/slapd.conf.default\",\".bottle/etc/openldap/slapd.ldif\",\".bottle/etc/openldap/slapd.ldif.default\",\"lib/pkgconfig/lber.pc\",\"lib/pkgconfig/ldap.pc\",\"share/man/man5/ldap.conf.5\",\"share/man/man5/lloadd.conf.5\",\"share/man/man5/slapd-asyncmeta.5\",\"share/man/man5/slapd-config.5\",\"share/man/man5/slapd-dnssrv.5\",\"share/man/man5/slapd-ldap.5\",\"share/man/man5/slapd-ldif.5\",\"share/man/man5/slapd-mdb.5\",\"share/man/man5/slapd-meta.5\",\"share/man/man5/slapd-monitor.5\",\"share/man/man5/slapd-null.5\",\"share/man/man5/slapd-passwd.5\",\"share/man/man5/slapd-perl.5\",\"share/man/man5/slapd-relay.5\",\"share/man/man5/slapd-sock.5\",\"share/man/man5/slapd-sql.5\",\"share/man/man5/slapd-wt.5\",\"share/man/man5/slapd.access.5\",\"share/man/man5/slapd.backends.5\",\"share/man/man5/slapd.conf.5\",\"share/man/man5/slapd.overlays.5\",\"share/man/man5/slapd.plugin.5\",\"share/man/man5/slapo-accesslog.5\",\"share/man/man5/slapo-auditlog.5\",\"share/man/man5/slapo-autoca.5\",\"share/man/man5/slapo-chain.5\",\"share/man/man5/slapo-collect.5\",\"share/man/man5/slapo-constraint.5\",\"share/man/man5/slapo-dds.5\",\"share/man/man5/slapo-deref.5\",\"share/man/man5/slapo-dyngroup.5\",\"share/man/man5/slapo-dynlist.5\",\"share/man/man5/slapo-homedir.5\",\"share/man/man5/slapo-memberof.5\",\"share/man/man5/slapo-nestgroup.5\",\"share/man/man5/slapo-pbind.5\",\"share/man/man5/slapo-pcache.5\",\"share/man/man5/slapo-ppolicy.5\",\"share/man/man5/slapo-refint.5\",\"share/man/man5/slapo-remoteauth.5\",\"share/man/man5/slapo-retcode.5\",\"share/man/man5/slapo-rwm.5\",\"share/man/man5/slapo-sock.5\",\"share/man/man5/slapo-sssvlv.5\",\"share/man/man5/slapo-syncprov.5\",\"share/man/man5/slapo-translucent.5\",\"share/man/man5/slapo-unique.5\",\"share/man/man5/slapo-valsort.5\",\"share/man/man5/slappw-argon2.5\",\"share/man/man8/lloadd.8\",\"share/man/man8/slapacl.8\",\"share/man/man8/slapadd.8\",\"share/man/man8/slapauth.8\",\"share/man/man8/slapcat.8\",\"share/man/man8/slapd.8\",\"share/man/man8/slapdn.8\",\"share/man/man8/slapindex.8\",\"share/man/man8/slapmodify.8\",\"share/man/man8/slappasswd.8\",\"share/man/man8/slapschema.8\",\"share/man/man8/slaptest.8\"],\"source_modified_time\":1747954647,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.0\",\"declared_directly\":true},{\"full_name\":\"libxcrypt\",\"version\":\"4.4.38\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.4.38\",\"declared_directly\":false},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"readline\",\"version\":\"8.2.13\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.2.13\",\"declared_directly\":false},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.50.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.50.0\",\"declared_directly\":false},{\"full_name\":\"util-linux\",\"version\":\"2.40.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.40.4\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/ldapexop,bin/ldappasswd,bin/ldapmodrdn,bin/ldapcompare,bin/ldapdelete,bin/ldapsearch,bin/ldapvc,bin/ldapadd,bin/ldapmodify,bin/ldapwhoami,bin/ldapurl,sbin/slappasswd,sbin/slapdn,sbin/slapschema,sbin/slapauth,sbin/slapcat,sbin/slapmodify,sbin/slapindex,sbin/slaptest,sbin/slapadd,sbin/slapacl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c240114c17f47c4fb5e70a7b7ce22c0cf90df2b09333aae3236cedc44bca2753",
+      "size": 4912,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.6.10.arm64_sequoia.1",
+        "sh.brew.bottle.digest": "90749053fa49720027fec10a7f6b69d12e3a7aa2c319fed0c9021ce4a1ee5873",
+        "sh.brew.bottle.size": "3055648",
+        "sh.brew.bottle.installed_size": "9126517",
+        "sh.brew.license": "OLDAP-2.8",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.3-39-g54c8b12\",\"changed_files\":[\".bottle/etc/openldap/slapd.conf\",\".bottle/etc/openldap/slapd.conf.default\",\".bottle/etc/openldap/slapd.ldif\",\".bottle/etc/openldap/slapd.ldif.default\",\"lib/pkgconfig/lber.pc\",\"lib/pkgconfig/ldap.pc\",\"share/man/man5/ldap.conf.5\",\"share/man/man5/lloadd.conf.5\",\"share/man/man5/slapd-asyncmeta.5\",\"share/man/man5/slapd-config.5\",\"share/man/man5/slapd-dnssrv.5\",\"share/man/man5/slapd-ldap.5\",\"share/man/man5/slapd-ldif.5\",\"share/man/man5/slapd-mdb.5\",\"share/man/man5/slapd-meta.5\",\"share/man/man5/slapd-monitor.5\",\"share/man/man5/slapd-null.5\",\"share/man/man5/slapd-passwd.5\",\"share/man/man5/slapd-perl.5\",\"share/man/man5/slapd-relay.5\",\"share/man/man5/slapd-sock.5\",\"share/man/man5/slapd-sql.5\",\"share/man/man5/slapd-wt.5\",\"share/man/man5/slapd.access.5\",\"share/man/man5/slapd.backends.5\",\"share/man/man5/slapd.conf.5\",\"share/man/man5/slapd.overlays.5\",\"share/man/man5/slapd.plugin.5\",\"share/man/man5/slapo-accesslog.5\",\"share/man/man5/slapo-auditlog.5\",\"share/man/man5/slapo-autoca.5\",\"share/man/man5/slapo-chain.5\",\"share/man/man5/slapo-collect.5\",\"share/man/man5/slapo-constraint.5\",\"share/man/man5/slapo-dds.5\",\"share/man/man5/slapo-deref.5\",\"share/man/man5/slapo-dyngroup.5\",\"share/man/man5/slapo-dynlist.5\",\"share/man/man5/slapo-homedir.5\",\"share/man/man5/slapo-memberof.5\",\"share/man/man5/slapo-nestgroup.5\",\"share/man/man5/slapo-pbind.5\",\"share/man/man5/slapo-pcache.5\",\"share/man/man5/slapo-ppolicy.5\",\"share/man/man5/slapo-refint.5\",\"share/man/man5/slapo-remoteauth.5\",\"share/man/man5/slapo-retcode.5\",\"share/man/man5/slapo-rwm.5\",\"share/man/man5/slapo-sock.5\",\"share/man/man5/slapo-sssvlv.5\",\"share/man/man5/slapo-syncprov.5\",\"share/man/man5/slapo-translucent.5\",\"share/man/man5/slapo-unique.5\",\"share/man/man5/slapo-valsort.5\",\"share/man/man5/slappw-argon2.5\",\"share/man/man8/lloadd.8\",\"share/man/man8/slapacl.8\",\"share/man/man8/slapadd.8\",\"share/man/man8/slapauth.8\",\"share/man/man8/slapcat.8\",\"share/man/man8/slapd.8\",\"share/man/man8/slapdn.8\",\"share/man/man8/slapindex.8\",\"share/man/man8/slapmodify.8\",\"share/man/man8/slappasswd.8\",\"share/man/man8/slapschema.8\",\"share/man/man8/slaptest.8\"],\"source_modified_time\":1747954647,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/ldapmodify,bin/ldapurl,bin/ldapmodrdn,bin/ldapexop,bin/ldapdelete,bin/ldapwhoami,bin/ldapvc,bin/ldappasswd,bin/ldapsearch,bin/ldapadd,bin/ldapcompare,sbin/slapacl,sbin/slapmodify,sbin/slapindex,sbin/slapadd,sbin/slapauth,sbin/slappasswd,sbin/slapdn,sbin/slapschema,sbin/slaptest,sbin/slapcat"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b7fc6effed8c3917618323a73c2c87e8d9525a2ff30b5455e803ebe1d1a05bf8",
+      "size": 4909,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.6.10.arm64_sonoma.1",
+        "sh.brew.bottle.digest": "8d4319c2a4e33ded3d0650b1e9bd56f4e087a3c72dda53aa1e7fc1c5747dbd93",
+        "sh.brew.bottle.size": "2951505",
+        "sh.brew.bottle.installed_size": "9145709",
+        "sh.brew.license": "OLDAP-2.8",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.3-39-g54c8b12\",\"changed_files\":[\".bottle/etc/openldap/slapd.conf\",\".bottle/etc/openldap/slapd.conf.default\",\".bottle/etc/openldap/slapd.ldif\",\".bottle/etc/openldap/slapd.ldif.default\",\"lib/pkgconfig/lber.pc\",\"lib/pkgconfig/ldap.pc\",\"share/man/man5/ldap.conf.5\",\"share/man/man5/lloadd.conf.5\",\"share/man/man5/slapd-asyncmeta.5\",\"share/man/man5/slapd-config.5\",\"share/man/man5/slapd-dnssrv.5\",\"share/man/man5/slapd-ldap.5\",\"share/man/man5/slapd-ldif.5\",\"share/man/man5/slapd-mdb.5\",\"share/man/man5/slapd-meta.5\",\"share/man/man5/slapd-monitor.5\",\"share/man/man5/slapd-null.5\",\"share/man/man5/slapd-passwd.5\",\"share/man/man5/slapd-perl.5\",\"share/man/man5/slapd-relay.5\",\"share/man/man5/slapd-sock.5\",\"share/man/man5/slapd-sql.5\",\"share/man/man5/slapd-wt.5\",\"share/man/man5/slapd.access.5\",\"share/man/man5/slapd.backends.5\",\"share/man/man5/slapd.conf.5\",\"share/man/man5/slapd.overlays.5\",\"share/man/man5/slapd.plugin.5\",\"share/man/man5/slapo-accesslog.5\",\"share/man/man5/slapo-auditlog.5\",\"share/man/man5/slapo-autoca.5\",\"share/man/man5/slapo-chain.5\",\"share/man/man5/slapo-collect.5\",\"share/man/man5/slapo-constraint.5\",\"share/man/man5/slapo-dds.5\",\"share/man/man5/slapo-deref.5\",\"share/man/man5/slapo-dyngroup.5\",\"share/man/man5/slapo-dynlist.5\",\"share/man/man5/slapo-homedir.5\",\"share/man/man5/slapo-memberof.5\",\"share/man/man5/slapo-nestgroup.5\",\"share/man/man5/slapo-pbind.5\",\"share/man/man5/slapo-pcache.5\",\"share/man/man5/slapo-ppolicy.5\",\"share/man/man5/slapo-refint.5\",\"share/man/man5/slapo-remoteauth.5\",\"share/man/man5/slapo-retcode.5\",\"share/man/man5/slapo-rwm.5\",\"share/man/man5/slapo-sock.5\",\"share/man/man5/slapo-sssvlv.5\",\"share/man/man5/slapo-syncprov.5\",\"share/man/man5/slapo-translucent.5\",\"share/man/man5/slapo-unique.5\",\"share/man/man5/slapo-valsort.5\",\"share/man/man5/slappw-argon2.5\",\"share/man/man8/lloadd.8\",\"share/man/man8/slapacl.8\",\"share/man/man8/slapadd.8\",\"share/man/man8/slapauth.8\",\"share/man/man8/slapcat.8\",\"share/man/man8/slapd.8\",\"share/man/man8/slapdn.8\",\"share/man/man8/slapindex.8\",\"share/man/man8/slapmodify.8\",\"share/man/man8/slappasswd.8\",\"share/man/man8/slapschema.8\",\"share/man/man8/slaptest.8\"],\"source_modified_time\":1747954647,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/ldapmodify,bin/ldapurl,bin/ldapmodrdn,bin/ldapexop,bin/ldapdelete,bin/ldapwhoami,bin/ldapvc,bin/ldappasswd,bin/ldapsearch,bin/ldapadd,bin/ldapcompare,sbin/slapacl,sbin/slapmodify,sbin/slapindex,sbin/slapadd,sbin/slapauth,sbin/slappasswd,sbin/slapdn,sbin/slapschema,sbin/slaptest,sbin/slapcat"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:563af3bc29e181494ade4bcf7530c30f9bdfcd72512549bcdf6b0f39db2a2ab4",
+      "size": 4912,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.6.10.arm64_ventura.1",
+        "sh.brew.bottle.digest": "3f6ac8d8010ce41c011a300b68a93ada298fe35f1c1577f1d9413c2e892d3d06",
+        "sh.brew.bottle.size": "2953415",
+        "sh.brew.bottle.installed_size": "9145517",
+        "sh.brew.license": "OLDAP-2.8",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.3-39-g54c8b12\",\"changed_files\":[\".bottle/etc/openldap/slapd.conf\",\".bottle/etc/openldap/slapd.conf.default\",\".bottle/etc/openldap/slapd.ldif\",\".bottle/etc/openldap/slapd.ldif.default\",\"lib/pkgconfig/lber.pc\",\"lib/pkgconfig/ldap.pc\",\"share/man/man5/ldap.conf.5\",\"share/man/man5/lloadd.conf.5\",\"share/man/man5/slapd-asyncmeta.5\",\"share/man/man5/slapd-config.5\",\"share/man/man5/slapd-dnssrv.5\",\"share/man/man5/slapd-ldap.5\",\"share/man/man5/slapd-ldif.5\",\"share/man/man5/slapd-mdb.5\",\"share/man/man5/slapd-meta.5\",\"share/man/man5/slapd-monitor.5\",\"share/man/man5/slapd-null.5\",\"share/man/man5/slapd-passwd.5\",\"share/man/man5/slapd-perl.5\",\"share/man/man5/slapd-relay.5\",\"share/man/man5/slapd-sock.5\",\"share/man/man5/slapd-sql.5\",\"share/man/man5/slapd-wt.5\",\"share/man/man5/slapd.access.5\",\"share/man/man5/slapd.backends.5\",\"share/man/man5/slapd.conf.5\",\"share/man/man5/slapd.overlays.5\",\"share/man/man5/slapd.plugin.5\",\"share/man/man5/slapo-accesslog.5\",\"share/man/man5/slapo-auditlog.5\",\"share/man/man5/slapo-autoca.5\",\"share/man/man5/slapo-chain.5\",\"share/man/man5/slapo-collect.5\",\"share/man/man5/slapo-constraint.5\",\"share/man/man5/slapo-dds.5\",\"share/man/man5/slapo-deref.5\",\"share/man/man5/slapo-dyngroup.5\",\"share/man/man5/slapo-dynlist.5\",\"share/man/man5/slapo-homedir.5\",\"share/man/man5/slapo-memberof.5\",\"share/man/man5/slapo-nestgroup.5\",\"share/man/man5/slapo-pbind.5\",\"share/man/man5/slapo-pcache.5\",\"share/man/man5/slapo-ppolicy.5\",\"share/man/man5/slapo-refint.5\",\"share/man/man5/slapo-remoteauth.5\",\"share/man/man5/slapo-retcode.5\",\"share/man/man5/slapo-rwm.5\",\"share/man/man5/slapo-sock.5\",\"share/man/man5/slapo-sssvlv.5\",\"share/man/man5/slapo-syncprov.5\",\"share/man/man5/slapo-translucent.5\",\"share/man/man5/slapo-unique.5\",\"share/man/man5/slapo-valsort.5\",\"share/man/man5/slappw-argon2.5\",\"share/man/man8/lloadd.8\",\"share/man/man8/slapacl.8\",\"share/man/man8/slapadd.8\",\"share/man/man8/slapauth.8\",\"share/man/man8/slapcat.8\",\"share/man/man8/slapd.8\",\"share/man/man8/slapdn.8\",\"share/man/man8/slapindex.8\",\"share/man/man8/slapmodify.8\",\"share/man/man8/slappasswd.8\",\"share/man/man8/slapschema.8\",\"share/man/man8/slaptest.8\"],\"source_modified_time\":1747954647,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/ldapmodify,bin/ldapurl,bin/ldapmodrdn,bin/ldapexop,bin/ldapdelete,bin/ldapwhoami,bin/ldapvc,bin/ldappasswd,bin/ldapsearch,bin/ldapadd,bin/ldapcompare,sbin/slapacl,sbin/slapmodify,sbin/slapindex,sbin/slapadd,sbin/slapauth,sbin/slappasswd,sbin/slapdn,sbin/slapschema,sbin/slaptest,sbin/slapcat"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c9ac5e4f0bfe1400e79365ca3231185d562f2d249f6a0a9eed198fce8c348847",
+      "size": 4893,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.6.10.sonoma.1",
+        "sh.brew.bottle.digest": "dbfb4021fc4b5b3df381c2ec339ed0801952b1d93728152cc30edf6e3e8da1ac",
+        "sh.brew.bottle.size": "3087878",
+        "sh.brew.bottle.installed_size": "8517539",
+        "sh.brew.license": "OLDAP-2.8",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.3-39-g54c8b12\",\"changed_files\":[\".bottle/etc/openldap/slapd.conf\",\".bottle/etc/openldap/slapd.conf.default\",\".bottle/etc/openldap/slapd.ldif\",\".bottle/etc/openldap/slapd.ldif.default\",\"lib/pkgconfig/lber.pc\",\"lib/pkgconfig/ldap.pc\",\"share/man/man5/ldap.conf.5\",\"share/man/man5/lloadd.conf.5\",\"share/man/man5/slapd-asyncmeta.5\",\"share/man/man5/slapd-config.5\",\"share/man/man5/slapd-dnssrv.5\",\"share/man/man5/slapd-ldap.5\",\"share/man/man5/slapd-ldif.5\",\"share/man/man5/slapd-mdb.5\",\"share/man/man5/slapd-meta.5\",\"share/man/man5/slapd-monitor.5\",\"share/man/man5/slapd-null.5\",\"share/man/man5/slapd-passwd.5\",\"share/man/man5/slapd-perl.5\",\"share/man/man5/slapd-relay.5\",\"share/man/man5/slapd-sock.5\",\"share/man/man5/slapd-sql.5\",\"share/man/man5/slapd-wt.5\",\"share/man/man5/slapd.access.5\",\"share/man/man5/slapd.backends.5\",\"share/man/man5/slapd.conf.5\",\"share/man/man5/slapd.overlays.5\",\"share/man/man5/slapd.plugin.5\",\"share/man/man5/slapo-accesslog.5\",\"share/man/man5/slapo-auditlog.5\",\"share/man/man5/slapo-autoca.5\",\"share/man/man5/slapo-chain.5\",\"share/man/man5/slapo-collect.5\",\"share/man/man5/slapo-constraint.5\",\"share/man/man5/slapo-dds.5\",\"share/man/man5/slapo-deref.5\",\"share/man/man5/slapo-dyngroup.5\",\"share/man/man5/slapo-dynlist.5\",\"share/man/man5/slapo-homedir.5\",\"share/man/man5/slapo-memberof.5\",\"share/man/man5/slapo-nestgroup.5\",\"share/man/man5/slapo-pbind.5\",\"share/man/man5/slapo-pcache.5\",\"share/man/man5/slapo-ppolicy.5\",\"share/man/man5/slapo-refint.5\",\"share/man/man5/slapo-remoteauth.5\",\"share/man/man5/slapo-retcode.5\",\"share/man/man5/slapo-rwm.5\",\"share/man/man5/slapo-sock.5\",\"share/man/man5/slapo-sssvlv.5\",\"share/man/man5/slapo-syncprov.5\",\"share/man/man5/slapo-translucent.5\",\"share/man/man5/slapo-unique.5\",\"share/man/man5/slapo-valsort.5\",\"share/man/man5/slappw-argon2.5\",\"share/man/man8/lloadd.8\",\"share/man/man8/slapacl.8\",\"share/man/man8/slapadd.8\",\"share/man/man8/slapauth.8\",\"share/man/man8/slapcat.8\",\"share/man/man8/slapd.8\",\"share/man/man8/slapdn.8\",\"share/man/man8/slapindex.8\",\"share/man/man8/slapmodify.8\",\"share/man/man8/slappasswd.8\",\"share/man/man8/slapschema.8\",\"share/man/man8/slaptest.8\"],\"source_modified_time\":1747954647,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/ldapmodify,bin/ldapurl,bin/ldapmodrdn,bin/ldapexop,bin/ldapdelete,bin/ldapwhoami,bin/ldapvc,bin/ldappasswd,bin/ldapsearch,bin/ldapadd,bin/ldapcompare,sbin/slapacl,sbin/slapmodify,sbin/slapindex,sbin/slapadd,sbin/slapauth,sbin/slappasswd,sbin/slapdn,sbin/slapschema,sbin/slaptest,sbin/slapcat"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:38f122dc713cb08d1c26982aec22102ed17bdd27e92c890506c268342cabecd5",
+      "size": 4896,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.6.10.ventura.1",
+        "sh.brew.bottle.digest": "0cca5d539102430ce70d06b5956b6cc9b658a495edb3c7abb13582872f171daf",
+        "sh.brew.bottle.size": "3089411",
+        "sh.brew.bottle.installed_size": "8894227",
+        "sh.brew.license": "OLDAP-2.8",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.3-39-g54c8b12\",\"changed_files\":[\".bottle/etc/openldap/slapd.conf\",\".bottle/etc/openldap/slapd.conf.default\",\".bottle/etc/openldap/slapd.ldif\",\".bottle/etc/openldap/slapd.ldif.default\",\"lib/pkgconfig/lber.pc\",\"lib/pkgconfig/ldap.pc\",\"share/man/man5/ldap.conf.5\",\"share/man/man5/lloadd.conf.5\",\"share/man/man5/slapd-asyncmeta.5\",\"share/man/man5/slapd-config.5\",\"share/man/man5/slapd-dnssrv.5\",\"share/man/man5/slapd-ldap.5\",\"share/man/man5/slapd-ldif.5\",\"share/man/man5/slapd-mdb.5\",\"share/man/man5/slapd-meta.5\",\"share/man/man5/slapd-monitor.5\",\"share/man/man5/slapd-null.5\",\"share/man/man5/slapd-passwd.5\",\"share/man/man5/slapd-perl.5\",\"share/man/man5/slapd-relay.5\",\"share/man/man5/slapd-sock.5\",\"share/man/man5/slapd-sql.5\",\"share/man/man5/slapd-wt.5\",\"share/man/man5/slapd.access.5\",\"share/man/man5/slapd.backends.5\",\"share/man/man5/slapd.conf.5\",\"share/man/man5/slapd.overlays.5\",\"share/man/man5/slapd.plugin.5\",\"share/man/man5/slapo-accesslog.5\",\"share/man/man5/slapo-auditlog.5\",\"share/man/man5/slapo-autoca.5\",\"share/man/man5/slapo-chain.5\",\"share/man/man5/slapo-collect.5\",\"share/man/man5/slapo-constraint.5\",\"share/man/man5/slapo-dds.5\",\"share/man/man5/slapo-deref.5\",\"share/man/man5/slapo-dyngroup.5\",\"share/man/man5/slapo-dynlist.5\",\"share/man/man5/slapo-homedir.5\",\"share/man/man5/slapo-memberof.5\",\"share/man/man5/slapo-nestgroup.5\",\"share/man/man5/slapo-pbind.5\",\"share/man/man5/slapo-pcache.5\",\"share/man/man5/slapo-ppolicy.5\",\"share/man/man5/slapo-refint.5\",\"share/man/man5/slapo-remoteauth.5\",\"share/man/man5/slapo-retcode.5\",\"share/man/man5/slapo-rwm.5\",\"share/man/man5/slapo-sock.5\",\"share/man/man5/slapo-sssvlv.5\",\"share/man/man5/slapo-syncprov.5\",\"share/man/man5/slapo-translucent.5\",\"share/man/man5/slapo-unique.5\",\"share/man/man5/slapo-valsort.5\",\"share/man/man5/slappw-argon2.5\",\"share/man/man8/lloadd.8\",\"share/man/man8/slapacl.8\",\"share/man/man8/slapadd.8\",\"share/man/man8/slapauth.8\",\"share/man/man8/slapcat.8\",\"share/man/man8/slapd.8\",\"share/man/man8/slapdn.8\",\"share/man/man8/slapindex.8\",\"share/man/man8/slapmodify.8\",\"share/man/man8/slappasswd.8\",\"share/man/man8/slapschema.8\",\"share/man/man8/slaptest.8\"],\"source_modified_time\":1747954647,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/ldapmodify,bin/ldapurl,bin/ldapmodrdn,bin/ldapexop,bin/ldapdelete,bin/ldapwhoami,bin/ldapvc,bin/ldappasswd,bin/ldapsearch,bin/ldapadd,bin/ldapcompare,sbin/slapacl,sbin/slapmodify,sbin/slapindex,sbin/slapadd,sbin/slapauth,sbin/slappasswd,sbin/slapdn,sbin/slapschema,sbin/slaptest,sbin/slapcat"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:334100acdb00064a548691f151f6f03c291bb1fd6e615ff55324754e739f5488",
+      "size": 5821,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.6.10.x86_64_linux.1",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "c618d0eb76c5e2cf57846bd6be286018e00da7eb37f5a5b3a6d22ff0ed7885d9",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "3607650",
+        "sh.brew.bottle.installed_size": "10259856",
+        "sh.brew.license": "OLDAP-2.8",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.3-39-g54c8b12\",\"changed_files\":[\".bottle/etc/openldap/slapd.conf\",\".bottle/etc/openldap/slapd.conf.default\",\".bottle/etc/openldap/slapd.ldif\",\".bottle/etc/openldap/slapd.ldif.default\",\"lib/pkgconfig/lber.pc\",\"lib/pkgconfig/ldap.pc\",\"share/man/man5/ldap.conf.5\",\"share/man/man5/lloadd.conf.5\",\"share/man/man5/slapd-asyncmeta.5\",\"share/man/man5/slapd-config.5\",\"share/man/man5/slapd-dnssrv.5\",\"share/man/man5/slapd-ldap.5\",\"share/man/man5/slapd-ldif.5\",\"share/man/man5/slapd-mdb.5\",\"share/man/man5/slapd-meta.5\",\"share/man/man5/slapd-monitor.5\",\"share/man/man5/slapd-null.5\",\"share/man/man5/slapd-passwd.5\",\"share/man/man5/slapd-perl.5\",\"share/man/man5/slapd-relay.5\",\"share/man/man5/slapd-sock.5\",\"share/man/man5/slapd-sql.5\",\"share/man/man5/slapd-wt.5\",\"share/man/man5/slapd.access.5\",\"share/man/man5/slapd.backends.5\",\"share/man/man5/slapd.conf.5\",\"share/man/man5/slapd.overlays.5\",\"share/man/man5/slapd.plugin.5\",\"share/man/man5/slapo-accesslog.5\",\"share/man/man5/slapo-auditlog.5\",\"share/man/man5/slapo-autoca.5\",\"share/man/man5/slapo-chain.5\",\"share/man/man5/slapo-collect.5\",\"share/man/man5/slapo-constraint.5\",\"share/man/man5/slapo-dds.5\",\"share/man/man5/slapo-deref.5\",\"share/man/man5/slapo-dyngroup.5\",\"share/man/man5/slapo-dynlist.5\",\"share/man/man5/slapo-homedir.5\",\"share/man/man5/slapo-memberof.5\",\"share/man/man5/slapo-nestgroup.5\",\"share/man/man5/slapo-pbind.5\",\"share/man/man5/slapo-pcache.5\",\"share/man/man5/slapo-ppolicy.5\",\"share/man/man5/slapo-refint.5\",\"share/man/man5/slapo-remoteauth.5\",\"share/man/man5/slapo-retcode.5\",\"share/man/man5/slapo-rwm.5\",\"share/man/man5/slapo-sock.5\",\"share/man/man5/slapo-sssvlv.5\",\"share/man/man5/slapo-syncprov.5\",\"share/man/man5/slapo-translucent.5\",\"share/man/man5/slapo-unique.5\",\"share/man/man5/slapo-valsort.5\",\"share/man/man5/slappw-argon2.5\",\"share/man/man8/lloadd.8\",\"share/man/man8/slapacl.8\",\"share/man/man8/slapadd.8\",\"share/man/man8/slapauth.8\",\"share/man/man8/slapcat.8\",\"share/man/man8/slapd.8\",\"share/man/man8/slapdn.8\",\"share/man/man8/slapindex.8\",\"share/man/man8/slapmodify.8\",\"share/man/man8/slappasswd.8\",\"share/man/man8/slapschema.8\",\"share/man/man8/slaptest.8\"],\"source_modified_time\":1747954647,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-05-20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-05-20\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.0\",\"declared_directly\":true},{\"full_name\":\"libxcrypt\",\"version\":\"4.4.38\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.4.38\",\"declared_directly\":false},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"readline\",\"version\":\"8.2.13\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.2.13\",\"declared_directly\":false},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.50.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.50.0\",\"declared_directly\":false},{\"full_name\":\"util-linux\",\"version\":\"2.40.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.40.4\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/ldapmodrdn,bin/ldapwhoami,bin/ldapcompare,bin/ldapurl,bin/ldapadd,bin/ldapexop,bin/ldapmodify,bin/ldappasswd,bin/ldapsearch,bin/ldapdelete,bin/ldapvc,sbin/slapcat,sbin/slappasswd,sbin/slapadd,sbin/slapmodify,sbin/slapacl,sbin/slapschema,sbin/slapdn,sbin/slaptest,sbin/slapindex,sbin/slapauth"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-06-02T04:15:28Z",
+    "org.opencontainers.image.description": "Open source suite of directory software",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/openldap",
+    "org.opencontainers.image.licenses": "OLDAP-2.8",
+    "org.opencontainers.image.ref.name": "2.6.10-1",
+    "org.opencontainers.image.revision": "a2bcb3ed44f5278f45830e36ceac5e1fe7ecefaf",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/a2bcb3ed44f5278f45830e36ceac5e1fe7ecefaf/Formula/o/openldap.rb",
+    "org.opencontainers.image.title": "openldap",
+    "org.opencontainers.image.url": "https://www.openldap.org/software/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "2.6.10"
+  }
+}

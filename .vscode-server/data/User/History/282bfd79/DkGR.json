@@ -1,0 +1,22 @@
+    {
+        "editor.formatOnPaste": true,
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true,
+        "files.autoSave": "afterDelay",
+        "editor.tabSize": 4,
+        "editor.wordWrap": "on",
+        "editor.guides.bracketPairs": true,
+        "editor.bracketPairColorization.enabled": true,
+        "workbench.colorTheme": "Solarized Light",
+        "editor.linkedEditing": true,
+        "security.allowedUNCHosts": [
+            "wsl.localhost"
+        ],
+        "security.workspace.trust.untrustedFiles": "open",
+        "workbench.iconTheme": "vscode-icons",
+        "cSpell.userWords": [
+            "CORTHTEK"
+        ],
+        "window.menuBarVisibility": "compact",
+        "git.openRepositoryInParentFolders": "always",
+    }

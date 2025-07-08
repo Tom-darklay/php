@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6cd6a3bc16c53e0bb6f230756b7ded86505fc21335486f045dd8db96ee3e2f3b",
+      "size": 2090,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.66.0.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "21619452882e67ec44b9c0a541a1928bc3f55838ae7fc83b5fd197d13100907b",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "267663",
+        "sh.brew.bottle.installed_size": "1028244",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.7-37-gaeed5eb\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1750156087,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:4511c4819d9b8c742a67e90ded563ccffc1e44f615fc54fac531237d9c416c7e",
+      "size": 2031,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.66.0.arm64_sequoia",
+        "sh.brew.bottle.digest": "41c3c42b773f4a02cdd9e4f7724e10aea9b6bd1ee2a78408fb02083725a1443f",
+        "sh.brew.bottle.size": "234381",
+        "sh.brew.bottle.installed_size": "859802",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.7-37-gaeed5eb\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1750156087,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f4ddb3dcb12d674bc386959022fde9df802435c977b5093fb36acd0ff35dc07c",
+      "size": 2028,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.66.0.arm64_sonoma",
+        "sh.brew.bottle.digest": "85e76ae188d10f4d83851ef00582a643f2705f253ff51094c343a0cc027c2f58",
+        "sh.brew.bottle.size": "235107",
+        "sh.brew.bottle.installed_size": "861698",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.7-37-gaeed5eb\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1750156087,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:651f434646c5bc08d2b0d39f880f2b57e8cf2e047533ed9644d698cdd313cdd8",
+      "size": 2031,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.66.0.arm64_ventura",
+        "sh.brew.bottle.digest": "cd939c459dadf040f5268d14496986d3884ab19b95e5bd342bd9478f6f10d701",
+        "sh.brew.bottle.size": "235825",
+        "sh.brew.bottle.installed_size": "862426",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.7-37-gaeed5eb\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1750156087,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:9903eefe1a2d095abab9e26a55e822dab8672cfb73c1aa74a965fac12262d7ec",
+      "size": 2012,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.66.0.sonoma",
+        "sh.brew.bottle.digest": "ad8bf90461b2644c68a52eac9f1bee68878a646d8f66cd4440e9896b8bb9df3d",
+        "sh.brew.bottle.size": "232771",
+        "sh.brew.bottle.installed_size": "825036",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.7-37-gaeed5eb\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1750156087,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:3ba08c124d5ed58e78462f30767561eaa679df1f1b5ecd1a43e9da97346410d2",
+      "size": 2015,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.66.0.ventura",
+        "sh.brew.bottle.digest": "ca3275b8e548d6a0e3a614c7cf03f32ac9142917f270ee95e19489211e5b0ec7",
+        "sh.brew.bottle.size": "233008",
+        "sh.brew.bottle.installed_size": "845276",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.7-37-gaeed5eb\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1750156087,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:4c6f101c5f76572218570d7212500498eeb78cea50d8a3fe7f4acdf6aad4c256",
+      "size": 2094,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.66.0.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "1ffa3bde661552df4e257400ac387aee06b9e2ef4d9ad4822c6b8ad571e2d488",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "267425",
+        "sh.brew.bottle.installed_size": "981462",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.7-37-gaeed5eb\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1750156087,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-06-18T03:50:54Z",
+    "org.opencontainers.image.description": "HTTP/2 C Library",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/libnghttp2",
+    "org.opencontainers.image.licenses": "MIT",
+    "org.opencontainers.image.ref.name": "1.66.0",
+    "org.opencontainers.image.revision": "ae412e483352850959c7709941dfa15057c7d27e",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/ae412e483352850959c7709941dfa15057c7d27e/Formula/lib/libnghttp2.rb",
+    "org.opencontainers.image.title": "libnghttp2",
+    "org.opencontainers.image.url": "https://nghttp2.org/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.66.0"
+  }
+}

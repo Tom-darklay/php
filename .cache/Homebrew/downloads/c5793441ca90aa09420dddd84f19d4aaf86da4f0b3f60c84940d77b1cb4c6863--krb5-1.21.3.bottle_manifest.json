@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:32cf979e5572fab125581d2ba589350d2581f0c2ee21bc467c58695af276934f",
+      "size": 2923,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.21.3.arm64_monterey",
+        "sh.brew.bottle.digest": "b776903543fdcbf9af790c1ee6a6197b51bd00ad4f67c1f03e1741a352b0a756",
+        "sh.brew.bottle.size": "1330797",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.7-17-gd293ac1\",\"changed_files\":[\"bin/compile_et\",\"bin/krb5-config\",\"lib/pkgconfig/gssrpc.pc\",\"lib/pkgconfig/kadm-client.pc\",\"lib/pkgconfig/kadm-server.pc\",\"lib/pkgconfig/kdb.pc\",\"lib/pkgconfig/krb5-gssapi.pc\",\"lib/pkgconfig/krb5.pc\",\"lib/pkgconfig/mit-krb5-gssapi.pc\",\"lib/pkgconfig/mit-krb5.pc\",\"share/man/man5/krb5.conf.5\",\"share/man/man7/kerberos.7\"],\"source_modified_time\":1719432130,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.3.1\",\"revision\":0,\"pkg_version\":\"3.3.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/k5srvutil,bin/ktutil,bin/uuclient,bin/krb5-config,bin/kinit,bin/kpasswd,bin/kdestroy,bin/kvno,bin/gss-client,bin/compile_et,bin/sclient,bin/kswitch,bin/kadmin,bin/sim_client,bin/klist,sbin/kproplog,sbin/krb5kdc,sbin/gss-server,sbin/sserver,sbin/kprop,sbin/kadmin.local,sbin/kdb5_util,sbin/kpropd,sbin/sim_server,sbin/kadmind,sbin/uuserver,sbin/krb5-send-pr"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f4cc5e8f42086b11261bfcfc7343703d5051839861355172a23b949964a4b1c6",
+      "size": 2917,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.21.3.arm64_sonoma",
+        "sh.brew.bottle.digest": "c7e8ec4458b77cb3bdc1bea7b6db6f6dfa6bb6c377cc0e6bd48f6d3f89d98f6b",
+        "sh.brew.bottle.size": "1326510",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.7-17-gd293ac1\",\"changed_files\":[\"bin/compile_et\",\"bin/krb5-config\",\"lib/pkgconfig/gssrpc.pc\",\"lib/pkgconfig/kadm-client.pc\",\"lib/pkgconfig/kadm-server.pc\",\"lib/pkgconfig/kdb.pc\",\"lib/pkgconfig/krb5-gssapi.pc\",\"lib/pkgconfig/krb5.pc\",\"lib/pkgconfig/mit-krb5-gssapi.pc\",\"lib/pkgconfig/mit-krb5.pc\",\"share/man/man5/krb5.conf.5\",\"share/man/man7/kerberos.7\"],\"source_modified_time\":1719432130,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.3.1\",\"revision\":0,\"pkg_version\":\"3.3.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"dunno\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/k5srvutil,bin/ktutil,bin/uuclient,bin/krb5-config,bin/kinit,bin/kpasswd,bin/kdestroy,bin/kvno,bin/gss-client,bin/compile_et,bin/sclient,bin/kswitch,bin/kadmin,bin/sim_client,bin/klist,sbin/kproplog,sbin/krb5kdc,sbin/gss-server,sbin/sserver,sbin/kprop,sbin/kadmin.local,sbin/kdb5_util,sbin/kpropd,sbin/sim_server,sbin/kadmind,sbin/uuserver,sbin/krb5-send-pr"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e968477090bb89a60abd5847f48f16b69853d2c00462206666d99b7d0b81982c",
+      "size": 2920,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.21.3.arm64_ventura",
+        "sh.brew.bottle.digest": "e13b0f482b86a0139a13b482c4203540d1da19e82f29abd11ce155179a847c78",
+        "sh.brew.bottle.size": "1326501",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.7-17-gd293ac1\",\"changed_files\":[\"bin/compile_et\",\"bin/krb5-config\",\"lib/pkgconfig/gssrpc.pc\",\"lib/pkgconfig/kadm-client.pc\",\"lib/pkgconfig/kadm-server.pc\",\"lib/pkgconfig/kdb.pc\",\"lib/pkgconfig/krb5-gssapi.pc\",\"lib/pkgconfig/krb5.pc\",\"lib/pkgconfig/mit-krb5-gssapi.pc\",\"lib/pkgconfig/mit-krb5.pc\",\"share/man/man5/krb5.conf.5\",\"share/man/man7/kerberos.7\"],\"source_modified_time\":1719432130,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.3.1\",\"revision\":0,\"pkg_version\":\"3.3.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/k5srvutil,bin/ktutil,bin/uuclient,bin/krb5-config,bin/kinit,bin/kpasswd,bin/kdestroy,bin/kvno,bin/gss-client,bin/compile_et,bin/sclient,bin/kswitch,bin/kadmin,bin/sim_client,bin/klist,sbin/kproplog,sbin/krb5kdc,sbin/gss-server,sbin/sserver,sbin/kprop,sbin/kadmin.local,sbin/kdb5_util,sbin/kpropd,sbin/sim_server,sbin/kadmind,sbin/uuserver,sbin/krb5-send-pr"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:0238db415e06949b47f53b29a8814e043c8621aca897e1950f0aa7e68a0d947e",
+      "size": 3060,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.21.3.monterey",
+        "sh.brew.bottle.digest": "625e89432d8dc4a6571ae3db24cdd793f0bd058cff43c09eb565b41c7012ca9e",
+        "sh.brew.bottle.size": "1349227",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.7-17-gd293ac1\",\"changed_files\":[\"bin/compile_et\",\"bin/krb5-config\",\"lib/pkgconfig/gssrpc.pc\",\"lib/pkgconfig/kadm-client.pc\",\"lib/pkgconfig/kadm-server.pc\",\"lib/pkgconfig/kdb.pc\",\"lib/pkgconfig/krb5-gssapi.pc\",\"lib/pkgconfig/krb5.pc\",\"lib/pkgconfig/mit-krb5-gssapi.pc\",\"lib/pkgconfig/mit-krb5.pc\",\"share/examples/krb5/kdc.conf\",\"share/man/man1/krb5-config.1\",\"share/man/man5/kdc.conf.5\",\"share/man/man5/krb5.conf.5\",\"share/man/man7/kerberos.7\",\"share/man/man8/kpropd.8\",\"share/man/man8/sserver.8\"],\"source_modified_time\":1719432130,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.3.1\",\"revision\":0,\"pkg_version\":\"3.3.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/k5srvutil,bin/ktutil,bin/uuclient,bin/krb5-config,bin/kinit,bin/kpasswd,bin/kdestroy,bin/kvno,bin/gss-client,bin/compile_et,bin/sclient,bin/kswitch,bin/kadmin,bin/sim_client,bin/klist,sbin/kproplog,sbin/krb5kdc,sbin/gss-server,sbin/sserver,sbin/kprop,sbin/kadmin.local,sbin/kdb5_util,sbin/kpropd,sbin/sim_server,sbin/kadmind,sbin/uuserver,sbin/krb5-send-pr"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d91cc25f52ac70188052bc482d0dac91290a4941fda8833828bad9a309ff7033",
+      "size": 3054,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.21.3.sonoma",
+        "sh.brew.bottle.digest": "2ceff13b1041a0c1fe479069725c95cc0297cb221a616b4e4be107a745660d46",
+        "sh.brew.bottle.size": "1317404",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.7-17-gd293ac1\",\"changed_files\":[\"bin/compile_et\",\"bin/krb5-config\",\"lib/pkgconfig/gssrpc.pc\",\"lib/pkgconfig/kadm-client.pc\",\"lib/pkgconfig/kadm-server.pc\",\"lib/pkgconfig/kdb.pc\",\"lib/pkgconfig/krb5-gssapi.pc\",\"lib/pkgconfig/krb5.pc\",\"lib/pkgconfig/mit-krb5-gssapi.pc\",\"lib/pkgconfig/mit-krb5.pc\",\"share/examples/krb5/kdc.conf\",\"share/man/man1/krb5-config.1\",\"share/man/man5/kdc.conf.5\",\"share/man/man5/krb5.conf.5\",\"share/man/man7/kerberos.7\",\"share/man/man8/kpropd.8\",\"share/man/man8/sserver.8\"],\"source_modified_time\":1719432130,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.3.1\",\"revision\":0,\"pkg_version\":\"3.3.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"penryn\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/k5srvutil,bin/ktutil,bin/uuclient,bin/krb5-config,bin/kinit,bin/kpasswd,bin/kdestroy,bin/kvno,bin/gss-client,bin/compile_et,bin/sclient,bin/kswitch,bin/kadmin,bin/sim_client,bin/klist,sbin/kproplog,sbin/krb5kdc,sbin/gss-server,sbin/sserver,sbin/kprop,sbin/kadmin.local,sbin/kdb5_util,sbin/kpropd,sbin/sim_server,sbin/kadmind,sbin/uuserver,sbin/krb5-send-pr"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:bb89f40ac136501e3748f9cdd1dd722e72cf10ece1e303ae43b1d1fbd8b5a56b",
+      "size": 3057,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.21.3.ventura",
+        "sh.brew.bottle.digest": "af7bd61f35af7725018817b4625b664f61efd4370d3fa6e0171bb49b968ab0b9",
+        "sh.brew.bottle.size": "1335406",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.7-17-gd293ac1\",\"changed_files\":[\"bin/compile_et\",\"bin/krb5-config\",\"lib/pkgconfig/gssrpc.pc\",\"lib/pkgconfig/kadm-client.pc\",\"lib/pkgconfig/kadm-server.pc\",\"lib/pkgconfig/kdb.pc\",\"lib/pkgconfig/krb5-gssapi.pc\",\"lib/pkgconfig/krb5.pc\",\"lib/pkgconfig/mit-krb5-gssapi.pc\",\"lib/pkgconfig/mit-krb5.pc\",\"share/examples/krb5/kdc.conf\",\"share/man/man1/krb5-config.1\",\"share/man/man5/kdc.conf.5\",\"share/man/man5/krb5.conf.5\",\"share/man/man7/kerberos.7\",\"share/man/man8/kpropd.8\",\"share/man/man8/sserver.8\"],\"source_modified_time\":1719432130,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.3.1\",\"revision\":0,\"pkg_version\":\"3.3.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/k5srvutil,bin/ktutil,bin/uuclient,bin/krb5-config,bin/kinit,bin/kpasswd,bin/kdestroy,bin/kvno,bin/gss-client,bin/compile_et,bin/sclient,bin/kswitch,bin/kadmin,bin/sim_client,bin/klist,sbin/kproplog,sbin/krb5kdc,sbin/gss-server,sbin/sserver,sbin/kprop,sbin/kadmin.local,sbin/kdb5_util,sbin/kpropd,sbin/sim_server,sbin/kadmind,sbin/uuserver,sbin/krb5-send-pr"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:24f00dd6bff075ef61099f279c360b6d4993daad13ee065d2905ca426e06eb78",
+      "size": 3238,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.21.3.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "f5b4cafedb315e92a31a0a5d87e33f7826952bcc5c093ba65817c61247799601",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "1702032",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.7-17-gd293ac1\",\"changed_files\":[\"bin/compile_et\",\"bin/krb5-config\",\"lib/pkgconfig/gssrpc.pc\",\"lib/pkgconfig/kadm-client.pc\",\"lib/pkgconfig/kadm-server.pc\",\"lib/pkgconfig/kdb.pc\",\"lib/pkgconfig/krb5-gssapi.pc\",\"lib/pkgconfig/krb5.pc\",\"lib/pkgconfig/mit-krb5-gssapi.pc\",\"lib/pkgconfig/mit-krb5.pc\",\"share/man/man5/krb5.conf.5\",\"share/man/man7/kerberos.7\"],\"source_modified_time\":1719432130,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.3.1\",\"revision\":0,\"pkg_version\":\"3.3.1\",\"declared_directly\":true},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"libedit\",\"version\":\"20240517-3.1\",\"revision\":0,\"pkg_version\":\"20240517-3.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.4\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/kvno,bin/klist,bin/gss-client,bin/sim_client,bin/sclient,bin/kinit,bin/kpasswd,bin/ksu,bin/compile_et,bin/k5srvutil,bin/uuclient,bin/kdestroy,bin/kadmin,bin/ktutil,bin/kswitch,bin/krb5-config,sbin/kprop,sbin/krb5kdc,sbin/kdb5_util,sbin/kadmind,sbin/krb5-send-pr,sbin/uuserver,sbin/gss-server,sbin/kproplog,sbin/sserver,sbin/sim_server,sbin/kadmin.local,sbin/kpropd"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b53502bd0fc4a319c10e171d5aa33bbbe10b2d2c0b7bce09676b3a2b2eeacb64",
+      "size": 3040,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.21.3.arm64_sequoia",
+        "sh.brew.bottle.digest": "75d0ce70b754c159e642f7e9afff27add08203423792f34c240a20ea014bfcec",
+        "sh.brew.bottle.size": "1320307",
+        "sh.brew.bottle.installed_size": "5867002",
+        "sh.brew.license": "LicenseRef-Homebrew-cannot-represent",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.20-36-gf0be97f\",\"changed_files\":[\"bin/compile_et\",\"bin/krb5-config\",\"lib/pkgconfig/gssrpc.pc\",\"lib/pkgconfig/kadm-client.pc\",\"lib/pkgconfig/kadm-server.pc\",\"lib/pkgconfig/kdb.pc\",\"lib/pkgconfig/krb5-gssapi.pc\",\"lib/pkgconfig/krb5.pc\",\"lib/pkgconfig/mit-krb5-gssapi.pc\",\"lib/pkgconfig/mit-krb5.pc\",\"share/man/man5/krb5.conf.5\",\"share/man/man7/kerberos.7\"],\"source_modified_time\":1719432130,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-07-02\",\"revision\":0,\"pkg_version\":\"2024-07-02\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.3.2\",\"revision\":0,\"pkg_version\":\"3.3.2\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15\",\"cpu_family\":\"dunno\",\"xcode\":\"16.0\",\"clt\":\"16.0.0.0.1.1724870825\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/k5srvutil,bin/ktutil,bin/uuclient,bin/krb5-config,bin/kinit,bin/kpasswd,bin/kdestroy,bin/kvno,bin/gss-client,bin/compile_et,bin/sclient,bin/kswitch,bin/kadmin,bin/sim_client,bin/klist,sbin/kproplog,sbin/krb5kdc,sbin/gss-server,sbin/sserver,sbin/kprop,sbin/kadmin.local,sbin/kdb5_util,sbin/kpropd,sbin/sim_server,sbin/kadmind,sbin/uuserver,sbin/krb5-send-pr"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c9c266ac85ab50e5ca547d677c2b34807fa2f7e5e99f86566b65bffb4a0985fe",
+      "size": 3356,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.21.3.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "e81ba4d9e5a7aea638f48dde6a7bc678dfc324771b6a58dc23d441e0ec80de27",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "1741355",
+        "sh.brew.bottle.installed_size": "8500678",
+        "sh.brew.license": "LicenseRef-Homebrew-cannot-represent",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.24-276-gfec5b64\",\"changed_files\":[\"bin/compile_et\",\"bin/krb5-config\",\"lib/pkgconfig/gssrpc.pc\",\"lib/pkgconfig/kadm-client.pc\",\"lib/pkgconfig/kadm-server.pc\",\"lib/pkgconfig/kdb.pc\",\"lib/pkgconfig/krb5-gssapi.pc\",\"lib/pkgconfig/krb5.pc\",\"lib/pkgconfig/mit-krb5-gssapi.pc\",\"lib/pkgconfig/mit-krb5.pc\",\"share/man/man5/krb5.conf.5\",\"share/man/man7/kerberos.7\"],\"source_modified_time\":1719432130,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-02-25\",\"revision\":0,\"pkg_version\":\"2025-02-25\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.4.1\",\"revision\":0,\"pkg_version\":\"3.4.1\",\"declared_directly\":true},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"libedit\",\"version\":\"20250104-3.1\",\"revision\":0,\"pkg_version\":\"20250104-3.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/kadmin,bin/kpasswd,bin/kvno,bin/kdestroy,bin/krb5-config,bin/gss-client,bin/kinit,bin/uuclient,bin/sclient,bin/kswitch,bin/ktutil,bin/klist,bin/sim_client,bin/ksu,bin/k5srvutil,bin/compile_et,sbin/kpropd,sbin/kadmin.local,sbin/gss-server,sbin/kprop,sbin/sserver,sbin/sim_server,sbin/kproplog,sbin/uuserver,sbin/kadmind,sbin/kdb5_util,sbin/krb5kdc,sbin/krb5-send-pr"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-06-27",
+    "org.opencontainers.image.description": "Network authentication protocol",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/krb5",
+    "org.opencontainers.image.license": "Cannot Represent",
+    "org.opencontainers.image.ref.name": "1.21.3",
+    "org.opencontainers.image.revision": "ebddd09487929f5e0521315422f9d4cc8512a15d",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/ebddd09487929f5e0521315422f9d4cc8512a15d/Formula/k/krb5.rb",
+    "org.opencontainers.image.title": "krb5",
+    "org.opencontainers.image.url": "https://web.mit.edu/kerberos/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.21.3"
+  }
+}

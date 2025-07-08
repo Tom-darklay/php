@@ -1,0 +1,14 @@
+2025-06-27 14:20:09.975 [info] Extension host with pid 1593 started
+2025-06-27 14:20:09.976 [info] Lock '/home/tom-darklay/.vscode-server/data/User/workspaceStorage/9dd4a4e52c7ce15e232cb9643cd67ca7/vscode.lock': Lock acquired.
+2025-06-27 14:20:10.100 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-06-27 14:20:10.101 [info] ExtensionService#_doActivateExtension vscode.php-language-features, startup: false, activationEvent: 'onLanguage:php'
+2025-06-27 14:20:10.220 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-06-27 14:20:10.312 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-06-27 14:20:10.312 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-06-27 14:20:10.458 [info] Eager extensions activated
+2025-06-27 14:20:10.458 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-06-27 14:20:10.459 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-06-27 14:20:10.459 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-06-27 22:36:58.112 [info] Extension host terminating: received terminate message from renderer
+2025-06-27 22:36:58.115 [info] Lock '/home/tom-darklay/.vscode-server/data/User/workspaceStorage/9dd4a4e52c7ce15e232cb9643cd67ca7/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-06-27 22:36:58.150 [info] Extension host with pid 1593 exiting with code 0

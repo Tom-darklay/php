@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:a917031c508e092255fdc86d280617170cba492516952d4c9c47b7e34f4d7a96",
+      "size": 2102,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "a71102b55f4d06b91b438222adbdb7dc221fa8b335744773aaece9d671abb527",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "248461",
+        "sh.brew.bottle.installed_size": "911365",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.6-14-g11f4d30\",\"changed_files\":[\"lib/pkgconfig/libffi.pc\"],\"source_modified_time\":1749590443,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:ca7387f03b69b0b7b4d46700b2b681b98124b0100412a520a0733402f72f2a12",
+      "size": 2044,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.arm64_sequoia",
+        "sh.brew.bottle.digest": "48eb150271830a3c7da1a28485bd7252c38de09764485b25cf90c0ec93a20be5",
+        "sh.brew.bottle.size": "220097",
+        "sh.brew.bottle.installed_size": "825571",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.6-14-g11f4d30\",\"changed_files\":[\"lib/pkgconfig/libffi.pc\"],\"source_modified_time\":1749590443,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:da3529ae6fd82f62d09d06c3626ccf6c1e8a52e5d009ebe3dddb4eb38b6445cf",
+      "size": 2041,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.arm64_sonoma",
+        "sh.brew.bottle.digest": "45087c0c963358486ef2b1ef0d40ddb20ec63e7fb3b921d8a3568891be8b4b48",
+        "sh.brew.bottle.size": "220030",
+        "sh.brew.bottle.installed_size": "825859",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.6-14-g11f4d30\",\"changed_files\":[\"lib/pkgconfig/libffi.pc\"],\"source_modified_time\":1749590443,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:63ed537e0db7220b8811c63f26de277d299ea457a349ef95f93144833e1efd4a",
+      "size": 2044,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.arm64_ventura",
+        "sh.brew.bottle.digest": "87b515b6ce34421bbb4d4dfacb5b915ba36d73fb1465389ad74c56880c0d85ac",
+        "sh.brew.bottle.size": "220024",
+        "sh.brew.bottle.installed_size": "825827",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.6-14-g11f4d30\",\"changed_files\":[\"lib/pkgconfig/libffi.pc\"],\"source_modified_time\":1749590443,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:24fa7793d32443b98bf581739a5203f9fef323132aac1ec20a26b1f22816b5af",
+      "size": 2025,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.sonoma",
+        "sh.brew.bottle.digest": "2e2b8886c994abb887b1ffad984ed78bda1323eded54bbd4809e8c3a6d48ae45",
+        "sh.brew.bottle.size": "235892",
+        "sh.brew.bottle.installed_size": "717509",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.6-14-g11f4d30\",\"changed_files\":[\"lib/pkgconfig/libffi.pc\"],\"source_modified_time\":1749590443,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b5bbd2dd71402c3a3cb31fff6fffe3ba616bb94aa84e2625b6a635de1e4a058b",
+      "size": 2028,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.ventura",
+        "sh.brew.bottle.digest": "895087d2591f6e5b2a828370adfcc8615890a09d4638d30ea105822c4590d4f3",
+        "sh.brew.bottle.size": "236282",
+        "sh.brew.bottle.installed_size": "750413",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.6-14-g11f4d30\",\"changed_files\":[\"lib/pkgconfig/libffi.pc\"],\"source_modified_time\":1749590443,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:29eeae00e834d044abee919829bb00e940ff30e66be438c474ff4e8816c18ba7",
+      "size": 2107,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.5.1.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "2109450cd961d89edfdf8b0fce916dd9c5c63a15f52a97c443412a62b2ca8264",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "253545",
+        "sh.brew.bottle.installed_size": "829645",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.6-14-g11f4d30\",\"changed_files\":[\"lib/pkgconfig/libffi.pc\"],\"source_modified_time\":1749590443,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-06-10T23:20:33Z",
+    "org.opencontainers.image.description": "Portable Foreign Function Interface library",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/libffi",
+    "org.opencontainers.image.licenses": "MIT",
+    "org.opencontainers.image.ref.name": "3.5.1",
+    "org.opencontainers.image.revision": "47160df9b979fd873a97749aa3ede0c686dbdb14",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/47160df9b979fd873a97749aa3ede0c686dbdb14/Formula/lib/libffi.rb",
+    "org.opencontainers.image.title": "libffi",
+    "org.opencontainers.image.url": "https://sourceware.org/libffi/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "3.5.1"
+  }
+}

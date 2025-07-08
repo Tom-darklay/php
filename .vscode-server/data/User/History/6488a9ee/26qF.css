@@ -1,0 +1,6 @@
+.mv{
+    position: relative;
+    background: url(../img/mv.jpg) no-repeat center/cover;
+    height: 100vh;
+    width: 100;
+}

@@ -1,0 +1,20 @@
+.header{
+    background: #ff188a;
+    height: 70px;
+    color: #fff;
+}
+
+.wrap{
+    column-count: 3;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.item{
+    
+}
+.footer{
+    background: #f7ea00;
+    height: 70px;
+    color: #fff;
+}

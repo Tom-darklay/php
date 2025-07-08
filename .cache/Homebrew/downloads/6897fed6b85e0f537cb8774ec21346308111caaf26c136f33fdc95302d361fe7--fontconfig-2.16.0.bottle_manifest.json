@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e3994eb76092bf9f27dca00392349dd58a6b0cb30639ff946f43df29aaf48328",
+      "size": 2556,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.16.0.arm64_sequoia",
+        "sh.brew.bottle.digest": "c3a7405dd151a87f72e7f99c95150da1fc8320ee817c3a17f15a493e1e01057c",
+        "sh.brew.bottle.size": "387536",
+        "sh.brew.bottle.installed_size": "1553955",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-58-gf0f03f9\",\"changed_files\":[\".bottle/etc/fonts/conf.d/README\",\".bottle/etc/fonts/fonts.conf\",\"lib/pkgconfig/fontconfig.pc\"],\"source_modified_time\":1737127086,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"libpng\",\"version\":\"1.6.45\",\"revision\":0,\"pkg_version\":\"1.6.45\",\"declared_directly\":false},{\"full_name\":\"freetype\",\"version\":\"2.13.3\",\"revision\":0,\"pkg_version\":\"2.13.3\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/fc-list,bin/fc-pattern,bin/fc-validate,bin/fc-query,bin/fc-cache,bin/fc-cat,bin/fc-match,bin/fc-conflist,bin/fc-scan"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:9689b27ecb0f17d25e0fa70c038e2d465af80087d7b3f7761a251484e9762790",
+      "size": 2555,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.16.0.arm64_sonoma",
+        "sh.brew.bottle.digest": "3ddfba863428fbb47be87178f2beaedd1a2c248724a3ce421c3f20bbecb035f1",
+        "sh.brew.bottle.size": "387559",
+        "sh.brew.bottle.installed_size": "1553957",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-58-gf0f03f9\",\"changed_files\":[\".bottle/etc/fonts/conf.d/README\",\".bottle/etc/fonts/fonts.conf\",\"lib/pkgconfig/fontconfig.pc\"],\"source_modified_time\":1737127086,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"libpng\",\"version\":\"1.6.45\",\"revision\":0,\"pkg_version\":\"1.6.45\",\"declared_directly\":false},{\"full_name\":\"freetype\",\"version\":\"2.13.3\",\"revision\":0,\"pkg_version\":\"2.13.3\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/fc-list,bin/fc-pattern,bin/fc-validate,bin/fc-query,bin/fc-cache,bin/fc-cat,bin/fc-match,bin/fc-conflist,bin/fc-scan"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:cecefcc5cfa14448960448353c2c6d9d7d84241fb41a30f03aee36add85b5d0c",
+      "size": 2558,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.16.0.arm64_ventura",
+        "sh.brew.bottle.digest": "9af1bb1acad87514d53aa77cab95e15200794466c4618e9f96446b2113aa6dba",
+        "sh.brew.bottle.size": "387535",
+        "sh.brew.bottle.installed_size": "1554213",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-58-gf0f03f9\",\"changed_files\":[\".bottle/etc/fonts/conf.d/README\",\".bottle/etc/fonts/fonts.conf\",\"lib/pkgconfig/fontconfig.pc\"],\"source_modified_time\":1737127086,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"libpng\",\"version\":\"1.6.45\",\"revision\":0,\"pkg_version\":\"1.6.45\",\"declared_directly\":false},{\"full_name\":\"freetype\",\"version\":\"2.13.3\",\"revision\":0,\"pkg_version\":\"2.13.3\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/fc-list,bin/fc-pattern,bin/fc-validate,bin/fc-query,bin/fc-cache,bin/fc-cat,bin/fc-match,bin/fc-conflist,bin/fc-scan"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:76529b63ab5a70ae7ab04ff2d09e2a37c21e890e807b92ec2f7ab96ce85b945f",
+      "size": 2539,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.16.0.sonoma",
+        "sh.brew.bottle.digest": "37befec606c968bf0e3664d53a0cef5fbc013aa851f1c3d534b8f5f7a5af1de1",
+        "sh.brew.bottle.size": "372332",
+        "sh.brew.bottle.installed_size": "1165251",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-58-gf0f03f9\",\"changed_files\":[\".bottle/etc/fonts/conf.d/README\",\".bottle/etc/fonts/fonts.conf\",\"lib/pkgconfig/fontconfig.pc\"],\"source_modified_time\":1737127086,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"libpng\",\"version\":\"1.6.45\",\"revision\":0,\"pkg_version\":\"1.6.45\",\"declared_directly\":false},{\"full_name\":\"freetype\",\"version\":\"2.13.3\",\"revision\":0,\"pkg_version\":\"2.13.3\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/fc-list,bin/fc-pattern,bin/fc-validate,bin/fc-query,bin/fc-cache,bin/fc-cat,bin/fc-match,bin/fc-conflist,bin/fc-scan"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:715a407e6aa807f3ab53f4c194eb98b4b47faa890570786bedb90ba3b08e7dfa",
+      "size": 2542,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.16.0.ventura",
+        "sh.brew.bottle.digest": "e09a65225015698a10e7c185d5de1d5b0976a672d57d5e8d65096b2bd03bb9fd",
+        "sh.brew.bottle.size": "381221",
+        "sh.brew.bottle.installed_size": "1362507",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-58-gf0f03f9\",\"changed_files\":[\".bottle/etc/fonts/conf.d/README\",\".bottle/etc/fonts/fonts.conf\",\"lib/pkgconfig/fontconfig.pc\"],\"source_modified_time\":1737127086,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"libpng\",\"version\":\"1.6.45\",\"revision\":0,\"pkg_version\":\"1.6.45\",\"declared_directly\":false},{\"full_name\":\"freetype\",\"version\":\"2.13.3\",\"revision\":0,\"pkg_version\":\"2.13.3\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/fc-list,bin/fc-pattern,bin/fc-validate,bin/fc-query,bin/fc-cache,bin/fc-cat,bin/fc-match,bin/fc-conflist,bin/fc-scan"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6292054a3a67cfb8c4984ce43386e187efa728acd662b66c3e982846d0881ee8",
+      "size": 3572,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.16.0.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "040b8c1ce9fd3d3022f26e1400b19b757cfd993da9e819c5c0956d3a38f42f00",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "462264",
+        "sh.brew.bottle.installed_size": "1708880",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-58-gf0f03f9\",\"changed_files\":[\".bottle/etc/fonts/conf.d/README\",\".bottle/etc/fonts/fonts.conf\",\"lib/pkgconfig/fontconfig.pc\"],\"source_modified_time\":1737127086,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":false},{\"full_name\":\"libpng\",\"version\":\"1.6.45\",\"revision\":0,\"pkg_version\":\"1.6.45\",\"declared_directly\":false},{\"full_name\":\"bzip2\",\"version\":\"1.0.8\",\"revision\":0,\"pkg_version\":\"1.0.8\",\"declared_directly\":true},{\"full_name\":\"freetype\",\"version\":\"2.13.3\",\"revision\":0,\"pkg_version\":\"2.13.3\",\"declared_directly\":true},{\"full_name\":\"expat\",\"version\":\"2.6.4\",\"revision\":0,\"pkg_version\":\"2.6.4\",\"declared_directly\":true},{\"full_name\":\"libxcrypt\",\"version\":\"4.4.38\",\"revision\":0,\"pkg_version\":\"4.4.38\",\"declared_directly\":false},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"readline\",\"version\":\"8.2.13\",\"revision\":0,\"pkg_version\":\"8.2.13\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.48.0\",\"revision\":0,\"pkg_version\":\"3.48.0\",\"declared_directly\":false},{\"full_name\":\"util-linux\",\"version\":\"2.40.4\",\"revision\":0,\"pkg_version\":\"2.40.4\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/fc-list,bin/fc-conflist,bin/fc-pattern,bin/fc-cache,bin/fc-match,bin/fc-cat,bin/fc-scan,bin/fc-query,bin/fc-validate"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:a4de2f5943e71ef7692eb6762947ec0b98b30aaea08e921f2f0c96fe8bce934f",
+      "size": 3568,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.16.0.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "a976210901014cc178e600d4e80df3f4d4c3bf86b67aabeacbe5fe27b8363d92",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "493025",
+        "sh.brew.bottle.installed_size": "2699143",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.24-276-gfec5b64\",\"changed_files\":[\".bottle/etc/fonts/conf.d/README\",\".bottle/etc/fonts/fonts.conf\",\"lib/pkgconfig/fontconfig.pc\"],\"source_modified_time\":1737127086,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":false},{\"full_name\":\"libpng\",\"version\":\"1.6.47\",\"revision\":0,\"pkg_version\":\"1.6.47\",\"declared_directly\":false},{\"full_name\":\"bzip2\",\"version\":\"1.0.8\",\"revision\":0,\"pkg_version\":\"1.0.8\",\"declared_directly\":true},{\"full_name\":\"freetype\",\"version\":\"2.13.3\",\"revision\":0,\"pkg_version\":\"2.13.3\",\"declared_directly\":true},{\"full_name\":\"expat\",\"version\":\"2.7.0\",\"revision\":0,\"pkg_version\":\"2.7.0\",\"declared_directly\":true},{\"full_name\":\"libxcrypt\",\"version\":\"4.4.38\",\"revision\":0,\"pkg_version\":\"4.4.38\",\"declared_directly\":false},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"readline\",\"version\":\"8.2.13\",\"revision\":0,\"pkg_version\":\"8.2.13\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.49.1\",\"revision\":0,\"pkg_version\":\"3.49.1\",\"declared_directly\":false},{\"full_name\":\"util-linux\",\"version\":\"2.40.4\",\"revision\":0,\"pkg_version\":\"2.40.4\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/fc-scan,bin/fc-list,bin/fc-validate,bin/fc-match,bin/fc-cache,bin/fc-query,bin/fc-cat,bin/fc-conflist,bin/fc-pattern"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-01-17T17:03:17Z",
+    "org.opencontainers.image.description": "XML-based font configuration API for X Windows",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/fontconfig",
+    "org.opencontainers.image.licenses": "MIT",
+    "org.opencontainers.image.ref.name": "2.16.0",
+    "org.opencontainers.image.revision": "31fc7a724f454531af59b9836cfc109d6a192ece",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/31fc7a724f454531af59b9836cfc109d6a192ece/Formula/f/fontconfig.rb",
+    "org.opencontainers.image.title": "fontconfig",
+    "org.opencontainers.image.url": "https://wiki.freedesktop.org/www/Software/fontconfig/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "2.16.0"
+  }
+}

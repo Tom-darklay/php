@@ -1,0 +1,58 @@
+<?php
+$status_codes = [
+    [
+        'code' =>  '102',
+        'meaning' => 'Processing',
+        'description' => '処理中である'
+    ],
+    [
+        'code' =>  '200',
+        'meaning' => 'OK',
+        'description' => 'リクエストが正常に成功できた'
+    ],
+    [
+        'code' =>  '301',
+        'meaning' => 'Moved Permanetly',
+        'description' => 'リクエストしたリソースが恒久的に移動されている'
+    ],
+    [
+        'code' =>  '304',
+        'meaning' => 'Not Modified',
+        'description' => 'リクエストしたリソースは更新されていない'
+    ],
+    [
+        'code' =>  '400',
+        'meaning' => '',
+        'description' => ''
+    ],
+    [
+        'code' =>  '',
+        'meaning' => '',
+        'description' => ''
+    ],
+    [
+        'code' =>  '',
+        'meaning' => '',
+        'description' => ''
+    ],
+    [
+        'code' =>  '',
+        'meaning' => '',
+        'description' => ''
+    ],
+    [
+        'code' =>  '',
+        'meaning' => '',
+        'description' => ''
+    ],
+    [
+        'code' =>  '',
+        'meaning' => '',
+        'description' => ''
+    ],
+    [
+        'code' =>  '',
+        'meaning' => '',
+        'description' => ''
+    ],
+]

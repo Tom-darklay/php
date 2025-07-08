@@ -1,0 +1,22 @@
+2025-06-27 14:20:08.914 [info] 
+
+
+
+
+2025-06-27 14:20:08.914 [info] Extension host agent started.
+2025-06-27 14:20:09.188 [info] [127.0.0.1][e223539c][ManagementConnection] New connection established.
+2025-06-27 14:20:09.203 [info] ComputeTargetPlatform: linux-x64
+2025-06-27 14:20:09.358 [info] [127.0.0.1][a2828daa][ExtensionHostConnection] New connection established.
+2025-06-27 14:20:09.359 [info] [127.0.0.1][9c064ff9][ManagementConnection] New connection established.
+2025-06-27 14:20:09.481 [info] [127.0.0.1][a2828daa][ExtensionHostConnection] <1593> Launched Extension Host Process.
+2025-06-27 14:20:09.537 [info] [127.0.0.1][5ed3c363][ExtensionHostConnection] New connection established.
+2025-06-27 14:20:09.554 [info] [127.0.0.1][5ed3c363][ExtensionHostConnection] <1615> Launched Extension Host Process.
+2025-06-27 14:20:11.804 [info] ComputeTargetPlatform: linux-x64
+2025-06-27 17:48:09.671 [info] [127.0.0.1][e223539c][ManagementConnection] The client has reconnected.
+2025-06-27 17:48:09.736 [info] [127.0.0.1][9c064ff9][ManagementConnection] The client has reconnected.
+2025-06-27 17:48:09.822 [info] [127.0.0.1][a2828daa][ExtensionHostConnection] The client has reconnected.
+2025-06-27 17:48:09.905 [info] [127.0.0.1][5ed3c363][ExtensionHostConnection] The client has reconnected.
+2025-06-27 22:36:56.108 [info] [127.0.0.1][9c064ff9][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-06-27 22:36:56.215 [info] [127.0.0.1][5ed3c363][ExtensionHostConnection] <1615> Extension Host Process exited with code: 0, signal: null.
+2025-06-27 22:36:58.111 [info] [127.0.0.1][e223539c][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-06-27 22:36:58.171 [info] [127.0.0.1][a2828daa][ExtensionHostConnection] <1593> Extension Host Process exited with code: 0, signal: null.

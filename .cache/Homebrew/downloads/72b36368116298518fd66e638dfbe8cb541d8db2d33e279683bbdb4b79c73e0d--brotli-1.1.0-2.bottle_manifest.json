@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:af8367fddc81736fec5f0c8bdc027ccd74ca8fb6251d6f047393f125a8c25b94",
+      "size": 2185,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.1.0.arm64_sequoia.2",
+        "sh.brew.bottle.digest": "64750425b7578860d8b6a75fdb187408667f7d6523169e8dc29528bbc15309f0",
+        "sh.brew.bottle.size": "749531",
+        "sh.brew.bottle.installed_size": "1811783",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.17-20-g55475cb\",\"changed_files\":[\"lib/pkgconfig/libbrotlicommon.pc\",\"lib/pkgconfig/libbrotlidec.pc\",\"lib/pkgconfig/libbrotlienc.pc\"],\"source_modified_time\":1693306829,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/brotli"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d1cd8452bbc705a2e9bae545b36c5deeee1d8092920d1281046dd4cefb745759",
+      "size": 2184,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.1.0.arm64_sonoma.2",
+        "sh.brew.bottle.digest": "e75e7d3e86aba0f1a48f59bab9d819dbdd52c22259fb893ff1e796ca4dc9be75",
+        "sh.brew.bottle.size": "749516",
+        "sh.brew.bottle.installed_size": "1811785",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.17-20-g55475cb\",\"changed_files\":[\"lib/pkgconfig/libbrotlicommon.pc\",\"lib/pkgconfig/libbrotlidec.pc\",\"lib/pkgconfig/libbrotlienc.pc\"],\"source_modified_time\":1693306829,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/brotli"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:2fa03fd1354cdc5a49d6c6a376b624c307d96b55d3fa43c5ee2a24578226cf4b",
+      "size": 2187,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.1.0.arm64_ventura.2",
+        "sh.brew.bottle.digest": "531d7745ef045b6fe35a32f852d377a9bed6ea8a2c26828d8e18ce8388c1346e",
+        "sh.brew.bottle.size": "751844",
+        "sh.brew.bottle.installed_size": "1829409",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.17-20-g55475cb\",\"changed_files\":[\"lib/pkgconfig/libbrotlicommon.pc\",\"lib/pkgconfig/libbrotlidec.pc\",\"lib/pkgconfig/libbrotlienc.pc\"],\"source_modified_time\":1693306829,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/brotli"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d559a8e39788be35fc59c62ea633ac46a56acd16a6d92449449bcfaa79f3f58c",
+      "size": 2168,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.1.0.sonoma.2",
+        "sh.brew.bottle.digest": "8934e84777d1c6f63d6e4c07213731c9af1b7a66d5f0a6b3ef0bb6d56bb63a86",
+        "sh.brew.bottle.size": "765575",
+        "sh.brew.bottle.installed_size": "1729607",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.17-20-g55475cb\",\"changed_files\":[\"lib/pkgconfig/libbrotlicommon.pc\",\"lib/pkgconfig/libbrotlidec.pc\",\"lib/pkgconfig/libbrotlienc.pc\"],\"source_modified_time\":1693306829,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/brotli"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:76f305ef76a77122f5fdab4a94feb6e61b9897dc38826d95ee1567946a6149a7",
+      "size": 2171,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.1.0.ventura.2",
+        "sh.brew.bottle.digest": "59cbd7977b1e037c70d43e339dec2a8631d1360ceb4aa1f4a7780e2c4fef3540",
+        "sh.brew.bottle.size": "766907",
+        "sh.brew.bottle.installed_size": "1823927",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.17-20-g55475cb\",\"changed_files\":[\"lib/pkgconfig/libbrotlicommon.pc\",\"lib/pkgconfig/libbrotlidec.pc\",\"lib/pkgconfig/libbrotlienc.pc\"],\"source_modified_time\":1693306829,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/brotli"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:20e035fda926eccfa0631c05b30dd9c6e9f93aecfca6fc4b38de766bf3be583e",
+      "size": 2250,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.1.0.x86_64_linux.2",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "e1502cc6efe4e7b2835b1a8cb34536acee19d3c48ea3a440b57d88e5cab2ca81",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "780576",
+        "sh.brew.bottle.installed_size": "1927558",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.17-20-g55475cb\",\"changed_files\":[\"lib/pkgconfig/libbrotlicommon.pc\",\"lib/pkgconfig/libbrotlidec.pc\",\"lib/pkgconfig/libbrotlienc.pc\"],\"source_modified_time\":1693306829,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/brotli"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:ccd7739d7ece5deb1d385db311e3a13e66398dcc076d9c509244394efe28fd6e",
+      "size": 2246,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.1.0.arm64_linux.2",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "72028690302ef20e9dcf10cd6405a8d8b736688ebd4ad7203078ee57be0f92fe",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "785274",
+        "sh.brew.bottle.installed_size": "2017685",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.24-276-gfec5b64\",\"changed_files\":[\"lib/pkgconfig/libbrotlicommon.pc\",\"lib/pkgconfig/libbrotlidec.pc\",\"lib/pkgconfig/libbrotlienc.pc\"],\"source_modified_time\":1693306829,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/brotli"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-01-22T12:20:13Z",
+    "org.opencontainers.image.description": "Generic-purpose lossless compression algorithm by Google",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/brotli",
+    "org.opencontainers.image.licenses": "MIT",
+    "org.opencontainers.image.ref.name": "1.1.0-2",
+    "org.opencontainers.image.revision": "e90393b525678fa571736c00d1522fee6f5fdfe7",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/e90393b525678fa571736c00d1522fee6f5fdfe7/Formula/b/brotli.rb",
+    "org.opencontainers.image.title": "brotli",
+    "org.opencontainers.image.url": "https://github.com/google/brotli",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.1.0"
+  }
+}

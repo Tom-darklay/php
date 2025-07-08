@@ -1,0 +1,12 @@
+.title {
+  position: relative;
+  display: inline-block;
+  padding: 0 55px;
+}
+.title:before,
+.title:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    
+}

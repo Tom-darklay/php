@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c8155b9433d36a556539fa701383710febe2788d199e4706b3498ea6363284d6",
+      "size": 2274,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.24.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "552ea942fcb9f35324efe30f6465f1938987c80d9a391c34b22f3e81a1191a2d",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "166423",
+        "sh.brew.bottle.installed_size": "518103",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.2-27-gc9f58f8\",\"changed_files\":[\"lib/cmake/libdeflate/libdeflate-targets.cmake\",\"lib/pkgconfig/libdeflate.pc\"],\"source_modified_time\":1746990157,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/libdeflate-gunzip,bin/libdeflate-gzip"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:228d08c8d48c45883308be291719a3fc8f8c15683bab60284d86e5f42a527621",
+      "size": 2216,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.24.arm64_sequoia",
+        "sh.brew.bottle.digest": "187850054c03e9417b2234ab30efa87b93a029b31e28fcb95b169579217ad333",
+        "sh.brew.bottle.size": "113305",
+        "sh.brew.bottle.installed_size": "334862",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.2-27-gc9f58f8\",\"changed_files\":[\"lib/cmake/libdeflate/libdeflate-targets.cmake\",\"lib/pkgconfig/libdeflate.pc\"],\"source_modified_time\":1746990157,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/libdeflate-gzip,bin/libdeflate-gunzip"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7aacab8a305f69bd4f4cf6adc1a3dd5e3b4b71700d4dc81bc3833a6e5470721c",
+      "size": 2213,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.24.arm64_sonoma",
+        "sh.brew.bottle.digest": "b0672b22ba14406d032136734bb5852125bbe61c651253a3ed1820d7196557a2",
+        "sh.brew.bottle.size": "111032",
+        "sh.brew.bottle.installed_size": "332094",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.2-27-gc9f58f8\",\"changed_files\":[\"lib/cmake/libdeflate/libdeflate-targets.cmake\",\"lib/pkgconfig/libdeflate.pc\"],\"source_modified_time\":1746990157,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/libdeflate-gzip,bin/libdeflate-gunzip"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7e0bb8cfdcf5af5d6e9b0be4f27f99610a1298ad9e09e4cd7d696c1d3356a9db",
+      "size": 2216,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.24.arm64_ventura",
+        "sh.brew.bottle.digest": "66411c4bcde1c756aaa09c46dd3e70e3b3992843efd5c795c23b0750a2f58002",
+        "sh.brew.bottle.size": "110905",
+        "sh.brew.bottle.installed_size": "331902",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.2-27-gc9f58f8\",\"changed_files\":[\"lib/cmake/libdeflate/libdeflate-targets.cmake\",\"lib/pkgconfig/libdeflate.pc\"],\"source_modified_time\":1746990157,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/libdeflate-gzip,bin/libdeflate-gunzip"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:bd0e8b90158cea91ff44a509237d542a7ee0a47d9885d8251b8b840255eb6da0",
+      "size": 2197,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.24.sonoma",
+        "sh.brew.bottle.digest": "2e7067afa9095766f5ea81162c05028e50d433bd334162874974598841fb9415",
+        "sh.brew.bottle.size": "123164",
+        "sh.brew.bottle.installed_size": "283581",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.2-27-gc9f58f8\",\"changed_files\":[\"lib/cmake/libdeflate/libdeflate-targets.cmake\",\"lib/pkgconfig/libdeflate.pc\"],\"source_modified_time\":1746990157,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/libdeflate-gzip,bin/libdeflate-gunzip"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:349737eaf8a56cb1b7ccb42d9e668a8449f275d4f2bfc4d62c4a27970fe6ff63",
+      "size": 2200,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.24.ventura",
+        "sh.brew.bottle.digest": "879ece3dc6bbe8171520d17bb94f234df0a0eed235c99397ff053d8596ecd20a",
+        "sh.brew.bottle.size": "123496",
+        "sh.brew.bottle.installed_size": "345149",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.2-27-gc9f58f8\",\"changed_files\":[\"lib/cmake/libdeflate/libdeflate-targets.cmake\",\"lib/pkgconfig/libdeflate.pc\"],\"source_modified_time\":1746990157,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/libdeflate-gzip,bin/libdeflate-gunzip"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:a1972060e1fa94aff4666e2feda3cbc1db6f2c462f580f3feaf24d8dbb0a2564",
+      "size": 2279,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.24.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "784b1c1d1259c7b078883e0e14aabed1df975bf4eb483faea843cf2526032020",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "167477",
+        "sh.brew.bottle.installed_size": "392865",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.5.2-27-gc9f58f8\",\"changed_files\":[\"lib/cmake/libdeflate/libdeflate-targets.cmake\",\"lib/pkgconfig/libdeflate.pc\"],\"source_modified_time\":1746990157,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/libdeflate-gunzip,bin/libdeflate-gzip"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-05-12T12:04:24Z",
+    "org.opencontainers.image.description": "Heavily optimized DEFLATE/zlib/gzip compression and decompression",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/libdeflate",
+    "org.opencontainers.image.licenses": "MIT",
+    "org.opencontainers.image.ref.name": "1.24",
+    "org.opencontainers.image.revision": "141fb05dfdca42ff2e5c7058ab0e53b0f725130d",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/141fb05dfdca42ff2e5c7058ab0e53b0f725130d/Formula/lib/libdeflate.rb",
+    "org.opencontainers.image.title": "libdeflate",
+    "org.opencontainers.image.url": "https://github.com/ebiggers/libdeflate",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.24"
+  }
+}

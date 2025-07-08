@@ -1,0 +1,5 @@
+<?php
+$
+$switch(Saburo){
+    case 
+}

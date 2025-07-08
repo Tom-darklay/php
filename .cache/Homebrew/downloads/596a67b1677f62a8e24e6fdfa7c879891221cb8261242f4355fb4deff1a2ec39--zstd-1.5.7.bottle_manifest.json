@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6529708316234d242e41b4cd3b0ff82fae630086976c7e154464139582e0b000",
+      "size": 2485,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.7.arm64_sequoia",
+        "sh.brew.bottle.digest": "b039c851ef22617804576274872c33727ebb3a0b5e0db2ab62e0d8a97ec9605a",
+        "sh.brew.bottle.size": "785498",
+        "sh.brew.bottle.installed_size": "2262585",
+        "sh.brew.license": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.21-62-g27a9032\",\"changed_files\":[\"lib/pkgconfig/libzstd.pc\"],\"source_modified_time\":1739923464,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"pkg_version\":\"1.10.0\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.6.4\",\"revision\":0,\"pkg_version\":\"5.6.4\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/unzstd,bin/pzstd,bin/zstdless,bin/zstdgrep,bin/zstd,bin/zstdcat,bin/zstdmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:12a35a16157b98215c8bc8bcd8340e23ec49dafbb294cd7a71b952e081316deb",
+      "size": 2484,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.7.arm64_sonoma",
+        "sh.brew.bottle.digest": "af7a39452f08144cb27f8f9c31feafd46beca7eb4dd3047c49925800e00c6e7a",
+        "sh.brew.bottle.size": "785466",
+        "sh.brew.bottle.installed_size": "2262491",
+        "sh.brew.license": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.21-62-g27a9032\",\"changed_files\":[\"lib/pkgconfig/libzstd.pc\"],\"source_modified_time\":1739923464,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"pkg_version\":\"1.10.0\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.6.4\",\"revision\":0,\"pkg_version\":\"5.6.4\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/unzstd,bin/pzstd,bin/zstdless,bin/zstdgrep,bin/zstd,bin/zstdcat,bin/zstdmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:0243d99596d7432b4a447e409dae0e7375a657a588abe4469960c611eb8ac6ab",
+      "size": 2487,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.7.arm64_ventura",
+        "sh.brew.bottle.digest": "56faac95df2a57e866c23339db384c5b3fe7d58984314c1a0bba2823123e0972",
+        "sh.brew.bottle.size": "788950",
+        "sh.brew.bottle.installed_size": "2261419",
+        "sh.brew.license": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.21-62-g27a9032\",\"changed_files\":[\"lib/pkgconfig/libzstd.pc\"],\"source_modified_time\":1739923464,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"pkg_version\":\"1.10.0\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.6.4\",\"revision\":0,\"pkg_version\":\"5.6.4\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/unzstd,bin/pzstd,bin/zstdless,bin/zstdgrep,bin/zstd,bin/zstdcat,bin/zstdmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b30c1bf584e89b8473f8a81b1faa48bc4e2c57c592460c96c86edbcec9f36788",
+      "size": 2468,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.7.sonoma",
+        "sh.brew.bottle.digest": "fa320bd56f0b839438336ae22fa6f404522e53f8297d72de04355f5483324499",
+        "sh.brew.bottle.size": "924527",
+        "sh.brew.bottle.installed_size": "2419584",
+        "sh.brew.license": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.21-62-g27a9032\",\"changed_files\":[\"lib/pkgconfig/libzstd.pc\"],\"source_modified_time\":1739923464,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"pkg_version\":\"1.10.0\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.6.4\",\"revision\":0,\"pkg_version\":\"5.6.4\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/unzstd,bin/pzstd,bin/zstdless,bin/zstdgrep,bin/zstd,bin/zstdcat,bin/zstdmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:2c714cd38a48040592e292fbf8f38554756a1d7d2a121bcf23803c84c9980f15",
+      "size": 2471,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.7.ventura",
+        "sh.brew.bottle.digest": "a109e4645ddd9a1f091f082b525b5ef5032d3568c016c3ec657f63068c068cc4",
+        "sh.brew.bottle.size": "922558",
+        "sh.brew.bottle.installed_size": "2488320",
+        "sh.brew.license": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.21-62-g27a9032\",\"changed_files\":[\"lib/pkgconfig/libzstd.pc\"],\"source_modified_time\":1739923464,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"pkg_version\":\"1.10.0\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.6.4\",\"revision\":0,\"pkg_version\":\"5.6.4\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/unzstd,bin/pzstd,bin/zstdless,bin/zstdgrep,bin/zstd,bin/zstdcat,bin/zstdmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:9856a270657c329358518c8ccf36918f504d3f3cf6368a8cc2ffc361c34fb681",
+      "size": 2692,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.7.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "4748929efb3666f0fd60451479cb306991c75fc6a84253e81828354185f4a23b",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "1114240",
+        "sh.brew.bottle.installed_size": "3079611",
+        "sh.brew.license": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.21-62-g27a9032\",\"changed_files\":[\"lib/pkgconfig/libzstd.pc\"],\"source_modified_time\":1739923464,\"stdlib\":\"libstdcxx\",\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"pkg_version\":\"1.10.0\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.6.4\",\"revision\":0,\"pkg_version\":\"5.6.4\",\"declared_directly\":true},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/unzstd,bin/zstdgrep,bin/pzstd,bin/zstd,bin/zstdless,bin/zstdmt,bin/zstdcat"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:a84956fac38d0ea314e49a7cb2e001351a7ad7aafda5a681001cf3bb0b5801a7",
+      "size": 2688,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.7.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "c37f70b21f32017d893b751f9d3d1f7b10e7b742b35a1d7c7c1d357a35e14cb0",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "1068051",
+        "sh.brew.bottle.installed_size": "3143250",
+        "sh.brew.license": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.24-276-gfec5b64\",\"changed_files\":[\"lib/pkgconfig/libzstd.pc\"],\"source_modified_time\":1739923464,\"stdlib\":\"libstdcxx\",\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"pkg_version\":\"1.10.0\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.6.4\",\"revision\":0,\"pkg_version\":\"5.6.4\",\"declared_directly\":true},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/pzstd,bin/zstdmt,bin/zstdcat,bin/unzstd,bin/zstdgrep,bin/zstdless,bin/zstd"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c42592a5c29fe0d24e5819569d255d0a2c2e179548ae60c40d8e2bf4a3eb8fc8",
+      "size": 2512,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 15"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.7.sequoia",
+        "sh.brew.bottle.digest": "bcfccd14315dedf3291f77682702f80711fb8829bd14a53431d60204eb99ec32",
+        "sh.brew.bottle.size": "945455",
+        "sh.brew.bottle.installed_size": "2490965",
+        "sh.brew.license": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.26-117-gad75e9b\",\"changed_files\":[\"lib/pkgconfig/libzstd.pc\"],\"source_modified_time\":1739923464,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"lz4\",\"version\":\"1.10.0\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"1.10.0\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/unzstd,bin/pzstd,bin/zstdless,bin/zstdgrep,bin/zstd,bin/zstdcat,bin/zstdmt"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-02-19T23:22:17Z",
+    "org.opencontainers.image.description": "Zstandard is a real-time compression algorithm",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/zstd",
+    "org.opencontainers.image.licenses": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+    "org.opencontainers.image.ref.name": "1.5.7",
+    "org.opencontainers.image.revision": "5d92a9adc4e7760b652a32be0a1b29f6333df4a1",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/5d92a9adc4e7760b652a32be0a1b29f6333df4a1/Formula/z/zstd.rb",
+    "org.opencontainers.image.title": "zstd",
+    "org.opencontainers.image.url": "https://facebook.github.io/zstd/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.5.7"
+  }
+}

@@ -1,0 +1,103 @@
+<!--メタデータタグ-->
+<!--headの中に記述するため、bodyには記載しない-->
+<!--headタグはbodyタグとは独立して、bodyタグの上部に書かれている-->
+
+<!--title　ページのタイトル名を入れる-->
+<head>
+    <title>株式会社estra</title>
+</head>
+
+<!--meta ブラウザに表示されないそのページの付加情報を定義するタグ-->
+<head>
+    <meta charset="UTF-8">
+</head>
+
+<!--link 現在の文書を関連する別の文書を指定する-->
+<!--rel属性　linkタグで指定した文章をの関係性を表す-->
+<!--href属性　href属性で文章があるパスを指定する-->
+<head>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!--ファビコンの設定-->
+<!--ファビコンとはブラウザでサイトを開いた際にタブに表示されるアイコンのこと-->
+<!--<link rel="icon" href="./imgから画像選択-->
+<head>
+    <link rel="icon" href="./img/ffxiv_20211126_215455_991.png">
+</head>
+
+<!--スマホのアイコン表示を設定する-->
+<head>
+    <link rel="apple-touch-icon"
+    sizes="180*180"
+    href="./img/ffxiv_20220103_214411_871.png"
+    />
+</head>
+
+<!--OGPの設定-->
+<!--OGPとは、SNSでサイトURLそシェアした際に、Webサイトのタイトルや画像、ディスクリプションわかりやすく伝えるもの-->
+
+<!--OGPの設定方法-->
+<head 
+    prefix="og: http://ogp.me/nS# fb: http://ogp.me/ms/ fb# prefix属性: http://ogp.me/ns/ prefix属性#">
+    <meta property="og:title" content="　ページのタイトル" />
+    <meta property="og:url" content="　ページのurl" />
+    <meta property="og:type" content="　ページの種類" />
+    <meta property="og:description" content="　ページの説明" />
+    <meta property="og:imeage" content="　サムネの画像のURL" />
+</head>
+
+<!--OGPを使用する宣言
+<head 
+    prefix="og: http://ogp.me/nS# fb: http://ogp.me/ms/ fb# prefix属性: http://ogp.me/ns/ prefix属性#">
+OGPを使用することを宣言するタグ。「prefix属性」という部分の記載方法は２つ。webサイトのページに応じて記載内容を変更する-->
+
+<!--トップページの設定
+<head 
+    prefix="og: http://ogp.me/nS# fb: http://ogp.me/ms/ fb# website: http://ogp.me/ns/ website#">
+トップページの場合はprefix属性の部分を「website」に変更する-->
+
+<!--記事ページの設定
+<head 
+    prefix="og: http://ogp.me/nS# fb: http://ogp.me/ms/ fb# article: http://ogp.me/ns/ article#">
+記事ページの場合はprefix属性の部分を「article」に変更する-->
+
+<!--ページタイトルの設定
+<meta property="og:title" content="　ページのタイトル" />
+20文字以内で設定を推奨-->
+
+<!--ページのＵＲＬの指定
+<meta property="og:url" content="　ページのurl" />
+必ず絶対パスでの記述をする-->
+
+<!--ページの種類
+<meta property="og:type" content="　ページの種類" />
+TOPページの場合は「website」
+記事ページは「article」を指定する-->
+
+<!--ページの説明文
+    <meta property="og:description" content="　ページの説明" />
+ページの説明文の指定
+基本的にはディスクリプションの内容を記述する
+文字数を900文字以内で設定すると文字が
+見切れずに表示することができる-->
+
+<!--ページのサムネイル画像
+<meta property="og:imeage" content="　サムネの画像のURL" />
+画像のURLは絶対パスで指定する-->
+
+<!--twitterでシェアする際の設定
+<teitter:card カードの種類を記載する>
+<meta name="twitter:card" content="summary">
+カードは以下の通り
+・summary
+・summarylargeimage
+・phioto
+・gallery
+・app
+
+<teitter:site　ツイッターのIDを記述する>
+カードにtwitterのIDを表示することができる
+<meta name="twitter:site" content="@Twitter_ID">
+-->
+

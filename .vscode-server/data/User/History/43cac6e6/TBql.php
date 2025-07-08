@@ -1,0 +1,13 @@
+<?php
+$a=15;
+$b=3;
+$c=10;
+$d=5;
+
+$answer1=$a/=$d;
+$answer2=$b*=$d;
+
+echo $answer1;
+echo <be  />;
+
+

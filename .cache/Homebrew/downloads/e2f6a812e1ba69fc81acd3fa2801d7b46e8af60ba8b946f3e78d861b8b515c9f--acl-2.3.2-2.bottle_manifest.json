@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:18848ac4994d5505f45996a2667aa6ed448ed382a3f52eae0e03d7dee624e834",
+      "size": 2255,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.3.2.arm64_linux.2",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "df5af5425e87eda102251eacdf2a56622bfbda1b285441d438186d471cbd4cb7",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "142192",
+        "sh.brew.bottle.installed_size": "1043048",
+        "sh.brew.license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.24-276-gfec5b64\",\"changed_files\":[\"lib/pkgconfig/libacl.pc\"],\"source_modified_time\":1706072297,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/getfacl,bin/setfacl,bin/chacl"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:546d2b03d81ef598cb833f5a793c8edaf3b581ccf536b1fb1db1928748eac139",
+      "size": 2259,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.3.2.x86_64_linux.2",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "65c9042358cb23a7510fb0a52f938e5b4e48d32c1a19c756165c6c814dd5146e",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "138140",
+        "sh.brew.bottle.installed_size": "743530",
+        "sh.brew.license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.24-276-gfec5b64\",\"changed_files\":[\"lib/pkgconfig/libacl.pc\"],\"source_modified_time\":1706072297,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/setfacl,bin/getfacl,bin/chacl"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-03-19T15:47:01Z",
+    "org.opencontainers.image.description": "Commands for manipulating POSIX access control lists",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/acl",
+    "org.opencontainers.image.licenses": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+    "org.opencontainers.image.ref.name": "2.3.2-2",
+    "org.opencontainers.image.revision": "d63e977c6e72ba793402ff0e61fd55bacfa372a1",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/d63e977c6e72ba793402ff0e61fd55bacfa372a1/Formula/a/acl.rb",
+    "org.opencontainers.image.title": "acl",
+    "org.opencontainers.image.url": "https://savannah.nongnu.org/projects/acl/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "2.3.2"
+  }
+}
