@@ -1,0 +1,32 @@
+2025-07-12 16:33:08.984 [info] Extension host with pid 2241 started
+2025-07-12 16:33:08.990 [info] Lock '/home/tom-darklay/.vscode-server/data/User/workspaceStorage/1ee4c2d82f60abdce3f1686c43ec50f4/vscode.lock': Lock acquired.
+2025-07-12 16:33:09.018 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-12 16:33:09.122 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-07-12 16:33:09.235 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-07-12 16:33:09.235 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-07-12 16:33:09.334 [info] Eager extensions activated
+2025-07-12 16:33:09.334 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-12 16:33:09.335 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-07-12 16:33:09.335 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-07-12 16:33:09.781 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-12 16:33:09.782 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-12 16:33:09.782 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-12 16:33:13.996 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2025-07-12 16:33:13.996 [info] ExtensionService#_doActivateExtension george-alisson.html-preview-vscode, startup: false, activationEvent: 'onLanguage:html'
+2025-07-12 16:48:43.042 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 16:49:33.968 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:19:43.955 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:19:48.567 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:19:53.186 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:19:57.805 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:20:12.579 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:20:07.456 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:20:12.081 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:20:16.759 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:20:21.426 [warning] [Decorations] CAPPING events from decorations provider vscode.git 288
+2025-07-12 17:33:19.889 [info] ExtensionService#_doActivateExtension vscode.tunnel-forwarding, startup: false, activationEvent: 'onTunnel'
+2025-07-12 17:39:44.625 [warning] [Decorations] CAPPING events from decorations provider vscode.git 340
+2025-07-12 18:13:51.934 [warning] [Decorations] CAPPING events from decorations provider vscode.git 340
+2025-07-12 18:13:51.937 [info] Extension host terminating: received terminate message from renderer
+2025-07-12 18:13:51.939 [info] Lock '/home/tom-darklay/.vscode-server/data/User/workspaceStorage/1ee4c2d82f60abdce3f1686c43ec50f4/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-07-12 18:13:51.998 [info] Extension host with pid 2241 exiting with code 0

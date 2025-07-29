@@ -1,3 +1,0 @@
-2025-06-20 16:45:39.522 [info] ログ レベル: Info
-2025-06-20 16:45:39.568 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
-2025-06-20 16:53:08.678 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_loadAssignableUsers] Failed to load assignable user(s) for coachtech-material/php: Error: No GitHub authentication session available.

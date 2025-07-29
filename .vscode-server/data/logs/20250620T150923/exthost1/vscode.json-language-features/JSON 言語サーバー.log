@@ -1,4 +1,0 @@
-2025-06-20 15:09:25.968 [info] l10n: Problems loading vscode-local:/c%3A/Users/lyche/.vscode/extensions/ms-ceintl.vscode-language-pack-ja-1.101.2025061109/translations/extensions/vscode.json-language-features.i18n.json : Error: Unsupported protocol
-2025-06-20 15:09:37.879 [info] read schema from vscode: vscode://schemas/launch
-2025-06-20 15:09:38.055 [info] schema change detected vscode://schemas/launch
-2025-06-20 15:09:38.057 [info] read schema from vscode: vscode://schemas/launch

@@ -394,7 +394,7 @@
 		"update": "cd ../vscode && npm run update-localization-extension ja"
 	},
 	"__metadata": {
-		"installedTimestamp": 1749877926716,
+		"installedTimestamp": 1752305622115,
 		"targetPlatform": "undefined",
 		"size": 1964754
 	}

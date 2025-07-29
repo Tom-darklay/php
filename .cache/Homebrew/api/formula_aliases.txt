@@ -87,7 +87,7 @@ go-feature-flag|go-feature-flag-relay-proxy
 jocr|gocr
 mp4box|gpac
 gradle@8|gradle
-grpc@1.73|grpc
+grpc@1.74|grpc
 gnu-scientific-library|gsl
 gtk|gtk+
 guile@3|guile
@@ -225,7 +225,7 @@ sem|schema-evolution-manager
 sfml@3|sfml
 6tunnel|sixtunnel
 skaffold@2.16|skaffold
-solr@9.8|solr
+solr@9.9|solr
 sphinx|sphinx-doc
 spidermonkey@128|spidermonkey
 sqlite3|sqlite
@@ -251,6 +251,7 @@ lukemftpd|tnftpd
 tomcat@11|tomcat
 libtcnative|tomcat-native
 traefik@3|traefik
+libtree-sitter|tree-sitter
 twolame|two-lame
 2ping|twoping
 tsc|typescript
@@ -258,7 +259,7 @@ ucm|unisonlang
 vimcat|vimpager
 libvips|vips
 wamr|wasm-micro-runtime
-wxwidgets@3.2|wxwidgets
+wxwidgets@3.3|wxwidgets
 yubikey-personalization|ykpers
 0install|zero-install
 0mq|zeromq

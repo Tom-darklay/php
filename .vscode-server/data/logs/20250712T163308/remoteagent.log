@@ -1,0 +1,35 @@
+2025-07-12 16:33:18.307 [info] 
+
+
+
+
+2025-07-12 16:33:18.307 [info] Extension host agent started.
+2025-07-12 16:33:08.407 [info] [127.0.0.1][433fafa9][ManagementConnection] New connection established.
+2025-07-12 16:33:08.439 [info] ComputeTargetPlatform: linux-x64
+2025-07-12 16:33:08.502 [info] [127.0.0.1][a6ee4a52][ExtensionHostConnection] New connection established.
+2025-07-12 16:33:08.506 [info] [127.0.0.1][a6ee4a52][ExtensionHostConnection] <2241> Launched Extension Host Process.
+2025-07-12 16:33:08.526 [info] [127.0.0.1][a6ee4a52][ExtensionHostConnection] <2241><stderr> Error reading NLS messages file /home/tom-darklay/.vscode-server/data/clp/86319b5a5e463d86a4c1db4167dcd953.ja/2901c5ac6db8a986a5666c3af51ff804d05af0d4/nls.messages.json: Error: ENOENT: no such file or directory, open '/home/tom-darklay/.vscode-server/data/clp/86319b5a5e463d86a4c1db4167dcd953.ja/2901c5ac6db8a986a5666c3af51ff804d05af0d4/nls.messages.json'
+
+2025-07-12 16:33:10.713 [info] ComputeTargetPlatform: linux-x64
+2025-07-12 16:33:40.375 [info] Getting Manifest... ms-ceintl.vscode-language-pack-ja
+2025-07-12 16:33:40.375 [info] Getting Manifest... ms-ceintl.vscode-language-pack-ja
+2025-07-12 16:33:40.405 [info] Installing extension: ms-ceintl.vscode-language-pack-ja {"productVersion":{"version":"1.102.0","date":"2025-07-09T22:11:02.719Z"},"pinned":false,"operation":3,"isApplicationScoped":true,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/tom-darklay/.vscode-server/extensions/extensions.json","external":"file:///home/tom-darklay/.vscode-server/extensions/extensions.json","path":"/home/tom-darklay/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2025-07-12 16:33:40.412 [info] Extension is already requested to install ms-ceintl.vscode-language-pack-ja file:///home/tom-darklay/.vscode-server/extensions/extensions.json
+2025-07-12 16:33:41.348 [info] Extension signature verification result for ms-ceintl.vscode-language-pack-ja: Success. Internal Code: 0. Executed: true. Duration: 699ms.
+2025-07-12 16:33:41.401 [info] Extracted extension to file:///home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.102.2025070909: ms-ceintl.vscode-language-pack-ja
+2025-07-12 16:33:41.408 [info] Renamed to /home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.102.2025070909
+2025-07-12 16:33:41.416 [info] Marked extension as removed ms-ceintl.vscode-language-pack-ja-1.101.2025061109
+2025-07-12 16:33:41.417 [info] Adding language packs from the extension ms-ceintl.vscode-language-pack-ja
+2025-07-12 16:33:41.431 [info] Extension installed successfully: ms-ceintl.vscode-language-pack-ja file:///home/tom-darklay/.vscode-server/extensions/extensions.json
+2025-07-12 16:33:42.054 [info] Downloaded extension to file:///home/tom-darklay/.vscode-server/data/CachedExtensionVSIXs/4aecdecc-a1e1-43ae-a906-217b839a9feb
+2025-07-12 16:33:42.056 [info] Installing extension: ms-ceintl.vscode-language-pack-ja {"productVersion":{"version":"1.102.0","date":"2025-07-09T22:11:02.719Z"},"pinned":false,"operation":3,"isApplicationScoped":true,"donotVerifySignature":false,"donotIncludePackAndDependencies":true,"keepExisting":true,"profileLocation":{"$mid":1,"fsPath":"/home/tom-darklay/.vscode-server/extensions/extensions.json","external":"file:///home/tom-darklay/.vscode-server/extensions/extensions.json","path":"/home/tom-darklay/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2025-07-12 16:33:42.056 [info] Installing the extension without checking dependencies and pack ms-ceintl.vscode-language-pack-ja
+2025-07-12 16:33:42.059 [info] Removed the extension from removed list: ms-ceintl.vscode-language-pack-ja
+2025-07-12 16:33:42.062 [info] Deleted existing extension from disk ms-ceintl.vscode-language-pack-ja /home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.101.2025061109
+2025-07-12 16:33:42.115 [info] Extracted extension to file:///home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.101.2025061109: ms-ceintl.vscode-language-pack-ja
+2025-07-12 16:33:42.121 [info] Renamed to /home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.101.2025061109
+2025-07-12 16:33:42.128 [info] Marked extension as removed ms-ceintl.vscode-language-pack-ja-1.102.2025070909
+2025-07-12 16:33:42.129 [info] Adding language packs from the extension ms-ceintl.vscode-language-pack-ja
+2025-07-12 16:33:42.141 [info] Extension installed successfully: ms-ceintl.vscode-language-pack-ja file:///home/tom-darklay/.vscode-server/extensions/extensions.json
+2025-07-12 18:13:51.932 [info] [127.0.0.1][433fafa9][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-07-12 18:13:52.022 [info] [127.0.0.1][a6ee4a52][ExtensionHostConnection] <2241> Extension Host Process exited with code: 0, signal: null.

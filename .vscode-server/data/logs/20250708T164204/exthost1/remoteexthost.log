@@ -1,0 +1,19 @@
+2025-07-08 16:42:05.204 [info] Extension host with pid 6795 started
+2025-07-08 16:42:05.204 [info] Lock '/home/tom-darklay/.vscode-server/data/User/workspaceStorage/b1898fe0cfa180ba183990faa86505d2/vscode.lock': Lock acquired.
+2025-07-08 16:42:05.252 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-08 16:42:05.252 [info] ExtensionService#_doActivateExtension vscode.php-language-features, startup: false, activationEvent: 'onLanguage:php'
+2025-07-08 16:42:05.372 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-07-08 16:42:05.488 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-07-08 16:42:05.488 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-07-08 16:42:05.599 [info] Eager extensions activated
+2025-07-08 16:42:05.599 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-08 16:42:05.599 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-07-08 16:42:05.599 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-07-08 16:42:05.973 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-08 16:42:05.974 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-08 16:42:05.974 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-08 16:42:16.897 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2025-07-08 16:42:16.898 [info] ExtensionService#_doActivateExtension george-alisson.html-preview-vscode, startup: false, activationEvent: 'onLanguage:html'
+2025-07-08 17:41:07.085 [info] Extension host terminating: received terminate message from renderer
+2025-07-08 17:41:07.086 [info] Lock '/home/tom-darklay/.vscode-server/data/User/workspaceStorage/b1898fe0cfa180ba183990faa86505d2/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-07-08 17:41:07.133 [info] Extension host with pid 6795 exiting with code 0
