@@ -227,3 +227,14 @@
 [2025-07-29T04:53:56.462325419Z][docker-desktop-user-distro] no need to symlink <HOME>/.azure to /mnt/c/Users/lyche/.azure: they are the same path already
 -------------------------------------------------------------------------------->8
 [2025-07-29T04:53:56.656290829Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/lyche/.docker/features.json, linkPath = ~/.docker/features.json
+-------------------------------------------------------------------------------->8
+[2025-08-06T07:32:32.710269840Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/lyche/.docker/contexts
+[2025-08-06T07:32:32.713559203Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/lyche/.docker/contexts: syncNoop
+-------------------------------------------------------------------------------->8
+[2025-08-06T07:32:32.872895147Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/lyche/.aws, linkPath = <HOME>/.aws
+[2025-08-06T07:32:32.874396714Z][docker-desktop-user-distro] no need to symlink <HOME>/.aws to /mnt/c/Users/lyche/.aws: they are the same path already
+-------------------------------------------------------------------------------->8
+[2025-08-06T07:32:33.056015013Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/lyche/.azure, linkPath = <HOME>/.azure
+[2025-08-06T07:32:33.057503628Z][docker-desktop-user-distro] no need to symlink <HOME>/.azure to /mnt/c/Users/lyche/.azure: they are the same path already
+-------------------------------------------------------------------------------->8
+[2025-08-06T07:32:33.233700214Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/lyche/.docker/features.json, linkPath = ~/.docker/features.json
