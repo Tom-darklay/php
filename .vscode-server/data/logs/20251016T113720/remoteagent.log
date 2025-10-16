@@ -1,0 +1,40 @@
+2025-10-16 11:37:20.604 [info] 
+
+
+
+
+2025-10-16 11:37:20.609 [info] Extension host agent started.
+2025-10-16 11:37:20.644 [info] Deleted marked for removal extension from disk ms-ceintl.vscode-language-pack-ja /home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.102.2025070909
+2025-10-16 11:37:20.851 [info] [127.0.0.1][51af4ee7][ManagementConnection] New connection established.
+2025-10-16 11:37:21.008 [info] [127.0.0.1][51b90b1d][ExtensionHostConnection] New connection established.
+2025-10-16 11:37:21.077 [info] [127.0.0.1][51b90b1d][ExtensionHostConnection] <1582> Launched Extension Host Process.
+2025-10-16 11:37:25.949 [info] Getting Manifest... ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:25.983 [info] Installing extension: ms-ceintl.vscode-language-pack-ja {"productVersion":{"version":"1.102.3","date":"2025-07-29T03:00:23.339Z"},"pinned":false,"operation":3,"isApplicationScoped":true,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/tom-darklay/.vscode-server/extensions/extensions.json","external":"file:///home/tom-darklay/.vscode-server/extensions/extensions.json","path":"/home/tom-darklay/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2025-10-16 11:37:54.989 [info] Extension signature verification result for ms-ceintl.vscode-language-pack-ja: Success. Internal Code: 0. Executed: true. Duration: 726ms.
+2025-10-16 11:37:55.053 [info] Extracted extension to file:///home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.102.2025071609: ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:55.060 [info] Renamed to /home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.102.2025071609
+2025-10-16 11:37:55.068 [info] Marked extension as removed ms-ceintl.vscode-language-pack-ja-1.101.2025061109
+2025-10-16 11:37:55.069 [info] Adding language packs from the extension ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:55.082 [info] Extension installed successfully: ms-ceintl.vscode-language-pack-ja file:///home/tom-darklay/.vscode-server/extensions/extensions.json
+2025-10-16 11:37:52.448 [info] Getting Manifest... ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:52.448 [info] Getting Manifest... ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:52.475 [info] Installing extension: ms-ceintl.vscode-language-pack-ja {"productVersion":{"version":"1.105.1","date":"2025-10-14T22:32:01.665Z"},"pinned":false,"operation":3,"isApplicationScoped":true,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/tom-darklay/.vscode-server/extensions/extensions.json","external":"file:///home/tom-darklay/.vscode-server/extensions/extensions.json","path":"/home/tom-darklay/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2025-10-16 11:37:52.484 [info] Extension is already requested to install ms-ceintl.vscode-language-pack-ja file:///home/tom-darklay/.vscode-server/extensions/extensions.json
+2025-10-16 11:37:53.967 [info] Extension signature verification result for ms-ceintl.vscode-language-pack-ja: Success. Internal Code: 0. Executed: true. Duration: 599ms.
+2025-10-16 11:37:54.014 [info] Extracted extension to file:///home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.105.2025101509: ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:54.020 [info] Renamed to /home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.105.2025101509
+2025-10-16 11:37:54.028 [info] Marked extension as removed ms-ceintl.vscode-language-pack-ja-1.102.2025071609
+2025-10-16 11:37:54.030 [info] Adding language packs from the extension ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:54.042 [info] Extension installed successfully: ms-ceintl.vscode-language-pack-ja file:///home/tom-darklay/.vscode-server/extensions/extensions.json
+2025-10-16 11:37:54.724 [info] Downloaded extension to file:///home/tom-darklay/.vscode-server/data/CachedExtensionVSIXs/ea91e9fb-3a47-449a-810c-994699471437
+2025-10-16 11:37:54.726 [info] Installing extension: ms-ceintl.vscode-language-pack-ja {"productVersion":{"version":"1.105.1","date":"2025-10-14T22:32:01.665Z"},"pinned":false,"operation":3,"isApplicationScoped":true,"donotVerifySignature":false,"donotIncludePackAndDependencies":true,"keepExisting":true,"profileLocation":{"$mid":1,"fsPath":"/home/tom-darklay/.vscode-server/extensions/extensions.json","external":"file:///home/tom-darklay/.vscode-server/extensions/extensions.json","path":"/home/tom-darklay/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2025-10-16 11:37:54.726 [info] Installing the extension without checking dependencies and pack ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:54.731 [info] Removed the extension from removed list: ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:54.734 [info] Deleted existing extension from disk ms-ceintl.vscode-language-pack-ja /home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.102.2025071609
+2025-10-16 11:37:54.779 [info] Extracted extension to file:///home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.102.2025071609: ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:54.785 [info] Renamed to /home/tom-darklay/.vscode-server/extensions/ms-ceintl.vscode-language-pack-ja-1.102.2025071609
+2025-10-16 11:37:54.790 [info] Marked extension as removed ms-ceintl.vscode-language-pack-ja-1.105.2025101509
+2025-10-16 11:37:54.791 [info] Adding language packs from the extension ms-ceintl.vscode-language-pack-ja
+2025-10-16 11:37:54.802 [info] Extension installed successfully: ms-ceintl.vscode-language-pack-ja file:///home/tom-darklay/.vscode-server/extensions/extensions.json
+2025-10-16 11:38:53.945 [info] [127.0.0.1][51af4ee7][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-10-16 11:38:53.976 [info] [127.0.0.1][51b90b1d][ExtensionHostConnection] <1582> Extension Host Process exited with code: 0, signal: null.
