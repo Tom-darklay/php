@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:744aea581f445ffc127da61fc531ae9bf15e4f0393ed7903219cacb2730857bb",
+      "size": 2106,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.1.arm64_sequoia",
+        "sh.brew.bottle.digest": "2cfb486c742fb8c46159b99a193f3c1ae221e7d460df6a01a0daf1bb33de0bb8",
+        "sh.brew.bottle.size": "361027",
+        "sh.brew.bottle.installed_size": "942285",
+        "sh.brew.license": "BSD-2-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-83-g55f399c\",\"changed_files\":[\"lib/pkgconfig/dav1d.pc\"],\"source_modified_time\":1737322434,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/dav1d"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:9b81d139433fb834496b6facf67ed4b74701f9099c8d51a963a721e10ef7f775",
+      "size": 2105,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.1.arm64_sonoma",
+        "sh.brew.bottle.digest": "1c9d516532c87c8a065e4d98750a3a2d187c1f89f4ddb569315a61055e7ada5d",
+        "sh.brew.bottle.size": "361035",
+        "sh.brew.bottle.installed_size": "942287",
+        "sh.brew.license": "BSD-2-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-83-g55f399c\",\"changed_files\":[\"lib/pkgconfig/dav1d.pc\"],\"source_modified_time\":1737322434,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/dav1d"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:15a8b925ff787649c117b10cf95ec78097e2e846acc44e279389f5df574db353",
+      "size": 2108,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.1.arm64_ventura",
+        "sh.brew.bottle.digest": "554aac9fa65b6d94e721c59a4974182d1d77e5be4ebc31f1408ec1e3fe460ae2",
+        "sh.brew.bottle.size": "362324",
+        "sh.brew.bottle.installed_size": "932271",
+        "sh.brew.license": "BSD-2-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-83-g55f399c\",\"changed_files\":[\"lib/pkgconfig/dav1d.pc\"],\"source_modified_time\":1737322434,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/dav1d"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:a4905de6b7157598eec3901f1595268a0e1b712d4d141de9f27b3704d7543b8b",
+      "size": 2090,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.1.sonoma",
+        "sh.brew.bottle.digest": "0eab150c56858a839a017d529f909abbd7c83092a8815d21e51787e060e79b4f",
+        "sh.brew.bottle.size": "781583",
+        "sh.brew.bottle.installed_size": "2395044",
+        "sh.brew.license": "BSD-2-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-83-g55f399c\",\"changed_files\":[\"lib/pkgconfig/dav1d.pc\"],\"source_modified_time\":1737322434,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/dav1d"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f262032d685ac5f504f530cb6588a42ced33f6bc29cb462b095af40006a44e23",
+      "size": 2093,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.1.ventura",
+        "sh.brew.bottle.digest": "d92bf92c696541ec5e5455329f4deb851098ee60203067992b5b28e40e375446",
+        "sh.brew.bottle.size": "783159",
+        "sh.brew.bottle.installed_size": "2423036",
+        "sh.brew.license": "BSD-2-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-83-g55f399c\",\"changed_files\":[\"lib/pkgconfig/dav1d.pc\"],\"source_modified_time\":1737322434,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/dav1d"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6e178080ade675dd892fcfdb176cab8124ee816ee389ef0316434a9963bd9760",
+      "size": 2172,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.1.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "a75a20ce3d5e586d5778c2a0a324175833352e2cc66ce2eff796dfec55fc867e",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "810751",
+        "sh.brew.bottle.installed_size": "2579249",
+        "sh.brew.license": "BSD-2-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.16-83-g55f399c\",\"changed_files\":[\"lib/pkgconfig/dav1d.pc\"],\"source_modified_time\":1737322434,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/dav1d"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7d255922bf3510b1231227ea6165fade0d3d5de6ab5efae8b69452a55823a5d7",
+      "size": 2168,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.1.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "15ef0f5a59a18f57a8af1f2b50d5fda7c85ccb47e9d7b8040a6315d73d7f90f2",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "397875",
+        "sh.brew.bottle.installed_size": "1084169",
+        "sh.brew.license": "BSD-2-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.4.24-276-gfec5b64\",\"changed_files\":[\"lib/pkgconfig/dav1d.pc\"],\"source_modified_time\":1737322434,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/dav1d"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d0f6e21033f9819c05d012052257039d5db50c5f0e6bfa16961b95b5662b6834",
+      "size": 2100,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 26"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.1.arm64_tahoe",
+        "sh.brew.bottle.digest": "827dcbe91d5be03f521bc0e1e5536f0665f82d517d3170b714106c672ff2eb64",
+        "sh.brew.bottle.size": "364934",
+        "sh.brew.bottle.installed_size": "937446",
+        "sh.brew.license": "BSD-2-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-33-g34be148\",\"changed_files\":[\"lib/pkgconfig/dav1d.pc\"],\"source_modified_time\":1737322434,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 26\",\"cpu_family\":\"dunno\",\"xcode\":\"26.0\",\"clt\":\"26.0.0.0.1.1756965055\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/dav1d"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-01-19T23:00:00Z",
+    "org.opencontainers.image.description": "AV1 decoder targeted to be small and fast",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/dav1d",
+    "org.opencontainers.image.licenses": "BSD-2-Clause",
+    "org.opencontainers.image.ref.name": "1.5.1",
+    "org.opencontainers.image.revision": "cb4d2e55eb836af1d6c0774da71126b60b4f0443",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/cb4d2e55eb836af1d6c0774da71126b60b4f0443/Formula/d/dav1d.rb",
+    "org.opencontainers.image.title": "dav1d",
+    "org.opencontainers.image.url": "https://code.videolan.org/videolan/dav1d",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.5.1"
+  }
+}

@@ -25,6 +25,7 @@ casks
 cat
 cleanup
 command
+command-not-found-init
 commands
 completions
 config
@@ -75,6 +76,7 @@ nodenv-sync
 options
 outdated
 pin
+portable-package
 post_install
 postinstall
 pr-automerge
@@ -104,6 +106,7 @@ tap-info
 tap-new
 tc
 test
+test-bot
 tests
 typecheck
 unalias
@@ -128,3 +131,5 @@ uses
 vendor-gems
 vendor-install
 verify
+which-formula
+which-update

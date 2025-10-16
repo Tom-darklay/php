@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:87c997bd4e121f7f8859800ca23095e8b3d627c44f30fbe25d309a30fedf4a5c",
+      "size": 2601,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "10.46.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "ca24c56a72883fcba1a51d2e0ccd7f0e8243026b63c9a7d9b72f33f289822ce0",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "2546933",
+        "sh.brew.bottle.installed_size": "7780409",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.7-40-gdf73746\",\"changed_files\":[\"bin/pcre2-config\",\"lib/pkgconfig/libpcre2-16.pc\",\"lib/pkgconfig/libpcre2-32.pc\",\"lib/pkgconfig/libpcre2-8.pc\",\"lib/pkgconfig/libpcre2-posix.pc\"],\"source_modified_time\":1756303969,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"bzip2\",\"version\":\"1.0.8\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.0.8\",\"declared_directly\":true},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/pcre2grep,bin/pcre2test,bin/pcre2-config"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d31589c83ba54a83f36864233973509c7fecd89d05fb6a9438f4de177a941db9",
+      "size": 2271,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "10.46.arm64_sequoia",
+        "sh.brew.bottle.digest": "6ddb89f2eef25f73e258a97bf4379539e24ea76e207fa3c0eb49222bdb656de2",
+        "sh.brew.bottle.size": "2369788",
+        "sh.brew.bottle.installed_size": "7126545",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.7-40-gdf73746\",\"changed_files\":[\"bin/pcre2-config\",\"lib/pkgconfig/libpcre2-16.pc\",\"lib/pkgconfig/libpcre2-32.pc\",\"lib/pkgconfig/libpcre2-8.pc\",\"lib/pkgconfig/libpcre2-posix.pc\"],\"source_modified_time\":1756303969,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pcre2grep,bin/pcre2test,bin/pcre2-config"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7602e0217548fb3b6dc26018525dd4cc43ec2f7f2294373c6bf9b78d1d7207a6",
+      "size": 2268,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "10.46.arm64_sonoma",
+        "sh.brew.bottle.digest": "71828b19933d1cd002d61e6cca11f22f4810bc0f8c5d0c98e9094362a80dcbeb",
+        "sh.brew.bottle.size": "2291505",
+        "sh.brew.bottle.installed_size": "7030961",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.7-40-gdf73746\",\"changed_files\":[\"bin/pcre2-config\",\"lib/pkgconfig/libpcre2-16.pc\",\"lib/pkgconfig/libpcre2-32.pc\",\"lib/pkgconfig/libpcre2-8.pc\",\"lib/pkgconfig/libpcre2-posix.pc\"],\"source_modified_time\":1756303969,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pcre2grep,bin/pcre2test,bin/pcre2-config"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:3e33151d4528115a0c4962ba1040b1abe5cc99bd30c187486861c5dcf7cda2f8",
+      "size": 2271,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "10.46.arm64_ventura",
+        "sh.brew.bottle.digest": "6b38069079a641040e1cf8c408afbf902384d70bcc8fdbd445a9acc31e1e70d1",
+        "sh.brew.bottle.size": "2295681",
+        "sh.brew.bottle.installed_size": "7035657",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.7-40-gdf73746\",\"changed_files\":[\"bin/pcre2-config\",\"lib/pkgconfig/libpcre2-16.pc\",\"lib/pkgconfig/libpcre2-32.pc\",\"lib/pkgconfig/libpcre2-8.pc\",\"lib/pkgconfig/libpcre2-posix.pc\"],\"source_modified_time\":1756303969,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/pcre2grep,bin/pcre2test,bin/pcre2-config"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7e80f8c3f2bd5ad2c7e23b2505f9e0173b04eed2c6b6f6716864d9fd00db7ad7",
+      "size": 2252,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "10.46.sonoma",
+        "sh.brew.bottle.digest": "8de0e4e72fe26f37b904fbf124b7fb6672f8839b76c6bc6ee8b105ba647334a1",
+        "sh.brew.bottle.size": "2355736",
+        "sh.brew.bottle.installed_size": "7085794",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.7-40-gdf73746\",\"changed_files\":[\"bin/pcre2-config\",\"lib/pkgconfig/libpcre2-16.pc\",\"lib/pkgconfig/libpcre2-32.pc\",\"lib/pkgconfig/libpcre2-8.pc\",\"lib/pkgconfig/libpcre2-posix.pc\"],\"source_modified_time\":1756303969,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pcre2grep,bin/pcre2test,bin/pcre2-config"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6d23172282dda00a5eef163c14c6d3a542381adaf9bb27f86c9cf41b82c00e90",
+      "size": 2255,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "10.46.ventura",
+        "sh.brew.bottle.digest": "e71e438a81766aafffd719f90ba93cdaa158f91c08e19d96428fa841da15bd5a",
+        "sh.brew.bottle.size": "2362759",
+        "sh.brew.bottle.installed_size": "7286002",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.7-40-gdf73746\",\"changed_files\":[\"bin/pcre2-config\",\"lib/pkgconfig/libpcre2-16.pc\",\"lib/pkgconfig/libpcre2-32.pc\",\"lib/pkgconfig/libpcre2-8.pc\",\"lib/pkgconfig/libpcre2-posix.pc\"],\"source_modified_time\":1756303969,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/pcre2grep,bin/pcre2test,bin/pcre2-config"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:8c1d76ab40d52d7d1f45ec5660b63f0420617c7b85974f2ed13353c73bb7c516",
+      "size": 2606,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "10.46.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "ceb1547e7a0f58c840a449ae638b83d3eeb224d7780f027f4eb096f0752df70b",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "2699892",
+        "sh.brew.bottle.installed_size": "8121979",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.7-40-gdf73746\",\"changed_files\":[\"bin/pcre2-config\",\"lib/pkgconfig/libpcre2-16.pc\",\"lib/pkgconfig/libpcre2-32.pc\",\"lib/pkgconfig/libpcre2-8.pc\",\"lib/pkgconfig/libpcre2-posix.pc\"],\"source_modified_time\":1756303969,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"bzip2\",\"version\":\"1.0.8\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.0.8\",\"declared_directly\":true},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/pcre2test,bin/pcre2grep,bin/pcre2-config"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:35a8f249fa9e99ae0c4db56f8897c5a676a7fdd988525e6321f092176dc300bc",
+      "size": 2264,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 26"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "10.46.arm64_tahoe",
+        "sh.brew.bottle.digest": "c11090dbc1b3d2adfc60b57f98e0d2ff7b2516e5660771a85d40f208aac254e3",
+        "sh.brew.bottle.size": "2368342",
+        "sh.brew.bottle.installed_size": "7114904",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-20-g51a98eb\",\"changed_files\":[\"bin/pcre2-config\",\"lib/pkgconfig/libpcre2-16.pc\",\"lib/pkgconfig/libpcre2-32.pc\",\"lib/pkgconfig/libpcre2-8.pc\",\"lib/pkgconfig/libpcre2-posix.pc\"],\"source_modified_time\":1756303969,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 26\",\"cpu_family\":\"dunno\",\"xcode\":\"26.0\",\"clt\":\"26.0.0.0.1.1756965055\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pcre2grep,bin/pcre2test,bin/pcre2-config"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c44e253cf838526cfae3698d21c10bb7033619a1db73b6b276cdb469128a2f02",
+      "size": 2248,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 26"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "10.46.tahoe",
+        "sh.brew.bottle.digest": "361022584a32a993bd36215b8dae43ec23caea95bb58881254bc31f943037ea4",
+        "sh.brew.bottle.size": "2399640",
+        "sh.brew.bottle.installed_size": "7110801",
+        "sh.brew.license": "BSD-3-Clause",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-69-g47b7bf3\",\"changed_files\":[\"bin/pcre2-config\",\"lib/pkgconfig/libpcre2-16.pc\",\"lib/pkgconfig/libpcre2-32.pc\",\"lib/pkgconfig/libpcre2-8.pc\",\"lib/pkgconfig/libpcre2-posix.pc\"],\"source_modified_time\":1756303969,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 26\",\"cpu_family\":\"penryn\",\"xcode\":\"26.0\",\"clt\":\"26.0.0.0.1.1756965055\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pcre2grep,bin/pcre2test,bin/pcre2-config"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-08-27T17:22:42Z",
+    "org.opencontainers.image.description": "Perl compatible regular expressions library with a new API",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/pcre2",
+    "org.opencontainers.image.licenses": "BSD-3-Clause",
+    "org.opencontainers.image.ref.name": "10.46",
+    "org.opencontainers.image.revision": "f5e671294e915c9904c2e4f995128980369abf2b",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/f5e671294e915c9904c2e4f995128980369abf2b/Formula/p/pcre2.rb",
+    "org.opencontainers.image.title": "pcre2",
+    "org.opencontainers.image.url": "https://www.pcre.org/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "10.46"
+  }
+}

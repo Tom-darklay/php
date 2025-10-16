@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d8a6a67a425918575a3f0e20abf0b128023413e5743450d34c1a25a9aaac1767",
+      "size": 3575,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.6.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "e48c2e0c2d705fd05966fce93f49063bb27735efb486354659662404b6d1660c",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "3523518",
+        "sh.brew.bottle.installed_size": "18962618",
+        "sh.brew.license": "GPL-2.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-33-g34be148\",\"changed_files\":[\"share/man/man5/freetds.conf.5\"],\"source_modified_time\":1757535620,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"m4\",\"version\":\"1.4.20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.4.20\",\"declared_directly\":false},{\"full_name\":\"libtool\",\"version\":\"2.5.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.5.4\",\"declared_directly\":false},{\"full_name\":\"unixodbc\",\"version\":\"2.3.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.3.12\",\"declared_directly\":true},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"libedit\",\"version\":\"20250104-3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"20250104-3.1\",\"declared_directly\":false},{\"full_name\":\"krb5\",\"version\":\"1.22.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.22.1\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/datacopy,bin/defncopy,bin/fisql,bin/osql,bin/tdspool,bin/tsql,bin/freebcp,bin/bsqldb,bin/bsqlodbc"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:69ad2c21a3d2fddb5be1624f746527e625a4cbad15e07df27eb1cbb17f4b69fe",
+      "size": 2949,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.6.arm64_sequoia",
+        "sh.brew.bottle.digest": "011659518b8b178ffbe090bd9245313136b7934973d0c52ec20fda09f482537c",
+        "sh.brew.bottle.size": "3225536",
+        "sh.brew.bottle.installed_size": "17117569",
+        "sh.brew.license": "GPL-2.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-33-g34be148\",\"changed_files\":[\"share/man/man5/freetds.conf.5\"],\"source_modified_time\":1757535620,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"m4\",\"version\":\"1.4.20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.4.20\",\"declared_directly\":false},{\"full_name\":\"libtool\",\"version\":\"2.5.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.5.4\",\"declared_directly\":false},{\"full_name\":\"unixodbc\",\"version\":\"2.3.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.3.12\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/datacopy,bin/freebcp,bin/tdspool,bin/tsql,bin/defncopy,bin/osql,bin/bsqlodbc,bin/bsqldb,bin/fisql"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c7873978317624b813a1c83dc1a7021892471fd00ec2b4a77372d0c280781b22",
+      "size": 2946,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.6.arm64_sonoma",
+        "sh.brew.bottle.digest": "3b8044ed3ca28d89636a1b1388f7d579cd5a0d313282c8a5c7e9abb02d661fc7",
+        "sh.brew.bottle.size": "3180554",
+        "sh.brew.bottle.installed_size": "16960497",
+        "sh.brew.license": "GPL-2.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-33-g34be148\",\"changed_files\":[\"share/man/man5/freetds.conf.5\"],\"source_modified_time\":1757535620,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"m4\",\"version\":\"1.4.20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.4.20\",\"declared_directly\":false},{\"full_name\":\"libtool\",\"version\":\"2.5.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.5.4\",\"declared_directly\":false},{\"full_name\":\"unixodbc\",\"version\":\"2.3.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.3.12\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/datacopy,bin/freebcp,bin/tdspool,bin/tsql,bin/defncopy,bin/osql,bin/bsqlodbc,bin/bsqldb,bin/fisql"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:9257c8ae07139bbd6ba113a688b614bbe1dda47f15b927f9033ef76995e72119",
+      "size": 2949,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.6.arm64_ventura",
+        "sh.brew.bottle.digest": "09a5246c22c1798b392b273bd65f511d77c43f30fc3978261f46a07f2233d562",
+        "sh.brew.bottle.size": "3181057",
+        "sh.brew.bottle.installed_size": "16961001",
+        "sh.brew.license": "GPL-2.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-33-g34be148\",\"changed_files\":[\"share/man/man5/freetds.conf.5\"],\"source_modified_time\":1757535620,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"m4\",\"version\":\"1.4.20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.4.20\",\"declared_directly\":false},{\"full_name\":\"libtool\",\"version\":\"2.5.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.5.4\",\"declared_directly\":false},{\"full_name\":\"unixodbc\",\"version\":\"2.3.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.3.12\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/datacopy,bin/freebcp,bin/tdspool,bin/tsql,bin/defncopy,bin/osql,bin/bsqlodbc,bin/bsqldb,bin/fisql"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:21e19d5043289d4c2258c85ef033eebcd2f57271d9b39630de9cffed6473863a",
+      "size": 2930,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.6.sonoma",
+        "sh.brew.bottle.digest": "b2fd3998afa3d813fd2028433c6a563c08d2ea7fc08582aeb8b50dbfda24bdcf",
+        "sh.brew.bottle.size": "3117614",
+        "sh.brew.bottle.installed_size": "16318171",
+        "sh.brew.license": "GPL-2.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-33-g34be148\",\"changed_files\":[\"share/man/man5/freetds.conf.5\"],\"source_modified_time\":1757535620,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"m4\",\"version\":\"1.4.20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.4.20\",\"declared_directly\":false},{\"full_name\":\"libtool\",\"version\":\"2.5.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.5.4\",\"declared_directly\":false},{\"full_name\":\"unixodbc\",\"version\":\"2.3.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.3.12\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/datacopy,bin/freebcp,bin/tdspool,bin/tsql,bin/defncopy,bin/osql,bin/bsqlodbc,bin/bsqldb,bin/fisql"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f1beb9834f055dd971cb5dd49a83795fb5dd88c7988c5ebf477cc6b5a383292f",
+      "size": 2933,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.6.ventura",
+        "sh.brew.bottle.digest": "01a015e5c54b0aa13736f5426eee591e3f9db06fbc98cd42705d6a98281782cb",
+        "sh.brew.bottle.size": "3121329",
+        "sh.brew.bottle.installed_size": "16572547",
+        "sh.brew.license": "GPL-2.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-33-g34be148\",\"changed_files\":[\"share/man/man5/freetds.conf.5\"],\"source_modified_time\":1757535620,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"m4\",\"version\":\"1.4.20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.4.20\",\"declared_directly\":false},{\"full_name\":\"libtool\",\"version\":\"2.5.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.5.4\",\"declared_directly\":false},{\"full_name\":\"unixodbc\",\"version\":\"2.3.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.3.12\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.7\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/datacopy,bin/freebcp,bin/tdspool,bin/tsql,bin/defncopy,bin/osql,bin/bsqlodbc,bin/bsqldb,bin/fisql"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e75f3c7e215f455ec5cd51bec1690cf2f1db8b9b0b76ffdec396cd3a7ca5aefd",
+      "size": 3580,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.6.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "62fca5064596a059cf95f75e525779ecc25531e83399f261eebf38dfc16c532e",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "3541386",
+        "sh.brew.bottle.installed_size": "18435836",
+        "sh.brew.license": "GPL-2.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-33-g34be148\",\"changed_files\":[\"share/man/man5/freetds.conf.5\"],\"source_modified_time\":1757535620,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"m4\",\"version\":\"1.4.20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.4.20\",\"declared_directly\":false},{\"full_name\":\"libtool\",\"version\":\"2.5.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.5.4\",\"declared_directly\":false},{\"full_name\":\"unixodbc\",\"version\":\"2.3.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.3.12\",\"declared_directly\":true},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.5\",\"declared_directly\":false},{\"full_name\":\"libedit\",\"version\":\"20250104-3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"20250104-3.1\",\"declared_directly\":false},{\"full_name\":\"krb5\",\"version\":\"1.22.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.22.1\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/osql,bin/tsql,bin/fisql,bin/defncopy,bin/freebcp,bin/bsqldb,bin/datacopy,bin/tdspool,bin/bsqlodbc"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:fb34f49b20c30957d777c2ae268bcc32756bbacda6375261d7f09cc77c9c0cae",
+      "size": 2941,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 26"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.5.6.arm64_tahoe",
+        "sh.brew.bottle.digest": "e22c2302657e10ec121a58cd4207c4c4e04b4f96b8b2ddd7ecf50d51f2a6d1cf",
+        "sh.brew.bottle.size": "3224413",
+        "sh.brew.bottle.installed_size": "17103751",
+        "sh.brew.license": "GPL-2.0-or-later",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.10-40-g610c67b\",\"changed_files\":[\"share/man/man5/freetds.conf.5\"],\"source_modified_time\":1757535620,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"m4\",\"version\":\"1.4.20\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.4.20\",\"declared_directly\":false},{\"full_name\":\"libtool\",\"version\":\"2.5.4\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.5.4\",\"declared_directly\":false},{\"full_name\":\"unixodbc\",\"version\":\"2.3.12\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.3.12\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 26\",\"cpu_family\":\"dunno\",\"xcode\":\"26.0\",\"clt\":\"26.0.0.0.1.1756965055\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/datacopy,bin/freebcp,bin/tdspool,bin/tsql,bin/defncopy,bin/osql,bin/bsqlodbc,bin/bsqldb,bin/fisql"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-09-10T23:44:11Z",
+    "org.opencontainers.image.description": "Libraries to talk to Microsoft SQL Server and Sybase databases",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/freetds",
+    "org.opencontainers.image.licenses": "GPL-2.0-or-later",
+    "org.opencontainers.image.ref.name": "1.5.6",
+    "org.opencontainers.image.revision": "8d4c89a868a71a906a0f89f1cc7e5d85ba6a05e1",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/8d4c89a868a71a906a0f89f1cc7e5d85ba6a05e1/Formula/f/freetds.rb",
+    "org.opencontainers.image.title": "freetds",
+    "org.opencontainers.image.url": "https://www.freetds.org/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.5.6"
+  }
+}

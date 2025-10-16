@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b4bc2d70a7c50bc972b31b5d3f8f7e46a3b8a507f5f50d3148a857efe4475d85",
+      "size": 4700,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.13.8.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "cf78e1b421151c17d90c14d1eb5f8290a4eebe8f908e70132d9596c885fd9bc3",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "19683839",
+        "sh.brew.bottle.installed_size": "76259764",
+        "sh.brew.license": "Python-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.16-45-g33f026a\",\"changed_files\":[\"bin/idle3.13\",\"bin/pip3.13\",\"bin/pydoc3.13\",\"bin/python3.13-config\",\"bin/wheel3.13\",\"lib/python3.13/config-3.13-aarch64-linux-gnu/python-config.py\",\"lib/pkgconfig/python-3.13-embed.pc\",\"lib/pkgconfig/python-3.13.pc\",\"lib/python3.13/_sysconfigdata__linux_aarch64-linux-gnu.py\",\"lib/python3.13/config-3.13-aarch64-linux-gnu/Makefile\",\"lib/python3.13/ctypes/macholib/dyld.py\",\"lib/python3.13/sitecustomize.py\",\"lib/python3.13/sysconfig/__init__.py\"],\"source_modified_time\":1759838511,\"compiler\":\"gcc-12\",\"runtime_dependencies\":[{\"full_name\":\"mpdecimal\",\"version\":\"4.0.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.0.1\",\"declared_directly\":true},{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.6.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.6.0\",\"declared_directly\":true},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.5\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":false},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"sqlite\",\"version\":\"3.50.4\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"3.50.4\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":true},{\"full_name\":\"bzip2\",\"version\":\"1.0.8\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.0.8\",\"declared_directly\":true},{\"full_name\":\"expat\",\"version\":\"2.7.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.7.3\",\"declared_directly\":true},{\"full_name\":\"libedit\",\"version\":\"20250104-3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"20250104-3.1\",\"declared_directly\":true},{\"full_name\":\"libffi\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"unzip\",\"version\":\"6.0\",\"revision\":8,\"bottle_rebuild\":1,\"pkg_version\":\"6.0_8\",\"declared_directly\":true},{\"full_name\":\"berkeley-db@5\",\"version\":\"5.3.28\",\"revision\":1,\"bottle_rebuild\":0,\"pkg_version\":\"5.3.28_1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}",
+        "sh.brew.path_exec_files": "bin/python3.13,bin/wheel3.13,bin/pip3.13,bin/python3.13-config,bin/idle3.13,bin/pydoc3.13"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:a5992a66bbafc2df9019a2d5cefbb644ee085fbcec7ea5dc9e41e40a286387b6",
+      "size": 4167,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.13.8.arm64_sequoia",
+        "sh.brew.bottle.digest": "e205133e9f93fc634b7cde2a2a82186cc8361b9e0e2bcd07b280df6c208bfe35",
+        "sh.brew.bottle.size": "17939445",
+        "sh.brew.bottle.installed_size": "69871528",
+        "sh.brew.license": "Python-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.16-45-g33f026a\",\"changed_files\":[\"Frameworks/Python.framework/Versions/3.13/bin/idle3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pydoc3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/python3.13-config\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/python-config.py\",\"IDLE 3.app/Contents/MacOS/IDLE\",\"bin/pip3.13\",\"bin/wheel3.13\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13-embed.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/_sysconfigdata__darwin_darwin.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/Makefile\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/ctypes/macholib/dyld.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/sitecustomize.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/sysconfig/__init__.py\",\"lib/python3.13/site-packages/pip/_vendor/platformdirs/macos.py\"],\"source_modified_time\":1759838511,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"mpdecimal\",\"version\":\"4.0.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.0.1\",\"declared_directly\":true},{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.6.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.6.0\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.50.4\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"3.50.4\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pydoc3.13,bin/pip3.13,bin/idle3.13,bin/wheel3.13,bin/python3.13-config,bin/python3.13"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:bbe7071c6de068a41220270060120f16494e4b9f7311075b1d8fd2f35f2d82c7",
+      "size": 4301,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.13.8.arm64_sonoma",
+        "sh.brew.bottle.digest": "938dd450a8f87965109b117d3ce4698b12604c816447fc4c68cea54b0bb56549",
+        "sh.brew.bottle.size": "17928324",
+        "sh.brew.bottle.installed_size": "69870293",
+        "sh.brew.license": "Python-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.16-45-g33f026a\",\"changed_files\":[\"Frameworks/Python.framework/Versions/3.13/bin/idle3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pydoc3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/python3.13-config\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/python-config.py\",\"IDLE 3.app/Contents/MacOS/IDLE\",\"bin/pip3.13\",\"bin/wheel3.13\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13-embed.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/_sysconfigdata__darwin_darwin.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/Makefile\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/ctypes/macholib/dyld.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/sitecustomize.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/sysconfig/__init__.py\",\"lib/python3.13/site-packages/pip/_vendor/platformdirs/macos.py\"],\"source_modified_time\":1759838511,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"mpdecimal\",\"version\":\"4.0.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.0.1\",\"declared_directly\":true},{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.6.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.6.0\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.50.4\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"3.50.4\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":true},{\"full_name\":\"expat\",\"version\":\"2.7.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.7.3\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pydoc3.13,bin/pip3.13,bin/idle3.13,bin/wheel3.13,bin/python3.13-config,bin/python3.13"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:2f3e1c9a51a054da390e635cf98748c1491813da06cd89e492bdf3d3673b9613",
+      "size": 4159,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 26"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.13.8.arm64_tahoe",
+        "sh.brew.bottle.digest": "2665712dfe507df08a3366fafe5676dc88a87d67d1dbf317859171e852b33812",
+        "sh.brew.bottle.size": "17923481",
+        "sh.brew.bottle.installed_size": "69796576",
+        "sh.brew.license": "Python-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.16-45-g33f026a\",\"changed_files\":[\"Frameworks/Python.framework/Versions/3.13/bin/idle3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pydoc3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/python3.13-config\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/python-config.py\",\"IDLE 3.app/Contents/MacOS/IDLE\",\"bin/pip3.13\",\"bin/wheel3.13\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13-embed.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/_sysconfigdata__darwin_darwin.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/Makefile\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/ctypes/macholib/dyld.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/sitecustomize.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/sysconfig/__init__.py\",\"lib/python3.13/site-packages/pip/_vendor/platformdirs/macos.py\"],\"source_modified_time\":1759838511,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"mpdecimal\",\"version\":\"4.0.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.0.1\",\"declared_directly\":true},{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.6.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.6.0\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.50.4\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"3.50.4\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 26\",\"cpu_family\":\"dunno\",\"xcode\":\"26.0\",\"clt\":\"26.0.0.0.1.1756965055\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pydoc3.13,bin/pip3.13,bin/idle3.13,bin/wheel3.13,bin/python3.13-config,bin/python3.13"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:614a03eefd1f56c947b2fa8731de9bba070b2f6f2536d917e3ccb7a8152cfa32",
+      "size": 4001,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.13.8.sequoia",
+        "sh.brew.bottle.digest": "f8bdde593ac63d31af2ce6d9bd502b4205b3a59090dfbeab5788dab86102ebd1",
+        "sh.brew.bottle.size": "17861452",
+        "sh.brew.bottle.installed_size": "65514230",
+        "sh.brew.license": "Python-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.16-66-g1bfa81c\",\"changed_files\":[\"Frameworks/Python.framework/Versions/3.13/bin/idle3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pydoc3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/python3.13-config\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/python-config.py\",\"IDLE 3.app/Contents/MacOS/IDLE\",\"bin/pip3.13\",\"bin/wheel3.13\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13-embed.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/_sysconfigdata__darwin_darwin.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/Makefile\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/ctypes/macholib/dyld.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/sitecustomize.py\"],\"source_modified_time\":1759838511,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"mpdecimal\",\"version\":\"4.0.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.0.1\",\"declared_directly\":true},{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.6.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.6.0\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.50.4\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"3.50.4\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"penryn\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pydoc3.13,bin/pip3.13,bin/idle3.13,bin/wheel3.13,bin/python3.13-config,bin/python3.13"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:925ef9faf5b2185ebec66ef6f7421125aa7c968f816e04f4a881568d72ac2dc9",
+      "size": 4135,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.13.8.sonoma",
+        "sh.brew.bottle.digest": "fef5fe547919a98032109c998e2232a17e2b47235f9cbc721534113e89af2d73",
+        "sh.brew.bottle.size": "17854635",
+        "sh.brew.bottle.installed_size": "65525349",
+        "sh.brew.license": "Python-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.16-47-g3269773\",\"changed_files\":[\"Frameworks/Python.framework/Versions/3.13/bin/idle3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pydoc3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/python3.13-config\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/python-config.py\",\"IDLE 3.app/Contents/MacOS/IDLE\",\"bin/pip3.13\",\"bin/wheel3.13\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13-embed.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/_sysconfigdata__darwin_darwin.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/Makefile\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/ctypes/macholib/dyld.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/sitecustomize.py\"],\"source_modified_time\":1759838511,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"mpdecimal\",\"version\":\"4.0.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.0.1\",\"declared_directly\":true},{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.6.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.6.0\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.50.4\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"3.50.4\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":true},{\"full_name\":\"expat\",\"version\":\"2.7.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.7.3\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pydoc3.13,bin/pip3.13,bin/idle3.13,bin/wheel3.13,bin/python3.13-config,bin/python3.13"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:3a41cc60af7088c282e595fa16bde3070e53087f277856a1dd7b56ba02b2e2d3",
+      "size": 3993,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 26"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.13.8.tahoe",
+        "sh.brew.bottle.digest": "8f6ba7a60057ebb130475175cd9934f4fde4eb978a9ed13e668b59f7bf5e2846",
+        "sh.brew.bottle.size": "17861693",
+        "sh.brew.bottle.installed_size": "65523758",
+        "sh.brew.license": "Python-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.16-47-g3269773\",\"changed_files\":[\"Frameworks/Python.framework/Versions/3.13/bin/idle3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3\",\"Frameworks/Python.framework/Versions/3.13/bin/pip3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/pydoc3.13\",\"Frameworks/Python.framework/Versions/3.13/bin/python3.13-config\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/python-config.py\",\"IDLE 3.app/Contents/MacOS/IDLE\",\"bin/pip3.13\",\"bin/wheel3.13\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13-embed.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13.pc\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/_sysconfigdata__darwin_darwin.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/Makefile\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/ctypes/macholib/dyld.py\",\"Frameworks/Python.framework/Versions/3.13/lib/python3.13/sitecustomize.py\"],\"source_modified_time\":1759838511,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"mpdecimal\",\"version\":\"4.0.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.0.1\",\"declared_directly\":true},{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.6.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.6.0\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":false},{\"full_name\":\"sqlite\",\"version\":\"3.50.4\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"3.50.4\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 26\",\"cpu_family\":\"penryn\",\"xcode\":\"26.0\",\"clt\":\"26.0.0.0.1.1756965055\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/pydoc3.13,bin/pip3.13,bin/idle3.13,bin/wheel3.13,bin/python3.13-config,bin/python3.13"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:68306acc04fe6d18944fc5d69a18f3d9a769a536ebbe0d8b6f354fe7e7bc565c",
+      "size": 4702,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.13.8.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "0df8c441a5734b0a2388cc3cc761da3f538e48db6710f6637a3515d4814756ef",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "20009161",
+        "sh.brew.bottle.installed_size": "74769242",
+        "sh.brew.license": "Python-2.0",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.16-45-g33f026a\",\"changed_files\":[\"bin/idle3.13\",\"bin/pip3.13\",\"bin/pydoc3.13\",\"bin/python3.13-config\",\"bin/wheel3.13\",\"lib/python3.13/config-3.13-x86_64-linux-gnu/python-config.py\",\"lib/pkgconfig/python-3.13-embed.pc\",\"lib/pkgconfig/python-3.13.pc\",\"lib/python3.13/_sysconfigdata__linux_x86_64-linux-gnu.py\",\"lib/python3.13/config-3.13-x86_64-linux-gnu/Makefile\",\"lib/python3.13/ctypes/macholib/dyld.py\",\"lib/python3.13/sitecustomize.py\",\"lib/python3.13/sysconfig/__init__.py\"],\"source_modified_time\":1759838511,\"compiler\":\"gcc-12\",\"runtime_dependencies\":[{\"full_name\":\"mpdecimal\",\"version\":\"4.0.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"4.0.1\",\"declared_directly\":true},{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":1,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.6.0\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.6.0\",\"declared_directly\":true},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"6.5\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"8.3.1\",\"declared_directly\":false},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"sqlite\",\"version\":\"3.50.4\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"3.50.4\",\"declared_directly\":true},{\"full_name\":\"xz\",\"version\":\"5.8.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"5.8.1\",\"declared_directly\":true},{\"full_name\":\"bzip2\",\"version\":\"1.0.8\",\"revision\":0,\"bottle_rebuild\":2,\"pkg_version\":\"1.0.8\",\"declared_directly\":true},{\"full_name\":\"expat\",\"version\":\"2.7.3\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2.7.3\",\"declared_directly\":true},{\"full_name\":\"libedit\",\"version\":\"20250104-3.1\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"20250104-3.1\",\"declared_directly\":true},{\"full_name\":\"libffi\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true},{\"full_name\":\"unzip\",\"version\":\"6.0\",\"revision\":8,\"bottle_rebuild\":1,\"pkg_version\":\"6.0_8\",\"declared_directly\":true},{\"full_name\":\"berkeley-db@5\",\"version\":\"5.3.28\",\"revision\":1,\"bottle_rebuild\":0,\"pkg_version\":\"5.3.28_1\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/python3.13,bin/idle3.13,bin/pip3.13,bin/wheel3.13,bin/python3.13-config,bin/pydoc3.13"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-10-07T15:37:52Z",
+    "org.opencontainers.image.description": "Interpreted, interactive, object-oriented programming language",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/python@3.13",
+    "org.opencontainers.image.licenses": "Python-2.0",
+    "org.opencontainers.image.ref.name": "3.13.8",
+    "org.opencontainers.image.revision": "77b37fa4cbd5132f54db74662722f0f7f306564c",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/77b37fa4cbd5132f54db74662722f0f7f306564c/Formula/p/python@3.13.rb",
+    "org.opencontainers.image.title": "python@3.13",
+    "org.opencontainers.image.url": "https://www.python.org/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "3.13.8"
+  }
+}

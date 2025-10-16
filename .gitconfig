@@ -1,3 +1,5 @@
 [user]
 	name = tom-darklay
 	email = lv1darklay@gmail.com
+[http]
+	postBuffer = 524288000

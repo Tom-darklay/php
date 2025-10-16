@@ -1,0 +1,35 @@
+2025-10-16 10:28:00 +0900
+
+/home/linuxbrew/.linuxbrew/Cellar/fontconfig/2.17.1/bin/fc-cache
+--force
+--really-force
+--verbose
+
+Font directories:
+	/System/Library/Fonts
+	/Library/Fonts
+	/home/tom-darklay/Library/Fonts
+	/home/tom-darklay/.local/share/fonts
+	/usr/local/share/fonts
+	/usr/share/fonts
+	/home/tom-darklay/.fonts
+	/usr/share/fonts/truetype
+	/usr/share/fonts/truetype/dejavu
+	/usr/share/fonts/truetype/ubuntu
+/System/Library/Fonts: skipping, no such directory
+/Library/Fonts: skipping, no such directory
+/home/tom-darklay/Library/Fonts: skipping, no such directory
+/home/tom-darklay/.local/share/fonts: skipping, no such directory
+/usr/local/share/fonts: caching, new cache contents: 0 fonts, 0 dirs
+/usr/share/fonts: caching, new cache contents: 0 fonts, 1 dirs
+/usr/share/fonts/truetype: caching, new cache contents: 0 fonts, 2 dirs
+/usr/share/fonts/truetype/dejavu: caching, new cache contents: 8 fonts, 0 dirs
+/usr/share/fonts/truetype/ubuntu: caching, new cache contents: 232 fonts, 0 dirs
+/home/tom-darklay/.fonts: skipping, no such directory
+/usr/share/fonts/truetype: skipping, looped directory detected
+/usr/share/fonts/truetype/dejavu: skipping, looped directory detected
+/usr/share/fonts/truetype/ubuntu: skipping, looped directory detected
+/home/linuxbrew/.linuxbrew/var/cache/fontconfig: cleaning cache directory
+/home/tom-darklay/.cache/fontconfig: not cleaning non-existent cache directory
+/home/tom-darklay/.fontconfig: not cleaning non-existent cache directory
+/home/linuxbrew/.linuxbrew/Cellar/fontconfig/2.17.1/bin/fc-cache: succeeded

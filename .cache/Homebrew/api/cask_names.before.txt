@@ -1,6 +1,5 @@
 0-ad
 010-editor
-115
 115browser
 1clipboard
 1kc-razer
@@ -215,6 +214,7 @@ apidog-europe
 apifox
 apipost
 apk-icon-editor
+app-buddy
 app-cleaner
 app-fair
 app-tamer
@@ -408,6 +408,7 @@ bee-app
 beekeeper-studio
 beeper
 beersmith
+beid-token
 bentobox
 bepo
 berrycast
@@ -484,6 +485,7 @@ blockstream-green
 blocs
 blood-on-the-clocktower-online
 bloodhound
+bloom
 bloomrpc
 bloop
 blu-ray-player
@@ -716,6 +718,7 @@ clash-verge-rev
 classicftp
 classroom-mode-for-minecraft
 claude
+claude-code
 clay
 clean-me
 cleanapp
@@ -824,6 +827,7 @@ companion@beta
 composercat
 compositor
 concept2-utility
+conductor
 confectionery
 conferences
 confluent-cli
@@ -872,7 +876,6 @@ couchbase-server-enterprise
 couchpotato
 couleurs
 coverload
-cozy-drive
 cpu-info
 cpuinfo
 cr
@@ -1100,7 +1103,9 @@ doteditor
 dotnet-runtime
 dotnet-runtime@preview
 dotnet-sdk
+dotnet-sdk@8
 dotnet-sdk@preview
+doubao
 double-commander
 doughnut
 douyin
@@ -1436,10 +1441,12 @@ flying-carpet
 flykey
 fmail
 fmail2
+fmail3
 fman
 fme
 focu
 focus
+focusany
 focusatwill
 focused
 focusrite-control
@@ -1614,6 +1621,7 @@ font-arya
 font-asap
 font-asap-condensed
 font-asar
+font-asimovian
 font-asset
 font-assistant
 font-asta-sans
@@ -1861,6 +1869,7 @@ font-chewy
 font-chiayi-city
 font-chicle
 font-chilanka
+font-chiron-goround-tc
 font-chiron-hei-hk
 font-chiron-sung-hk
 font-chivo
@@ -2598,10 +2607,12 @@ font-liberation
 font-liberation-mono-for-powerline
 font-liberation-nerd-font
 font-libertinus
+font-libertinus-keyboard
 font-libertinus-math
 font-libertinus-mono
 font-libertinus-sans
 font-libertinus-serif
+font-libertinus-serif-display
 font-libre-barcode-128
 font-libre-barcode-128-text
 font-libre-barcode-39
@@ -2737,10 +2748,12 @@ font-mclaren
 font-mea-culpa
 font-meddon
 font-medievalsharp
+font-medio
 font-medula-one
 font-meera-inimai
 font-megrim
 font-meie-script
+font-melete
 font-meltho
 font-menbere
 font-mengshen-regular
@@ -3641,6 +3654,7 @@ font-simple-line-icons
 font-single-day
 font-sintony
 font-sirin-stencil
+font-sirivennela
 font-sitara
 font-six-caps
 font-sixtyfour
@@ -3714,6 +3728,7 @@ font-stix
 font-stix-two-math
 font-stix-two-text
 font-stoke
+font-story-script
 font-strait
 font-strong
 font-style-script
@@ -3746,6 +3761,8 @@ font-tamzen
 font-tangerine
 font-tapestry
 font-taprom
+font-tasa-explorer
+font-tasa-orbiter
 font-tauri
 font-taviraj
 font-teachers
@@ -3780,6 +3797,7 @@ font-the-girl-next-door
 font-the-nautigal
 font-tiejili-sc
 font-tienne
+font-tiktok-sans
 font-tillana
 font-tilt-neon
 font-tilt-prism
@@ -3798,6 +3816,7 @@ font-tiro-gurmukhi
 font-tiro-kannada
 font-tiro-tamil
 font-tiro-telugu
+font-tirra
 font-titan-one
 font-titillium-web
 font-togalite
@@ -3929,6 +3948,9 @@ font-yuji-mai
 font-yuji-syuku
 font-yusei-magic
 font-zain
+font-zalando-sans
+font-zalando-sans-expanded
+font-zalando-sans-semiexpanded
 font-zcool-kuaile
 font-zcool-qingke-huangyou
 font-zcool-xiaowei
@@ -4032,7 +4054,6 @@ fvim
 fx-cast-bridge
 fxfactory
 g-desktop-suite
-gactions
 galaxybudsclient
 gama-jdk
 gama-platform
@@ -4118,7 +4139,6 @@ gitkraken-on-premise-serverless
 gitlight
 gitnote
 gitpigeon
-gitscout
 gittyup
 gitup-app
 gitx
@@ -4334,7 +4354,6 @@ i1profiler
 ia-markdown-dictionary
 ia-presenter
 ibabel
-ibackup
 ibackup-viewer
 ibackupbot
 ibettercharge
@@ -4346,7 +4365,6 @@ icab
 icanhazshortcut
 icc
 iceberg
-icefloor
 icestudio
 icloud-control
 icollections
@@ -4379,7 +4397,6 @@ ik-product-manager
 ilok-license-manager
 ilspy
 ilya-birman-typography-layout
-image-tool
 image2icon
 imagealpha
 imagej
@@ -4452,7 +4469,6 @@ ipvanish-vpn
 ipynb-quicklook
 iqmol
 irccloud
-ireadfast
 ireal-pro
 iridium
 iris
@@ -4462,17 +4478,14 @@ irpf2024
 irpf2025
 isabelle
 ishare
-ishowu
 ishowu-instant
 isimulator
 islide
-isolator
 istat-menus
 istat-menus@5
 istat-menus@6
 istat-server
 istatistica-core
-isteg
 istherenet
 isubtitle
 iswiff
@@ -4499,7 +4512,6 @@ izotope-product-portal
 j
 jabra-direct
 jabref
-jad
 jagex
 jaikoz
 jalview
@@ -4654,6 +4666,7 @@ kindle-comic-converter
 kindle-comic-creator
 kindle-create
 kindle-previewer
+kiro
 kitematic
 kitty
 kitty@nightly
@@ -4727,7 +4740,6 @@ launchbar
 launchcontrol
 launchpad-manager
 launchrocket
-launchy
 laverna
 lazarus
 lazpaint
@@ -4783,6 +4795,7 @@ linear-linear
 linearmouse
 linearmouse@beta
 lingon-x
+linkandroid
 linkliar
 linn-konfig
 linphone
@@ -4820,7 +4833,6 @@ lofi
 logdna-agent
 logdna-cli
 logi-options+
-logicalshift-zoom
 logicsniffer
 loginputmac
 logisim
@@ -4872,7 +4884,6 @@ lycheeslicer
 lyn
 lynkeos
 lynx-whiteboard
-lynxlet
 lyric-fever
 lyrics-master
 lyricsfinder
@@ -4928,13 +4939,11 @@ macupdater
 macvim-app
 macwhisper
 macwinzipper
-macx-dvd-ripper-mac-free-edition
 macx-dvd-ripper-pro
 macx-video
 macx-video-converter-pro
 macx-youtube-downloader
 maczip
-maczip4win
 maelstrom
 maestral
 magicavoxel
@@ -4982,7 +4991,6 @@ markedit
 markright
 mars
 marsedit
-marshallofsound-google-play-music-player
 marta
 marvel
 marvin
@@ -5133,7 +5141,6 @@ miniconda
 miniforge
 minishift
 minisim
-minitimer
 minitube
 miniwol
 minizincide
@@ -5307,13 +5314,11 @@ n1ghtshade
 nagbar
 nagstamon
 name-mangler
-namebench
 namechanger
 nano-node
 nanoem
 nanosaur
 nanosaur2
-nanostudio
 nao
 naps2
 nasas-eyes
@@ -5351,7 +5356,6 @@ nestopia
 netbeans
 netdownloadhelpercoapp
 neteasemusic
-nethackcocoa
 nethlink
 netiquette
 netlogo
@@ -5373,7 +5377,6 @@ nifty
 nifty-file-lists
 niftyman
 nightfall
-nightingale
 nightshade
 nimble-commander
 nimblenote
@@ -5385,7 +5388,6 @@ nitroshare
 no-ip-duc
 nocturn
 nocturnal
-nocturne
 nodebox
 nodeclipse
 noisebuddy
@@ -5401,13 +5403,11 @@ northern-softworks-cache-cleaner
 nosql-workbench
 nosqlbooster-for-mongodb
 not-pacman
-not-tetris
 nota
 notable
 notch-simulator
 notchnook
 notebooks
-notedup
 notes-better
 notesnook
 notesollama
@@ -5628,7 +5628,6 @@ oxygen-xml-developer
 oxygen-xml-editor
 p4
 p4v
-pablodraw
 pacifist
 packages
 packet-peeper
@@ -5726,7 +5725,6 @@ permute
 persepolis-download-manager
 pester
 pext
-pflists
 pg-commander
 pgadmin4
 phantomjs
@@ -5784,7 +5782,6 @@ plan
 planet
 plasticscm-cloud-edition
 platypus
-play
 playback
 playcover-community
 playcover-community@beta
@@ -5846,7 +5843,6 @@ positron
 post-haste
 postbird
 postbox
-posterazor
 postgres-unofficial
 postgrespreferencepane
 postico
@@ -5868,7 +5864,6 @@ pppc-utility
 ppsspp-emulator
 praat
 precize
-pref-setter
 preference-manager
 preferencecleaner
 preform
@@ -5954,7 +5949,6 @@ pushplaylabs-sidekick
 putio-adder
 puush
 puzzles-app
-pwnagetool
 pycharm
 pycharm-ce
 pycharm-ce-with-anaconda-plugin
@@ -6019,6 +6013,7 @@ qtox
 qtpass
 qtspim
 quail
+quakenotch
 quakespasm
 quarto
 quassel
@@ -6085,6 +6080,7 @@ raycast
 raze
 razorsql
 rclone-browser
+rcloneview
 react-native-debugger
 react-proto
 react-studio
@@ -6116,11 +6112,11 @@ redis-insight
 redis-pro
 redquits
 redream
+refine
 reflect
 reflector
 reflector@2
 reflex-app
-regexhibit
 reikey
 rekordbox
 remarkable
@@ -6166,6 +6162,7 @@ retroarch-metal
 retroarch-metal@nightly
 retrobatch
 retroshare
+retrospective
 reunion
 reveal
 reverso
@@ -6210,6 +6207,7 @@ rode-central
 rode-connect
 rode-unify
 rode-virtual-channels
+rodecaster
 rodeo
 roku-remote-tool
 rolisteam
@@ -6226,7 +6224,6 @@ rowanj-gitx
 rowmote-helper
 royal-tsx
 royal-tsx@beta
-rpn-scientific
 rq
 rstudio
 rstudio@daily
@@ -6372,7 +6369,6 @@ shield
 shift
 shiftit
 shifty
-shimeike-formulatepro
 shimo
 shimonote
 shiori
@@ -6388,7 +6384,6 @@ showhiddenfiles
 showmeyourhotkeys
 showyedge
 shrinkit
-shupapan
 shureplus-motiv
 shutter-encoder
 shuttle
@@ -6419,7 +6414,6 @@ simpleclock
 simpledemviewer
 simplemind
 simplenote
-simplesynth
 simpletex
 simplex
 simply-fortran
@@ -6591,7 +6585,6 @@ sql-tabs
 sqlcl
 sqlectron
 sqleditor
-sqlexplorer
 sqlight
 sqlitemanager
 sqlitestudio
@@ -6642,7 +6635,6 @@ steinberg-library-manager
 steinberg-mediabay
 stella-app
 stellarium
-stepmania
 steveschow-gfxcardstatus
 stillcolor
 stolendata-mpv
@@ -6660,6 +6652,7 @@ stringz
 strongvpn
 structuredlogviewer
 studio-3t
+studio-3t-community
 studiolinkstandalone
 subethaedit
 subgit
@@ -6672,7 +6665,6 @@ sublime-text@dev
 submariner
 subsurface
 subsync
-subtitle-master
 subtools
 sunloginclient
 sunlogincontrol
@@ -6698,6 +6690,7 @@ surge-synthesizer
 surge-xt
 surge@4
 suspicious-package
+suspicious-package@preview
 suuntodm5
 svgcleaner
 svp
@@ -6818,7 +6811,6 @@ tenable-nessus-agent
 tencent-docs
 tencent-lemon
 tencent-meeting
-tenor
 tentacle-sync-studio
 termhere
 terminology
@@ -7029,6 +7021,7 @@ tuxera-ntfs
 tuxguitar
 tv-browser
 tvrenamer
+twake
 twelite-stage
 twilioquest
 twine-app
@@ -7053,6 +7046,7 @@ ubersicht
 ubiquiti-unifi-controller
 ubports-installer
 udig
+uefitool
 ueli
 ugg
 uhk-agent
@@ -7347,6 +7341,8 @@ wirecast
 wireframe-sketcher
 wireshark-app
 wireshark-chmodbpf
+wiso-steuer-2020
+wiso-steuer-2021
 wiso-steuer-2022
 wiso-steuer-2023
 wiso-steuer-2024

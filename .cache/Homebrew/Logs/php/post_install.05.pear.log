@@ -1,0 +1,9 @@
+2025-10-16 10:28:06 +0900
+
+/home/linuxbrew/.linuxbrew/Cellar/php/8.4.13/bin/pear
+config-set
+bin_dir
+/home/linuxbrew/.linuxbrew/opt/php/bin
+system
+
+config-set succeeded

@@ -45,6 +45,7 @@ adapterremoval
 adaptivecpp
 adb-enhanced
 add-determinism
+addlicense
 addons-linter
 adios2
 admesh
@@ -77,6 +78,7 @@ aggregate
 aha
 ahcpd
 ahoy
+aiac
 aichat
 aicommit
 aicommits
@@ -89,6 +91,7 @@ aircrack-ng
 airshare
 airspy
 airspyhf
+airtable-mcp-server
 aiven-client
 akamai
 akku
@@ -133,12 +136,12 @@ ampl-mp
 amqp-cpp
 amtterm
 analog
+anchor
 ancient
 angband
 angle-grinder
 angular-cli
 animdl
-anime-downloader
 ansible
 ansible-builder
 ansible-cmdb
@@ -163,6 +166,7 @@ anubis
 anycable-go
 anyenv
 anyquery
+anyzig
 aoeui
 aom
 apache-archiva
@@ -175,6 +179,7 @@ apache-flink-cdc
 apache-flink@1
 apache-geode
 apache-opennlp
+apache-polaris
 apache-pulsar
 apache-spark
 apachetop
@@ -213,6 +218,7 @@ arabica
 aravis
 arcade-learning-environment
 archey4
+archgw
 archi-steam-farm
 archivemount
 archiver
@@ -304,15 +310,18 @@ atkmm@2.28
 atlantis
 atlas
 atmos
+atomic_queue
 atomicparsley
 atomist-cli
 atool
 atop
 ats2-postiats
+attempt-cli
 attr
 atuin
 aubio
 audacious
+audiowaveform
 auditbeat
 auditwheel
 augeas
@@ -409,6 +418,7 @@ azurehound
 b2-tools
 b2sum
 b3sum
+b4
 b43-fwcutter
 babel
 babeld
@@ -473,6 +483,7 @@ bazel-diff
 bazel-remote
 bazel@7
 bazelisk
+bb-cli
 bbe
 bbftp-client
 bbot
@@ -499,6 +510,7 @@ beast
 beautysh
 bed
 bedops
+bedtk
 bedtools
 bee
 beecrypt
@@ -518,7 +530,6 @@ berkeley-db@5
 bettercap
 betty
 bfg
-bfgminer
 bfs
 bgpdump
 bgpq3
@@ -602,6 +613,7 @@ bob
 bochs
 bogofilter
 bold
+bom
 bombadillo
 bombardier
 bomber
@@ -667,6 +679,7 @@ bsdconv
 bsdiff
 bsdmake
 bsdsfv
+bstring
 btcli
 btfs
 btop
@@ -689,6 +702,7 @@ bump-my-version
 bumpversion
 bundler-completion
 bundletool
+bunster
 bup
 bupstash
 burp
@@ -730,9 +744,12 @@ cadence
 cadence-workflow
 cadical
 cadubi
+caesiumclt
 caf
 cafeobj
+cagent
 cahute
+cai
 caire
 cairo
 cairomm
@@ -762,6 +779,7 @@ cargo-bloat
 cargo-bundle
 cargo-c
 cargo-cache
+cargo-careful
 cargo-chef
 cargo-clone
 cargo-component
@@ -776,6 +794,7 @@ cargo-edit
 cargo-expand
 cargo-flamegraph
 cargo-fuzz
+cargo-geiger
 cargo-generate
 cargo-hack
 cargo-instruments
@@ -906,12 +925,12 @@ chaiscript
 chakra
 chalk-cli
 chamber
+changelogen
 changie
 chaos-client
 chaoskube
 chapel
 chardet
-charge
 charls
 charm
 charm-tools
@@ -933,7 +952,6 @@ checkmake
 checkov
 checkstyle
 cheops
-cherrybomb
 cherrytree
 chezmoi
 chezscheme
@@ -955,6 +973,7 @@ chordii
 chroma
 chromaprint
 chrome-cli
+chrome-devtools-mcp
 chrome-export
 chronograf
 chrony
@@ -990,9 +1009,11 @@ clang-include-graph
 clang-uml
 clangql
 clarinet
-clash
 classads
+claude-cmd
+claude-hooks
 claude-squad
+claudekit
 claws-mail
 clazy
 clblas
@@ -1017,6 +1038,8 @@ clingo
 clip
 clipboard
 clipper
+clipper2
+cliproxyapi
 clipsafe
 clisp
 clitest
@@ -1093,6 +1116,7 @@ code-minimap
 code-server
 code2prompt
 codeberg-cli
+codebook-lsp
 codec2
 codecov-cli
 codelimit
@@ -1104,6 +1128,7 @@ codevis
 codex
 coffeescript
 cog
+cogapp
 coin3d
 cointop
 coinutils
@@ -1133,6 +1158,7 @@ conda-zsh-completion
 conduit
 condure
 confd
+config-file-validator
 configen
 conftest
 confuse
@@ -1143,9 +1169,11 @@ conserver
 console_bridge
 consul-backinator
 consul-template
+container-compose
 container-diff
 container-structure-test
 contentful-cli
+context7-mcp
 convco
 convertlit
 convmv
@@ -1156,7 +1184,7 @@ coordgen
 copa
 copier
 copilot
-coq
+copyparty
 core-lightning
 coredns
 coreos-ct
@@ -1183,7 +1211,6 @@ coursier
 cowsay
 cp2k
 cpanminus
-cpansearch
 cpdf
 cpi
 cpio
@@ -1219,7 +1246,6 @@ cql-proxy
 cqlkit
 crabz
 cracklib
-crackpkcs
 cram
 crane
 crash
@@ -1281,6 +1307,7 @@ ctl
 ctlptl
 ctop
 ctpv
+ctrld
 cuba
 cubeb
 cubejs-cli
@@ -1335,14 +1362,15 @@ daq
 dar
 darcs
 dark-mode
+darker
 darkhttpd
 darkice
 darklua
-darksky-weather
 darkstat
 dart-sdk
 dartsim
 dasel
+dash-mpd-cli
 dash-shell
 dashing
 dasht
@@ -1360,7 +1388,6 @@ davix
 davmail
 db-vcs
 dbacl
-dbdeployer
 dbg-macro
 dbhash
 dblab
@@ -1393,6 +1420,7 @@ deark
 debianutils
 debugbreak
 decasify
+deck
 decker
 decompose
 defaultbrowser
@@ -1426,6 +1454,7 @@ devil
 devspace
 dex
 dex2jar
+dexidp
 dexter
 dezoomify-rs
 dfc
@@ -1499,6 +1528,8 @@ dmd
 dmenu
 dmg2img
 dmtx-utils
+dnglab
+dnote
 dns2tcp
 dnscontrol
 dnscrypt-proxy
@@ -1525,15 +1556,16 @@ docker-buildx
 docker-clean
 docker-completion
 docker-compose
+docker-compose-langserver
 docker-credential-helper
 docker-credential-helper-ecr
+docker-debug
 docker-gen
 docker-ls
 docker-machine
 docker-machine-driver-vmware
 docker-machine-driver-vultr
 docker-machine-nfs
-docker-machine-parallels
 docker-squash
 dockerfile-language-server
 dockerfilegraph
@@ -1547,12 +1579,13 @@ doctl
 docutils
 docuum
 docx2txt
-dog
+doge
 doggo
 doitlive
 dolphie
 dolt
 doltgres
+domain-check
 dooit
 dopewars
 doppler
@@ -1574,6 +1607,7 @@ doublecpp
 doubledown
 dovecot
 dovi_tool
+doxx
 doxygen
 doxymacs
 dpcmd
@@ -1582,12 +1616,12 @@ dpkg
 dpp
 dprint
 dps8m
+dqlite
 dra
 draco
 draft
 drafter
 dragonbox
-drake
 driftctl
 driftwood
 drill
@@ -1607,6 +1641,7 @@ dsq
 dssim
 dstack
 dstask
+dstp
 dsvpn
 dtach
 dtc
@@ -1629,6 +1664,7 @@ dug
 duktape
 dum
 dumb
+dumbpipe
 dump1090-mutability
 dumpling
 dunamai
@@ -1716,6 +1752,7 @@ ekg2
 ekhtml
 eksctl
 elan-init
+electric
 elektra
 eless
 eleventy
@@ -1734,6 +1771,7 @@ emacs-clang-complete-async
 emacs-dracula
 embree
 embulk
+emmylua_ls
 emojify
 emp
 empty
@@ -1758,6 +1796,7 @@ ente-cli
 enter-tex
 entityx
 entr
+entt
 envchain
 envd
 envelope
@@ -1788,6 +1827,7 @@ erlang@27
 erlang_ls
 erlfmt
 erofs-utils
+errcheck
 esbuild
 eslint
 eslint_d
@@ -1860,6 +1900,7 @@ fairy-stockfish
 fairymax
 faiss
 fakeroot
+fakesteak
 falco
 falcoctl
 falcosecurity-libs
@@ -1880,6 +1921,7 @@ fastjar
 fastk
 fastlane
 fastly
+fastmcp
 fastme
 fastmod
 fastnetmon
@@ -1924,6 +1966,7 @@ fend
 fennel
 ferium
 fern-api
+fernflower
 feroxbuster
 ferron
 fetch
@@ -1940,6 +1983,7 @@ ffmpeg2theora
 ffmpeg@4
 ffmpeg@5
 ffmpeg@6
+ffmpeg@7
 ffmpegthumbnailer
 ffms2
 ffsend
@@ -1957,8 +2001,8 @@ file-formula
 file-roller
 filebeat
 fileicon
+filen-cli
 fileql
-finatra
 findent
 findomain
 findutils
@@ -1974,6 +2018,7 @@ fits
 fizmo
 fizsh
 fizz
+fjira
 flac
 flac123
 flactag
@@ -1995,6 +2040,7 @@ flawfinder
 flawz
 fleet-cli
 flex
+flexget
 flexiblas
 flickcurl
 flif
@@ -2135,6 +2181,7 @@ fwknop
 fwup
 fwupd
 fx
+fx-upscale
 fypp
 fzf
 fzf-make
@@ -2169,8 +2216,8 @@ gaul
 gauth
 gawk
 gaze
+gbox
 gcab
-gcal
 gcalcli
 gcc
 gcc@10
@@ -2249,6 +2296,7 @@ gflags
 gfold
 gforth
 gfxutil
+ggc
 ggh
 ggshield
 gh
@@ -2370,11 +2418,13 @@ gitbackup
 gitbatch
 gitbucket
 gitea
+gitea-mcp-server
 gitg
 github-keygen
 github-markdown-toc
 github-mcp-server
 github-release
+gitingest
 gitlab-ci-local
 gitlab-gem
 gitlab-release-cli
@@ -2426,6 +2476,7 @@ globe
 globjects
 globstar
 glog
+glom
 glooctl
 gloox
 glow
@@ -2450,6 +2501,7 @@ gnmic
 gnome-autoar
 gnome-builder
 gnome-online-accounts
+gnome-papers
 gnome-recipes
 gnome-themes-extra
 gnu-apl
@@ -2490,17 +2542,19 @@ go-critic
 go-feature-flag-relay-proxy
 go-jira
 go-jsonnet
+go-librespot
 go-md2man
 go-parquet-tools
+go-passbolt-cli
 go-rice
 go-size-analyzer
 go-statik
 go-task
-go@1.19
 go@1.20
 go@1.21
 go@1.22
 go@1.23
+go@1.24
 goaccess
 goawk
 gobackup
@@ -2530,7 +2584,9 @@ gom
 gomi
 gomodifytags
 gomplate
+gonzo
 goocanvas
+goodls
 google-authenticator-libpam
 google-benchmark
 google-java-format
@@ -2585,10 +2641,10 @@ gpgme
 gpgmepp
 gpgmepy
 gphoto2
+gphotos-uploader-cli
 gping
 gplcver
 gplugin
-gpm
 gpp
 gpredict
 gprof2dot
@@ -2610,11 +2666,12 @@ gradle-completion
 gradle-profiler
 gradle@6
 gradle@7
+gradle@8
 grafana
 grafana-agent
 grafana-alloy
 grails
-grammarly-languageserver
+granted
 grantlee
 grap
 graph-tool
@@ -2628,6 +2685,7 @@ graphqurl
 graphqxl
 graphviz
 graphviz2drawio
+gravitino
 gravity
 grayskull
 grc
@@ -2692,6 +2750,7 @@ gtkspell3
 gtmess
 gtop
 gtranslator
+gtrash
 gtree
 gts
 gucharmap
@@ -2746,7 +2805,6 @@ has
 hashcash
 hashcat
 hashlink
-hashpump
 haskell-language-server
 haskell-stack
 haste-client
@@ -2811,6 +2869,7 @@ hgrep
 hickory-dns
 hicolor-icon-theme
 hidapi
+hierarchy-builder
 highlight
 highs
 highway
@@ -2926,9 +2985,10 @@ ical-buddy
 icann-rdap
 icarus-verilog
 icbirc
-iccmax
+iccdev
 icdiff
 ice
+iceberg-cli
 icecast
 icecream
 icemon
@@ -2951,13 +3011,14 @@ idnits
 idris2
 idsgrep
 idutils
-ievms
 ifacemaker
+ifopt
 ifstat
 iftop
 ifuse
 ignite
 igraph
+igrep
 iguana
 igv
 ii
@@ -2970,6 +3031,7 @@ imagemagick@6
 imageoptim-cli
 imagesnap
 imageworsener
+imagineer
 imake
 imap-backup
 imap-uw
@@ -3001,6 +3063,7 @@ infisical
 influxdb
 influxdb-cli
 influxdb@1
+influxdb@2
 inform6
 infracost
 inframap
@@ -3141,6 +3204,7 @@ jing-trang
 jinja2-cli
 jinx
 jira-cli
+jiratui
 jj
 jjui
 jless
@@ -3179,6 +3243,7 @@ jprq
 jq
 jq-lsp
 jql
+jqp
 jr
 jreleaser
 jrnl
@@ -3312,6 +3377,7 @@ kind
 kingfisher
 kiota
 kirimase
+kissat
 kitchen-completion
 kitchen-sync
 kitex
@@ -3325,6 +3391,8 @@ knot-resolver
 ko
 koji
 koka
+kokkos
+komac
 kommit
 kompose
 kona
@@ -3342,6 +3410,7 @@ kqwait
 kraftkit
 kraken2
 krakend
+krane
 krb5
 krep
 krew
@@ -3349,7 +3418,6 @@ ksh93
 ksops
 kstart
 ksync
-kt-connect
 ktexttemplate
 ktfmt
 ktlint
@@ -3384,6 +3452,8 @@ kubernetes-cli@1.29
 kubernetes-cli@1.30
 kubernetes-cli@1.31
 kubernetes-cli@1.32
+kubernetes-cli@1.33
+kubernetes-mcp-server
 kubescape
 kubeseal
 kubesess
@@ -3443,11 +3513,13 @@ launch_socket_server
 launchctl-completion
 launchdns
 lavat
+lazycontainer
 lazydocker
 lazygit
 lazyjj
 lazyjournal
 lazysql
+lazyssh
 lbdb
 lbfgspp
 lbzip2
@@ -3546,7 +3618,6 @@ libbladerf
 libblastrampoline
 libbluray
 libbpf
-libbpg
 libbs2b
 libbsc
 libbsd
@@ -3555,6 +3626,7 @@ libcaca
 libcanberra
 libcap
 libcap-ng
+libcaption
 libcbor
 libccd
 libcddb
@@ -3574,6 +3646,7 @@ libconfig
 libconfini
 libcotp
 libcouchbase
+libcpucycles
 libcpuid
 libcroco
 libcss
@@ -3584,6 +3657,7 @@ libcutl
 libcyaml
 libdaemon
 libdap
+libdatrie
 libdazzle
 libdbi
 libdbusmenu
@@ -3715,6 +3789,7 @@ libirecovery
 libiscsi
 libisofs
 libjcat
+libjodycode
 libjson-rpc-cpp
 libjuice
 libjwt
@@ -3841,6 +3916,7 @@ libpostal
 libpostal-rest
 libpq
 libpq@16
+libpq@17
 libpqxx
 libprelude
 libprotoident
@@ -3848,6 +3924,7 @@ libproxy
 libpsl
 libpst
 libpthread-stubs
+libptytty
 libpulsar
 libqalculate
 libquantum
@@ -3882,6 +3959,8 @@ libscfg
 libscrypt
 libseccomp
 libsecret
+libselinux
+libsepol
 libserdes
 libserialport
 libshout
@@ -3946,6 +4025,7 @@ libtrace
 libtrng
 libu2f-server
 libucl
+libudfread
 libuecc
 libultrahdr
 libunibreak
@@ -4066,6 +4146,7 @@ lilypond
 lima
 lima-additional-guestagents
 limesuite
+limine
 link-grammar
 linkerd
 linklint
@@ -4082,6 +4163,7 @@ liquidprompt
 lit
 litani
 litecli
+litehtml
 literate-git
 litmusctl
 little-cms2
@@ -4093,6 +4175,7 @@ lla
 llama.cpp
 lld
 lld@19
+lld@20
 lldpd
 llgo
 llm
@@ -4106,6 +4189,7 @@ llvm@16
 llvm@17
 llvm@18
 llvm@19
+llvm@20
 lm-sensors
 lm4tools
 lmdb
@@ -4156,6 +4240,7 @@ lsdvd
 lsix
 lsof
 lsr
+lstr
 lsusb
 lsusb-laniksj
 lsyncd
@@ -4176,6 +4261,7 @@ luau
 luaver
 lucky-commit
 ludusavi
+lue-reader
 luit
 lume
 lunar-date
@@ -4215,6 +4301,7 @@ m68k-elf-binutils
 m68k-elf-gcc
 mabel
 mac
+mac-cleanup-py
 mac-robber
 macchina
 mackup
@@ -4261,6 +4348,7 @@ mandoc
 mandown
 mani
 manifest-tool
+manifold
 manim
 manticoresearch
 mantra
@@ -4274,13 +4362,11 @@ mariadb
 mariadb-connector-c
 mariadb-connector-odbc
 mariadb@10.11
-mariadb@10.4
 mariadb@10.5
 mariadb@10.6
-mariadb@11.0
-mariadb@11.1
 mariadb@11.2
 mariadb@11.4
+mariadb@11.8
 marisa
 markdown
 markdown-oxide
@@ -4300,7 +4386,6 @@ massdriver
 massren
 mat2
 math-comp
-mathlibtools
 matlab2tikz
 matplotplusplus
 matterbridge
@@ -4321,10 +4406,20 @@ mbw
 mcabber
 mcap
 mcfly
+mcp-atlassian
+mcp-get
+mcp-google-sheets
+mcp-grafana
 mcp-inspector
+mcp-proxy
+mcp-publisher
+mcp-server-chart
+mcp-server-kubernetes
 mcp-toolbox
+mcphost
 mcpm
 mcpp
+mcptools
 md2pdf
 md4c
 md5deep
@@ -4340,6 +4435,7 @@ mdk
 mdless
 mdp
 mdq
+mdserve
 mdsh
 mdt
 mdv
@@ -4353,6 +4449,7 @@ mecab-ko
 mecab-ko-dic
 mecab-unidic
 mecab-unidic-extended
+media-control
 media-info
 mediaconch
 mediamtx
@@ -4365,11 +4462,13 @@ meilisearch
 melange
 meli
 melody
+melt
 memcache-top
 memcached
 memcacheq
 memray
 memtester
+memtier_benchmark
 mender-artifact
 mender-cli
 menhir
@@ -4458,9 +4557,9 @@ mise
 mist-cli
 mit-scheme
 mitie
-mix-completion
 mjml
 mjpegtools
+mk
 mk-configure
 mkcert
 mkclean
@@ -4469,6 +4568,7 @@ mkdocs
 mkdocs-material
 mkfontscale
 mkhexgrid
+mklittlefs
 mkp224o
 mksh
 mktorrent
@@ -4484,6 +4584,7 @@ mlpack
 mlt
 mlton
 mlx
+mlx-lm
 mm-common
 mmark
 mmctl
@@ -4494,7 +4595,6 @@ mmseqs2
 mmsrip
 mmtabbarview
 mmv
-moar
 moarvm
 mob
 mobiledevice
@@ -4503,7 +4603,6 @@ mockery
 mockolo
 mockserver
 moco
-modgit
 modman
 mods
 modsecurity
@@ -4526,7 +4625,6 @@ mongodb-atlas-cli
 mongoose
 mongosh
 mongrel2
-mongroup
 monika
 monit
 monitoring-plugins
@@ -4539,7 +4637,9 @@ montage
 moodle-dl
 moon
 moon-buggy
+moor
 moreutils
+moribito
 morpheus
 morse
 mosh
@@ -4595,6 +4695,7 @@ mruby
 msc-generator
 mscgen
 msdl
+msedit
 msgpack
 msgpack-cxx
 msgpack-tools
@@ -4603,6 +4704,7 @@ msieve
 msitools
 msktutil
 msmtp
+msolve
 mspdebug
 mstch
 mt32emu
@@ -4646,17 +4748,16 @@ mypaint-brushes
 mypy
 mysql
 mysql-client
-mysql-client@5.7
 mysql-client@8.0
 mysql-client@8.4
 mysql-connector-c++
 mysql-search-replace
-mysql@5.7
 mysql@8.0
 mysql@8.4
 mysql++
 mysqltuner
 n
+n8n-mcp
 naabu
 nacl
 naga
@@ -4668,7 +4769,9 @@ nali
 name-that-hash
 naml
 nano
+nanoarrow
 nanobind
+nanobot
 nanoflann
 nanomsg
 nanomsgxx
@@ -4731,6 +4834,7 @@ nerdfetch
 nerdfix
 nerdlog
 nesc
+nessie
 nest
 nestopia-ue
 net-snmp
@@ -4750,6 +4854,7 @@ netlistsvg
 netmask
 netpbm
 netris
+netscanner
 netsurf-buildsystem
 nettle
 nettoe
@@ -4764,6 +4869,7 @@ newsboat
 newsraft
 newt
 nextdns
+nextflow
 nexttrace
 nexus
 nfcutils
@@ -4777,12 +4883,14 @@ ngrep
 ngs
 ngspice
 ngt
+ni
 nickel
 nickle
 nicotine-plus
 nicovideo-dl
 nifi
 nifi-registry
+nifi-toolkit
 nift
 nikto
 nim
@@ -4817,7 +4925,6 @@ nodeenv
 nodenv
 noir
 nom
-nomad
 nomino
 nopoll
 norm
@@ -4828,6 +4935,7 @@ notcurses
 noti
 notifiers
 notify
+notion-mcp-server
 notmuch
 notmuch-mutt
 nova-fairwinds
@@ -4836,6 +4944,7 @@ nowplaying-cli
 nox
 nping
 npm-check-updates
+npq
 npth
 npush
 nq
@@ -4877,6 +4986,7 @@ nutcracker
 nuttcp
 nuvie
 nuxeo
+nuxi
 nvc
 nvchecker
 nvi
@@ -4893,7 +5003,9 @@ nzbget
 oak
 oakc
 oasdiff
+oasis
 oath-toolkit
+oatpp
 oauth2_proxy
 oauth2c
 oauth2l
@@ -4950,6 +5062,8 @@ ollama
 olsrd
 omake
 omega
+omekasy
+omnara
 omniorb
 ompl
 ondir
@@ -4982,15 +5096,17 @@ open-scene-graph
 open-simh
 open-sp
 open-tyrian
-open-zwave
 open62541
 openai-whisper
 openal-soft
+openapi
 openapi-diff
 openapi-generator
 openapi-tui
+openapv
 openbao
 openblas
+openblas64
 opencascade
 opencbm
 opencc
@@ -4998,6 +5114,7 @@ opencl-clhpp-headers
 opencl-headers
 opencl-icd-loader
 opencoarrays
+opencode
 opencolorio
 openconnect
 opencore-amr
@@ -5051,6 +5168,7 @@ openssh
 openssl@1.1
 openssl@3
 openssl@3.0
+openssl@3.5
 openstackclient
 opensubdiv
 opentelemetry-cpp
@@ -5141,7 +5259,6 @@ p7zip
 pacapt
 pachi
 packcc
-packer
 packer-completion
 packetbeat
 packetq
@@ -5155,7 +5272,6 @@ pagmo
 pakchois
 pam-reattach
 pam-u2f
-pam_yubico
 pan
 pandemics
 pandoc
@@ -5277,6 +5393,7 @@ pex
 pferd
 pfetch
 pfetch-rs
+pg-schema-diff
 pg_cron
 pg_partman
 pg_top
@@ -5296,6 +5413,7 @@ pgroonga
 pgrouting
 pgrx
 pgslice
+pgstream
 pgsync
 pgtoolkit
 pgtune
@@ -5310,6 +5428,7 @@ phoronix-test-suite
 php
 php-code-sniffer
 php-cs-fixer
+php-intl
 php@8.1
 php@8.2
 php@8.3
@@ -5341,7 +5460,6 @@ pig
 pigz
 pike
 piknik
-pillar
 pillow
 pinact
 pinboard-notes-backup
@@ -5396,6 +5514,7 @@ plank
 plantuml
 planus
 platformio
+playwright-mcp
 plenv
 plod
 plog
@@ -5404,6 +5523,8 @@ plow
 plowshare
 plplot
 pluto
+plutobook
+plutoprint
 plutovg
 plz-cli
 plzip
@@ -5430,6 +5551,7 @@ pocl
 poco
 pocsuite3
 pod2man
+podcast-archiver
 podiff
 podlet
 podman
@@ -5456,6 +5578,12 @@ popeye
 poppler
 poppler-qt5
 popt
+portable-libffi
+portable-libxcrypt
+portable-libyaml
+portable-openssl
+portable-ruby
+portable-zlib
 portablegl
 portal
 portaudio
@@ -5474,6 +5602,7 @@ postgresql@14
 postgresql@15
 postgresql@16
 postgresql@17
+postgresql@18
 postgrest
 posting
 potrace
@@ -5488,10 +5617,12 @@ ppss
 ppsspp
 pqiv
 pre-commit
+precice
 precious
 precomp
 preevy
 prefixsuffix
+prek
 premake
 presenterm
 prestd
@@ -5505,12 +5636,12 @@ primesieve
 principalmapper
 prips
 prism-cli
+privatebin-cli
 privoxy
 prjtrellis
 probe-rs-tools
 procmail
 procps
-procps@3
 procs
 proctools
 procyon-decompiler
@@ -5546,6 +5677,7 @@ protoc-gen-grpc-swift
 protoc-gen-grpc-web
 protoc-gen-js
 protolint
+protozero
 prover9
 prowler
 proxify
@@ -5583,6 +5715,7 @@ pug
 pugixml
 pulledpork
 pulp
+pulp-cli
 pulsarctl
 pulseaudio
 pulumi
@@ -5611,6 +5744,7 @@ py3cairo
 pybind11
 pycodestyle
 pycparser
+pydantic-core
 pyenv
 pyenv-ccache
 pyenv-pip-migrate
@@ -5636,7 +5770,9 @@ pypy3.9
 pyqt
 pyqt-builder
 pyqt@5
+pyrefly
 pyright
+pyscn
 pyside
 pyside@2
 pyspelling
@@ -5648,6 +5784,7 @@ python-freethreading
 python-gdbm@3.11
 python-gdbm@3.12
 python-gdbm@3.13
+python-gdbm@3.14
 python-launcher
 python-lsp-server
 python-markdown
@@ -5659,22 +5796,21 @@ python-tk@3.10
 python-tk@3.11
 python-tk@3.12
 python-tk@3.13
+python-tk@3.14
 python-tk@3.9
 python-yq
 python@3.10
 python@3.11
 python@3.12
 python@3.13
-python@3.8
+python@3.14
 python@3.9
 pythran
 pytorch
-pytouhou
 pytr
 pyupgrade
 pyvim
 pywhat
-pyyaml
 qalculate-gtk
 qalculate-qt
 qbe
@@ -5691,6 +5827,7 @@ qemu
 qhull
 qjackctl
 qjson
+qman
 qmmp
 qnm
 qodem
@@ -5715,10 +5852,48 @@ qt-mysql
 qt-percona-server
 qt-postgresql
 qt-unixodbc
+qt3d
 qt@5
+qt5compat
 qtads
+qtbase
+qtcharts
+qtconnectivity
+qtdatavis3d
+qtdeclarative
+qtgraphs
+qtgrpc
 qthreads
+qthttpserver
+qtimageformats
 qtkeychain
+qtlanguageserver
+qtlocation
+qtlottie
+qtmultimedia
+qtnetworkauth
+qtpositioning
+qtquick3d
+qtquick3dphysics
+qtquickeffectmaker
+qtquicktimeline
+qtremoteobjects
+qtscxml
+qtsensors
+qtserialbus
+qtserialport
+qtshadertools
+qtspeech
+qtsvg
+qttools
+qttranslations
+qtvirtualkeyboard
+qtwayland
+qtwebchannel
+qtwebengine
+qtwebsockets
+qtwebview
+quadcastrgb
 quantlib
 quantum++
 quartz-wm
@@ -5735,6 +5910,7 @@ quilt
 quilt-installer
 quotatool
 quran
+qwen-code
 qwt
 qwt-qt5
 qxmpp
@@ -5745,6 +5921,7 @@ rabbitmq
 rabbitmq-c
 radamsa
 radare2
+radvd
 rage
 ragel
 rails-completion
@@ -5827,6 +6004,7 @@ recode
 recon-ng
 recoverjpeg
 recoverpy
+recur
 recutils
 red-tldr
 redex
@@ -5893,6 +6071,7 @@ rex
 rfcstrip
 rgbds
 rgf
+rggen
 rgxg
 rhai
 rhash
@@ -5928,6 +6107,7 @@ rm-improved
 rmate
 rmcast
 rmlint
+rmpc
 rmtrash
 rmw
 rna-star
@@ -5942,11 +6122,14 @@ robodoc
 robot-framework
 robotfindskitten
 rocksdb
+rocq
+rocq-elpi
 rofi
 rofs-filtered
 rogcat
 rogue
 rojo
+rolesanywhere-credential-helper
 roll
 rolldice
 rollup
@@ -6008,6 +6191,7 @@ ruby@3.3
 rubyfmt
 ruff
 ruff-lsp
+rulesync
 run
 rune
 runit
@@ -6027,6 +6211,7 @@ rustls-ffi
 rustscan
 rustup
 rustywind
+rv
 rxvt-unicode
 ry
 rye
@@ -6055,6 +6240,7 @@ safety
 sagittarius-scheme
 sail
 saldl
+salesforce-mcp
 salt-lint
 samba
 sambamba
@@ -6065,6 +6251,7 @@ samtools
 samurai
 sane-backends
 sapling
+sarif-tools
 sassc
 savana
 saxon
@@ -6153,6 +6340,7 @@ search-that-hash
 seaweedfs
 sec
 secp256k1
+secretspec
 securefs
 seexpr
 selecta
@@ -6167,6 +6355,7 @@ senpai
 sentencepiece
 sentry-cli
 sentry-native
+seqan3
 seqkit
 seqtk
 sequin
@@ -6203,7 +6392,6 @@ sfst
 sftpgo
 sgn
 sgr
-sgrep
 sh4d0wup
 sha1dc
 sha2
@@ -6232,6 +6420,7 @@ sherif
 sherlock
 shfmt
 shibboleth-sp
+shimmy
 shivavg
 shmcat
 shml
@@ -6271,7 +6460,6 @@ simdjson
 simdutf
 simg2img
 simgrid
-simh
 simple-amqp-client
 simple-mtpfs
 simple-obfs
@@ -6305,6 +6493,7 @@ skopeo
 skylighting
 skymaker
 sl
+slack-mcp-server
 slackcat
 slackdump
 slacknimate
@@ -6329,7 +6518,6 @@ slugify
 slumber
 slurm
 smake
-smali
 smap
 smartdns
 smartmontools
@@ -6360,6 +6548,7 @@ sniffer
 sniffglue
 sniffnet
 snobol4
+snooze
 snort
 snow
 snowball
@@ -6429,6 +6618,7 @@ spatialite-tools
 spawn-fcgi
 spdlog
 spdx-sbom-generator
+specify
 spectra
 spectral-cli
 speech-tools
@@ -6446,7 +6636,6 @@ spice-server
 spicetify-cli
 spidermonkey
 spidermonkey@115
-spidermonkey@91
 spigot
 spim
 spin
@@ -6518,7 +6707,6 @@ ssed
 ssh-audit
 ssh-copy-id
 ssh-mitm
-ssh-permit-a38
 ssh-vault
 ssh3
 sshfs
@@ -6542,6 +6730,7 @@ st
 stackql
 stanc3
 standard
+standardebooks
 standardese
 stanford-corenlp
 stanford-ner
@@ -6613,6 +6802,7 @@ sui
 suil
 suite-sparse
 sundials
+supabase-mcp-server
 superfile
 superhtml
 superlu
@@ -6632,6 +6822,7 @@ svlint
 svls
 svt-av1
 svtplay-dl
+swag
 swagger-codegen
 swagger-codegen@2
 swagger2markup-cli
@@ -6743,6 +6934,7 @@ tcsh
 tctl
 td
 tdb
+tdd-guard
 tdlib
 tdom
 tea
@@ -6772,7 +6964,6 @@ tengo
 tenv
 tenyr
 tere
-term
 termbg
 termbox
 termcolor
@@ -6782,6 +6973,7 @@ terminator
 termrec
 termscp
 termshark
+termsvg
 tern
 terracognita
 terraform
@@ -6793,6 +6985,7 @@ terraform-inventory
 terraform-local
 terraform-ls
 terraform-lsp
+terraform-mcp-server
 terraform-module-versions
 terraform-provider-libvirt
 terraform-rover
@@ -6807,6 +7000,7 @@ terramaid
 terramate
 terrapin-scanner
 terrascan
+terratag
 teslamate
 tesseract
 tesseract-lang
@@ -6844,6 +7038,7 @@ tfproviderlint
 tfschema
 tfsec
 tfsort
+tfstate-lookup
 tfupdate
 tgenv
 tgif
@@ -6884,6 +7079,7 @@ tin
 tinc
 tintin
 tiny
+tiny-remapper
 tinycdb
 tinymist
 tinyproxy
@@ -6899,6 +7095,7 @@ titlecase
 tivodecode
 tkdiff
 tkey-ssh-agent
+tkrzw
 tl-expected
 tldr
 tldx
@@ -6938,6 +7135,7 @@ toipe
 tokei
 tokyo-cabinet
 tokyo-dystopia
+tombi
 tomcat
 tomcat-native
 tomcat@10
@@ -6968,7 +7166,7 @@ tpl
 tpm
 tproxy
 tracebox
-tracker
+tracetest
 tractorgen
 tracy
 tradcpp
@@ -7046,10 +7244,12 @@ tut
 tvnamer
 twarc
 tweak
+tweakcc
 twine
 twitch-cli
 twm
 two-lame
+two-ms
 twoping
 twtxt
 twty
@@ -7070,6 +7270,7 @@ typos-lsp
 typst
 typstfmt
 typstyle
+typtea
 tz
 tzdb
 tzdiff
@@ -7179,9 +7380,7 @@ uvwasi
 uwsgi
 v
 v2ray
-v2ray-plugin
 v8
-vagrant-completion
 vala
 vala-language-server
 valabind
@@ -7198,8 +7397,6 @@ vapoursynth-ocr
 vapoursynth-sub
 varlock
 varnish
-vassh
-vault
 vault-cli
 vaulted
 vbindiff
@@ -7232,7 +7429,6 @@ veryfasttree
 vespa-cli
 vet
 vexctl
-vf
 vfkit
 vfox
 vgmstream
@@ -7244,6 +7440,7 @@ victorialogs
 victoriametrics
 viddy
 video-compare
+videoalchemy
 viennacl
 vifm
 vile
@@ -7264,7 +7461,6 @@ virtctl
 virtualenv
 virtualenvwrapper
 virtualfish
-virtualhost.sh
 virtualpg
 virtuoso
 virustotal-cli
@@ -7286,6 +7482,7 @@ vncsnapshot
 vnstat
 vnu
 vo-amrwbenc
+volcano-cli
 volk
 volt
 volta
@@ -7339,6 +7536,7 @@ wait4x
 wait_on
 wakatime-cli
 wakeonlan
+wal-g
 wal2json
 walk
 wallpaper
@@ -7358,6 +7556,7 @@ wasm3
 wasmedge
 wasmer
 wasmtime
+wassette
 watch
 watch-sim
 watcher
@@ -7365,10 +7564,10 @@ watchexec
 watchman
 watson
 wavpack
+wayback
 waybackpy
 wayland
 wayland-protocols
-waypoint
 wazero
 wb32-dfu-updater_cli
 wcslib
@@ -7401,7 +7600,6 @@ weechat
 weggli
 wego
 weighttp
-wellington
 wemux
 werf
 west
@@ -7411,6 +7609,7 @@ wget
 wget2
 wgetpaste
 wgo
+wgpu-native
 whalebrew
 whatmask
 whatmp3
@@ -7436,6 +7635,7 @@ wireguard-tools
 wiremock-standalone
 wireshark
 wirouter_keyrec
+wishlist
 with-readline
 witness
 wla-dx
@@ -7464,7 +7664,6 @@ wren-cli
 write-good
 writerperfect
 wrk
-wrk-trello
 wrkflw
 wsk
 wskdeploy
@@ -7475,6 +7674,7 @@ wtfis
 wtfutil
 wthrr
 wumpus
+wuppiefuzz
 wush
 wv
 wv2
@@ -7588,7 +7788,6 @@ xrootd
 xsane
 xsd
 xsel
-xshogi
 xsimd
 xsv
 xtensor
@@ -7620,6 +7819,7 @@ yaml2json
 yamlfix
 yamlfmt
 yamllint
+yamlresume
 yank
 yapf
 yara
@@ -7645,7 +7845,6 @@ yewtube
 yh
 yices2
 yj
-ykclient
 ykdl
 ykman
 ykpers
@@ -7667,6 +7866,7 @@ ytt
 yubico-piv-tool
 yubikey-agent
 yuicompressor
+yuque-dl
 yutu
 yydecode
 yyjson
@@ -7693,6 +7893,7 @@ zet
 zf
 zfind
 zig
+zig@0.14
 zigmod
 zigup
 zile
@@ -7755,6 +7956,7 @@ zssh
 zstd
 zsxd
 zsync
+zuban
 zug
 zurl
 zx

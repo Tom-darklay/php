@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:29428356c7c97756d284f6073455d26fef1f9d90247fface3e917bba3bf4f577",
+      "size": 2451,
+      "platform": {
+        "architecture": "arm64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.16.0.arm64_linux",
+        "sh.brew.bottle.cpu.variant": "armv8",
+        "sh.brew.bottle.digest": "26f3de8131f56962ad5992bd881a559a3ade2913466d95425d57b0cf066ec377",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "458937",
+        "sh.brew.bottle.installed_size": "1552685",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.12-11-g21c60eb\",\"changed_files\":[\"lib/pkgconfig/libngtcp2.pc\",\"lib/pkgconfig/libngtcp2_crypto_ossl.pc\"],\"source_modified_time\":1758706594,\"compiler\":\"gcc-12\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"arm\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"armv8\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:af24b232aabf81f8d5e0d0872af53ecbccc56c605731e20ac71e857d3741222f",
+      "size": 2381,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 15.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.16.0.arm64_sequoia",
+        "sh.brew.bottle.digest": "edcf609b57a4a69c71f7c246ffa39e203e2ef76bb787213a0369b0b3a4e290ad",
+        "sh.brew.bottle.size": "395003",
+        "sh.brew.bottle.installed_size": "1310443",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.13\",\"changed_files\":[\"lib/pkgconfig/libngtcp2.pc\",\"lib/pkgconfig/libngtcp2_crypto_ossl.pc\"],\"source_modified_time\":1758706594,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 15.4\",\"cpu_family\":\"dunno\",\"xcode\":\"16.3\",\"clt\":\"16.3.0.0.1.1742442376\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:584aca02c79ae7ca14000be7ada12c62f15fc5efeb30873ce49456fe4ee104dc",
+      "size": 2378,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.16.0.arm64_sonoma",
+        "sh.brew.bottle.digest": "b900fddca7cd158ff6a4ec51dbfa99eb813073c5a157160c45524d1e6135e5c9",
+        "sh.brew.bottle.size": "396846",
+        "sh.brew.bottle.installed_size": "1312859",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.13\",\"changed_files\":[\"lib/pkgconfig/libngtcp2.pc\",\"lib/pkgconfig/libngtcp2_crypto_ossl.pc\"],\"source_modified_time\":1758706594,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"dunno\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e716f1e3c96eff64a7e1d1299dc44c76868f15556437b84f5429a2008d644706",
+      "size": 2373,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 26"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.16.0.arm64_tahoe",
+        "sh.brew.bottle.digest": "391a4885a9debd7fbc6950e08b4132fc3467568244e779dbdc9e2ab277692635",
+        "sh.brew.bottle.size": "394935",
+        "sh.brew.bottle.installed_size": "1307977",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.13\",\"changed_files\":[\"lib/pkgconfig/libngtcp2.pc\",\"lib/pkgconfig/libngtcp2_crypto_ossl.pc\"],\"source_modified_time\":1758706594,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 26\",\"cpu_family\":\"dunno\",\"xcode\":\"26.0\",\"clt\":\"26.0.0.0.1.1756965055\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:4f457d747535da13140ad06540b579ce1b67ebd5462b9a04253ca63cf7e1379a",
+      "size": 2362,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.16.0.sonoma",
+        "sh.brew.bottle.digest": "942be6702f77383e6cf5651212cd469f4e79e23cd70bdcc1ed10fa0a2d752194",
+        "sh.brew.bottle.size": "395446",
+        "sh.brew.bottle.installed_size": "1230127",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.13\",\"changed_files\":[\"lib/pkgconfig/libngtcp2.pc\",\"lib/pkgconfig/libngtcp2_crypto_ossl.pc\"],\"source_modified_time\":1758706594,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.7\",\"cpu_family\":\"penryn\",\"xcode\":\"16.2\",\"clt\":\"16.2.0.0.1.1733547573\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:446ad399b19966c637feb76cf519e01d20a785b431643ada73623de1016e8ac6",
+      "size": 2456,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.5"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.16.0.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "b48de8f8646e76d2cc99ae0c4b4a5e0b669e038a990a751b7c777e407840881a",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "455583",
+        "sh.brew.bottle.installed_size": "1485023",
+        "sh.brew.license": "MIT",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.6.12-11-g21c60eb\",\"changed_files\":[\"lib/pkgconfig/libngtcp2.pc\",\"lib/pkgconfig/libngtcp2_crypto_ossl.pc\"],\"source_modified_time\":1758706594,\"compiler\":\"gcc-12\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2025-09-09\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"2025-09-09\",\"declared_directly\":false},{\"full_name\":\"openssl@3\",\"version\":\"3.5.2\",\"revision\":0,\"bottle_rebuild\":0,\"pkg_version\":\"3.5.2\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.5\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2025-09-24T11:17:00Z",
+    "org.opencontainers.image.description": "IETF QUIC protocol implementation",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/libngtcp2",
+    "org.opencontainers.image.licenses": "MIT",
+    "org.opencontainers.image.ref.name": "1.16.0",
+    "org.opencontainers.image.revision": "526d16f7bee7d1c352918e73850a25e85cd05e83",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/526d16f7bee7d1c352918e73850a25e85cd05e83/Formula/lib/libngtcp2.rb",
+    "org.opencontainers.image.title": "libngtcp2",
+    "org.opencontainers.image.url": "https://nghttp2.org/ngtcp2/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.16.0"
+  }
+}
